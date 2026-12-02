@@ -205,17 +205,17 @@
   panel.hidden = true;
   panel.setAttribute('role', 'region');
   panel.setAttribute('aria-label', 'Visitor analytics choices');
-  panel.innerHTML = '<h2>Visitor analytics</h2><p>' + (privacySignal
-    ? 'Your browser requests privacy. Optional visitor analytics will stay off.'
-    : 'With your permission, we use ' + services + ' to understand visits and improve this website' + (clarityId ? ', including through heatmaps and masked session recordings' : '') + '. You can use the whole site without them.') +
-    '</p><p><a href="/privacy/#visitor-analytics">Read the privacy policy</a></p><div class="analytics-consent-actions">' +
+  panel.innerHTML = '<div class="analytics-consent-copy"><h2>Visitor analytics:</h2><p>' + (privacySignal
+    ? 'Your browser requests privacy; optional analytics stay off.'
+    : 'With your permission, we use ' + services + ' to improve this site (optional; site works without them).') +
+    '</p><a href="/privacy/#visitor-analytics">Privacy policy</a></div><div class="analytics-consent-actions">' +
     (privacySignal ? '<button type="button" data-choice="close">Close</button>' : '<button type="button" data-choice="granted">Allow analytics</button><button type="button" data-choice="denied">Decline analytics</button>') + '</div>';
   const settings = document.createElement('button');
   settings.type = 'button';
   settings.className = 'analytics-settings';
   settings.textContent = 'Analytics choices';
-  const open = focus => { lastFocus = document.activeElement; panel.hidden = false; if (focus) panel.querySelector('button')?.focus(); };
-  const close = () => { panel.hidden = true; if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus(); };
+  const open = focus => { lastFocus = document.activeElement; panel.hidden = false; settings.hidden = true; if (focus) panel.querySelector('button')?.focus(); };
+  const close = () => { panel.hidden = true; settings.hidden = false; if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus(); };
   settings.addEventListener('click', () => open(true));
   panel.addEventListener('keydown', event => { if (event.key === 'Escape') close(); });
   panel.addEventListener('click', event => {
@@ -235,5 +235,5 @@
   document.body.append(panel, settings);
   if (privacySignal) { expireCookies(); return; }
   if (choice === 'granted') start();
-  else if (choice === null) open(false);
+  else if (choice === null && !privateRoute) open(false);
 })();

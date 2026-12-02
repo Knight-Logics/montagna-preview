@@ -1,4 +1,4 @@
-# Massive Vinegar Joe Platform: A China–Taiwan War Thriller
+# Massive Vinegar Joe Platform — China–Taiwan War Novel
 
 > Massive Vinegar Joe Platform by Stephen Francis Montagna is a pacific military thriller. Across the Pacific, deception threatens a fragile balance of power.
 
@@ -6,7 +6,7 @@ Canonical: https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/
 Author: Stephen Francis Montagna  
 Updated: 2026-11-07
 
-China wins U.N. backing to strike North Korea, then moves on Hong Kong and Taiwan. With no base nearby, the U.S. builds a massive floating platform.
+China moves on North Korea, Hong Kong and Taiwan in this 1,026-page Pacific war thriller by Stephen F. Montagna. Browse the flipbook or order direct.
 
 ## The book
 
@@ -66,8 +66,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/massive-vi
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Massive Vinegar Joe Platform: A China–Taiwan War Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/.
-- APA: Montagna, S. F. (2026, November 7). *Massive Vinegar Joe Platform: A China–Taiwan War Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/
+- MLA: Montagna, Stephen Francis. “Massive Vinegar Joe Platform — China–Taiwan War Novel.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/.
+- APA: Montagna, S. F. (2026, November 7). *Massive Vinegar Joe Platform — China–Taiwan War Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/
 - The novel: Montagna, Stephen Francis. *Massive Vinegar Joe Platform*. Paperback, ISBN 978-1-970301-12-0.
 
 ## Keywords

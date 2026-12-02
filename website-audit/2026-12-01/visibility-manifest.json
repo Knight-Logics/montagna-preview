@@ -1,0 +1,330 @@
+{
+  "tool": "website-audit-visibility",
+  "generatedAt": "2026-12-01T16:27:03.258Z",
+  "site": {
+    "name": "Stephen Francis Montagna â€” official author website",
+    "domain": "stephenfmontagnabooks.com",
+    "productionUrl": "https://stephenfmontagnabooks.com"
+  },
+  "pack": {
+    "id": "verified-readonly",
+    "label": "Verified growth audit (live website + final search + scoped analytics; no submissions)",
+    "auditAccess": "full"
+  },
+  "date": "2026-12-01",
+  "runDir": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01",
+  "credentials": {
+    "present": [
+      "GOOGLE_API_KEY",
+      "GSC_OAUTH_CLIENT_ID",
+      "BING_WEBMASTER_API_KEY",
+      "BING_WEBMASTER_OAUTH_CLIENT_ID",
+      "SERPER_API_KEY",
+      "DATAFORSEO_LOGIN",
+      "DATAFORSEO_PASSWORD",
+      "CLARITY_API_TOKEN",
+      "CLARITY_PROJECT_ID",
+      "CLARITY_TOKENS_LOADED",
+      "INDEXNOW_KEY",
+      "GBP_OAUTH_CLIENT_ID",
+      "GBP_REFRESH_TOKEN",
+      "SALS_GBP_LOCATION_ID"
+    ],
+    "missing": []
+  },
+  "results": [
+    {
+      "module": "gbp",
+      "status": "skipped",
+      "reason": "No gbpLocationEnv for this domain (no GBP listing in accounts.env map)"
+    },
+    {
+      "module": "gsc-api",
+      "status": "ok",
+      "reason": "GSC API audit completed (no UI export)",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\GSC\\runs\\2026-12-01\\stephenfmontagnabooks.com\\api\\performance.json"
+      ],
+      "startedAt": "2026-12-01T16:22:17.907Z",
+      "finishedAt": "2026-12-01T16:23:14.674Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\GSC\\runs\\2026-12-01\\stephenfmontagnabooks.com\\api\\performance.json",
+            "bytes": 20468,
+            "modifiedAt": "2026-12-01T16:22:20.618Z",
+            "sha256": "d5072b0e6395c83996c0081463e153ee88a1d83c6ebd2775f18a140aeef631a8",
+            "scope": "sc-domain:stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    },
+    {
+      "module": "http-smoke",
+      "status": "ok",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\http-smoke.json"
+      ],
+      "startedAt": "2026-12-01T16:23:14.675Z",
+      "finishedAt": "2026-12-01T16:23:21.777Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\http-smoke.json",
+            "bytes": 3689,
+            "modifiedAt": "2026-12-01T16:23:21.768Z",
+            "sha256": "90854a2e2d2362c32ecec876e8b46fcc14f64f2f6022bf14ec41b4ff21de065c",
+            "scope": "stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    },
+    {
+      "module": "live-seo",
+      "status": "ok",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\live-seo-audit.json"
+      ],
+      "startedAt": "2026-12-01T16:23:21.778Z",
+      "finishedAt": "2026-12-01T16:23:34.134Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\live-seo-audit.json",
+            "bytes": 7582,
+            "modifiedAt": "2026-12-01T16:23:34.122Z",
+            "sha256": "22fb2e11be640719c147e72612a807d4d8ae523a267d3b30db321440d4bdd489",
+            "scope": "stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    },
+    {
+      "module": "site-crawl",
+      "status": "ok",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\site-crawl.json"
+      ],
+      "startedAt": "2026-12-01T16:23:34.135Z",
+      "finishedAt": "2026-12-01T16:23:52.258Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\site-crawl.json",
+            "bytes": 98651,
+            "modifiedAt": "2026-12-01T16:23:52.246Z",
+            "sha256": "01b4b49f397ab0e68ef7cb04f321b19a80073ad6a164552e1a595f9c6e32ef26",
+            "scope": "stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    },
+    {
+      "module": "schema",
+      "status": "ok",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\schema-audit.json"
+      ],
+      "startedAt": "2026-12-01T16:23:52.259Z",
+      "finishedAt": "2026-12-01T16:23:56.806Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\schema-audit.json",
+            "bytes": 13070,
+            "modifiedAt": "2026-12-01T16:23:56.793Z",
+            "sha256": "d3cc813f011dea7bd685d7ffecbbdb78fb12aaa338484a2d4dd461fe2fb91823",
+            "scope": "live-priority"
+          }
+        ]
+      }
+    },
+    {
+      "module": "security-headers",
+      "status": "ok",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\security-headers.json"
+      ],
+      "startedAt": "2026-12-01T16:23:56.807Z",
+      "finishedAt": "2026-12-01T16:23:57.055Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\security-headers.json",
+            "bytes": 2068,
+            "modifiedAt": "2026-12-01T16:23:57.020Z",
+            "sha256": "695213758d074dfd07aae0a059146b68a0f8e2c0f1f11692c0f3529b353e05a5",
+            "scope": "stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    },
+    {
+      "module": "browser-growth",
+      "status": "ok",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\browser-growth.json"
+      ],
+      "startedAt": "2026-12-01T16:23:57.056Z",
+      "finishedAt": "2026-12-01T16:24:11.234Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\browser-growth.json",
+            "bytes": 122685,
+            "modifiedAt": "2026-12-01T16:24:11.222Z",
+            "sha256": "598db20ab79cc56f13c8f2da153a5e386496847def1c7a7b9b4c65bbcb143324",
+            "scope": "stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    },
+    {
+      "module": "axe",
+      "status": "ok",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\axe-audit.json"
+      ],
+      "startedAt": "2026-12-01T16:24:11.235Z",
+      "finishedAt": "2026-12-01T16:24:22.810Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\axe-audit.json",
+            "bytes": 2683,
+            "modifiedAt": "2026-12-01T16:24:22.791Z",
+            "sha256": "7490eb1d401572075d1cbcc5c7442c8280a07f6717f0e91066039048910e935e",
+            "scope": "stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    },
+    {
+      "module": "psi",
+      "status": "ok",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\modules\\psi\\psi.json"
+      ],
+      "startedAt": "2026-12-01T16:24:22.811Z",
+      "finishedAt": "2026-12-01T16:26:49.857Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\modules\\psi\\psi.json",
+            "bytes": 2996,
+            "modifiedAt": "2026-12-01T16:26:49.856Z",
+            "sha256": "0613a403f410d35cd7dbbe1ec0e1eb59c581e87357d65c3d903c8a54441ce3f7",
+            "scope": "stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    },
+    {
+      "module": "crux",
+      "status": "ok",
+      "reason": "CrUX API connected — no field data for this origin yet (normal for smaller/low-traffic sites)",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\modules\\crux\\crux.json"
+      ],
+      "startedAt": "2026-12-01T16:26:49.857Z",
+      "finishedAt": "2026-12-01T16:26:49.978Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\modules\\crux\\crux.json",
+            "bytes": 337,
+            "modifiedAt": "2026-12-01T16:26:49.978Z",
+            "sha256": "a364654674abdbbf38edd733c1900fcd023645f3388702ade7544f5c6d69237f",
+            "scope": "stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    },
+    {
+      "module": "analytics",
+      "status": "ok",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\modules\\analytics\\analytics.json"
+      ],
+      "startedAt": "2026-12-01T16:26:49.979Z",
+      "finishedAt": "2026-12-01T16:26:53.760Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\modules\\analytics\\analytics.json",
+            "bytes": 1865,
+            "modifiedAt": "2026-12-01T16:26:53.759Z",
+            "sha256": "2fb290a96c615a30cd9cee6b11af4212f641f8f06ad137ff9188baa56bd1dc33",
+            "scope": "stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    },
+    {
+      "module": "clarity",
+      "status": "ok",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\modules\\clarity\\clarity.json"
+      ],
+      "startedAt": "2026-12-01T16:26:53.760Z",
+      "finishedAt": "2026-12-01T16:26:56.892Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\modules\\clarity\\clarity.json",
+            "bytes": 2398,
+            "modifiedAt": "2026-12-01T16:26:56.892Z",
+            "sha256": "c362511c4151587e9efd94065688772b48a2d97e45577be0ad729107c01c227c",
+            "scope": "stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    },
+    {
+      "module": "bing",
+      "status": "ok",
+      "artifacts": [
+        "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\modules\\bing\\bing.json"
+      ],
+      "startedAt": "2026-12-01T16:26:56.893Z",
+      "finishedAt": "2026-12-01T16:27:03.258Z",
+      "verification": {
+        "passed": true,
+        "issues": [],
+        "receipts": [
+          {
+            "path": "C:\\KnightApps\\Website Audit\\runs\\stephenfmontagnabooks.com\\2026-12-01\\modules\\bing\\bing.json",
+            "bytes": 5177,
+            "modifiedAt": "2026-12-01T16:27:03.258Z",
+            "sha256": "0837f892d766103a0f3519191b839274b78a9ecc5f795a2c7cdafaebffe86a1d",
+            "scope": "stephenfmontagnabooks.com"
+          }
+        ]
+      }
+    }
+  ]
+}

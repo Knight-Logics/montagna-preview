@@ -61,7 +61,7 @@ html[data-scene-motion=paused] .hero-catalog-covers a,html[data-scene-motion=pau
 .folio-heading h2{font-size:49px;margin-top:18px}
 .folio-heading h2 em{color:#d8c69e}
 .folio-heading>p{font-size:12px;line-height:1.9;color:#b5c7b8;padding-bottom:5px}
-.folio-toolbar{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:20px;align-items:center;border-top:1px solid #ffffff29;border-bottom:1px solid #ffffff29;padding:16px 0}
+.folio-toolbar{max-width:1120px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 20px;align-items:center;border-top:1px solid #ffffff29;border-bottom:1px solid #ffffff29;padding:16px 0}
 .folio-mode-tabs{display:flex;gap:7px;flex-wrap:wrap}
 .folio-mode-tabs button{font-size:10px;padding:10px 15px;border:1px solid transparent;transition:background .2s}
 .folio-mode-tabs button[aria-pressed=true]{border-color:#d9bb8077;background:#d9bb8012;color:var(--gold)}
@@ -239,9 +239,13 @@ body.folio-screen-open #book-reader{z-index:300}
   .folio-note .buy-box{grid-column:2;grid-row:1 / span 4;margin:0;max-width:none;width:100%;align-self:center;justify-self:stretch}
 }
 @media (max-width:800px){
+  .folio-workbench{overflow-x:clip}
   .folio-heading{display:block}
   .folio-note{max-width:none;text-align:left;margin-top:8px}
   .folio-note p{font-size:13px}
+  .folio-toolbar{gap:10px 12px;justify-content:center}
+  .folio-navigation{flex-wrap:wrap;justify-content:center;gap:8px}
+  .folio-expand{white-space:normal}
 }
 @media (min-width:1000px){
   .animated-intro>.eyebrow,

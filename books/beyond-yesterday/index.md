@@ -1,4 +1,4 @@
-# Beyond Yesterday: A Bermuda Triangle Time Travel Novel
+# Beyond Yesterday — Time Travel Novel | Stephen F. Montagna
 
 > Beyond Yesterday by Stephen Francis Montagna is a post-apocalyptic time travel novel. To save the future, they must steal lives from the past.
 
@@ -6,7 +6,7 @@ Canonical: https://stephenfmontagnabooks.com/books/beyond-yesterday/
 Author: Stephen Francis Montagna  
 Updated: 2026-11-07
 
-After nuclear war, survivors reach into the past to repopulate the Earth, taking the pilots of Flight 19 from the Bermuda Triangle. A time travel novel.
+Beyond Yesterday by Stephen Francis Montagna: post-nuclear time travelers take Flight 19 from the Bermuda Triangle. Preview the flipbook or order.
 
 ## The book
 
@@ -66,8 +66,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/beyond-yes
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Beyond Yesterday: A Bermuda Triangle Time Travel Novel.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/beyond-yesterday/.
-- APA: Montagna, S. F. (2026, November 7). *Beyond Yesterday: A Bermuda Triangle Time Travel Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/beyond-yesterday/
+- MLA: Montagna, Stephen Francis. “Beyond Yesterday — Time Travel Novel.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/beyond-yesterday/.
+- APA: Montagna, S. F. (2026, November 7). *Beyond Yesterday — Time Travel Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/beyond-yesterday/
 - The novel: Montagna, Stephen Francis. *Beyond Yesterday*. Paperback, ISBN 978-1-970301-24-3.
 
 ## Keywords
