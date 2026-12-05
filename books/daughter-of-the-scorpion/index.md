@@ -40,7 +40,7 @@ The discovery of secret military papers exposes an Iraqi biological weapons prog
 
 ### Is there a trailer for Daughter of the Scorpion?
 
-Yes. The book trailer runs 3 minutes 12 seconds and was published on YouTube on 17 November 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
+Yes. The official trailer runs 2 minutes 57 seconds and was published on YouTube (@StephenFMontagna) on 27 November 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
 
 ### Who is Ayesha in Daughter of the Scorpion?
 

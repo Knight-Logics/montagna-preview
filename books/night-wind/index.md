@@ -44,7 +44,7 @@ Yes. Night Wind is book three, after [Birth of Wind](https://stephenfmontagnaboo
 
 ### Is there a trailer for Night Wind?
 
-Yes. It runs 3 minutes 29 seconds and was published on YouTube on 17 November 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
+Yes. The official trailer runs 3 minutes 14 seconds and was published on YouTube (@StephenFMontagna) on 4 December 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
 
 ### What are the ISBNs for Night Wind?
 

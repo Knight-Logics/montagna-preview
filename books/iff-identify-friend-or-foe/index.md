@@ -53,6 +53,10 @@ Yes. IFF: Identify Friend or Foe stands alone; no other book needs to be read fi
 
 Paperback: ISBN-13 978-1-970301-38-0. Hardback: ISBN-13 978-1-970301-39-7. Any bookshop can order it with the ISBN.
 
+### Is there an official book trailer for IFF: Identify Friend or Foe?
+
+Yes. The official book trailer runs 2 minutes 40 seconds and plays directly on this page (#official-trailer), in the [screening room](https://stephenfmontagnabooks.com/films/#trailer-iff-identify-friend-or-foe) and on Stephen Francis Montagna’s official YouTube channel (@StephenFMontagna).
+
 ### Where can I read or watch more about IFF: Identify Friend or Foe?
 
 Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/iff-identify-friend-or-foe/), with its characters and themes, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-iff-identify-friend-or-foe).

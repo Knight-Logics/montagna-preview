@@ -53,6 +53,10 @@ Yes. Beyond Yesterday stands alone; no other book needs to be read first.
 
 Paperback: ISBN-13 978-1-970301-24-3. Hardback: ISBN-13 978-1-970301-25-0. Any bookshop can order it with the ISBN.
 
+### Is there an official book trailer for Beyond Yesterday?
+
+Yes. The official book trailer runs 2 minutes 43 seconds and plays directly on this page (#official-trailer), in the [screening room](https://stephenfmontagnabooks.com/films/#trailer-beyond-yesterday) and on Stephen Francis Montagna’s official YouTube channel (@StephenFMontagna).
+
 ### Where can I read or watch more about Beyond Yesterday?
 
 Read the [editorial review](https://stephenfmontagnabooks.com/reviews/beyond-yesterday/) by Caroline Reyes and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/beyond-yesterday/), with its characters and themes, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-beyond-yesterday).

@@ -47,7 +47,7 @@ In the aftermath of the October 7, 2023 attack on Israel, with the United States
 
 ### Is there a trailer for The Vector?
 
-Yes. The official trailer runs 3 minutes 11 seconds and was published on YouTube on 17 November 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
+Yes. The official trailer runs 2 minutes 55 seconds and was published on YouTube (@StephenFMontagna) on 27 November 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
 
 ### Is The Vector a standalone novel?
 

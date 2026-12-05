@@ -49,6 +49,10 @@ Yes. IngramSpark sells Sandstorm in hardback (ISBN 978-1-970301-15-1) and in pap
 
 Paperback: ISBN-13 978-1-970301-14-4. Hardback: ISBN-13 978-1-970301-15-1. Any bookshop can order it with the ISBN.
 
+### Is there an official book trailer for Sandstorm?
+
+Yes. The official book trailer runs 2 minutes 41 seconds and plays directly on this page (#official-trailer), in the [screening room](https://stephenfmontagnabooks.com/films/#trailer-sandstorm) and on Stephen Francis Montagna’s official YouTube channel (@StephenFMontagna).
+
 ### Where can I read or watch more about Sandstorm?
 
 Read the [editorial review](https://stephenfmontagnabooks.com/reviews/sandstorm/) by Caroline Reyes, Resident Reviewer for Authors Choice LLC and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/sandstorm/), with its characters and themes, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-sandstorm).

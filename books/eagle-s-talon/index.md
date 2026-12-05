@@ -44,7 +44,7 @@ Yes. Eagle’s Talon is book one, and the author describes [The Scorpion Sting](
 
 ### Is there a trailer for Eagle’s Talon?
 
-Yes. The book trailer runs 2 minutes 46 seconds and was published on YouTube on 17 November 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
+Yes. The official trailer runs 2 minutes 31 seconds and was published on YouTube (@StephenFMontagna) on 27 November 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
 
 ### What are the ISBNs for Eagle’s Talon?
 

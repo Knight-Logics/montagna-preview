@@ -48,7 +48,7 @@ It helps. The author describes The Scorpion Sting as continuing where [Eagle’s
 
 ### Is there a trailer for The Scorpion Sting?
 
-Yes. It runs 3 minutes 32 seconds and was published on YouTube on 17 November 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
+Yes. The official trailer runs 3 minutes 16 seconds and was published on YouTube (@StephenFMontagna) on 27 November 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
 
 ### What are the ISBNs for The Scorpion Sting?
 

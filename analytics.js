@@ -101,6 +101,8 @@
     if (/^\/portfolio\//.test(path)) return 'portfolio';
     if (/^\/series\//.test(path)) return 'series';
     if (/^\/(collections|new-release)(\/|$)/.test(path)) return 'collections';
+    if (/^\/(films|trailers)(\/|$)/.test(path)) return 'films';
+    if (/^\/guides(\/|$)/.test(path)) return 'guides';
     return 'other';
   };
   const sendReaderEvent = (name, parameters) => {
@@ -151,7 +153,10 @@
     if (!trigger) return;
     const ytId = (trigger.dataset.yt || trigger.dataset.trailer || '').trim();
     if (!/^[A-Za-z0-9_-]{8,16}$/.test(ytId)) return;
-    sendReaderEvent('trailer_start', {trailer_id:ytId, video_provider:'youtube', placement:placementOf(trigger)});
+    const slug = (trigger.dataset.bookSlug || '').trim();
+    const params = {trailer_id:ytId, video_provider:'youtube', placement:placementOf(trigger)};
+    if (/^[a-z0-9-]{1,80}$/.test(slug)) params.book_slug = slug;
+    sendReaderEvent('trailer_start', params);
   }, true);
 
   const videoStates = new WeakMap();

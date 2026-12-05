@@ -49,6 +49,10 @@ The title refers to Trump Tower in New York, where the hostage crisis takes plac
 
 Paperback: ISBN-13 978-1-970301-16-8. Hardback: ISBN-13 978-1-970301-17-5. Any bookshop can order it with the ISBN.
 
+### Is there an official book trailer for Trump’s Brass Escalator?
+
+Yes. The official book trailer runs 2 minutes 46 seconds and plays directly on this page (#official-trailer), in the [screening room](https://stephenfmontagnabooks.com/films/#trailer-trump-s-brass-escalator) and on Stephen Francis Montagna’s official YouTube channel (@StephenFMontagna).
+
 ### Where can I read or watch more about Trump’s Brass Escalator?
 
 Read the [editorial review](https://stephenfmontagnabooks.com/reviews/trump-s-brass-escalator/) by Patricia L. Harmon, Senior Reviewer for BlueInk Review and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/trump-s-brass-escalator/), with its characters and themes, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-trump-s-brass-escalator).

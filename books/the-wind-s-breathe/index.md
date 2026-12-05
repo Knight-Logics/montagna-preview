@@ -48,7 +48,7 @@ Yes. The second novel begins centuries after [Birth of Wind](https://stephenfmon
 
 ### Is there a trailer for The Wind’s Breathe?
 
-Yes. The book trailer runs 3 minutes 5 seconds and was published on YouTube on 17 November 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
+Yes. The official trailer runs 2 minutes 50 seconds and was published on YouTube (@StephenFMontagna) on 27 November 2026. It plays on this page and in the [screening room](https://stephenfmontagnabooks.com/films/).
 
 ### What are the ISBNs for The Wind’s Breathe?
 

@@ -44,7 +44,7 @@ Women of samurai families who trained for battle are known as onna-bugeisha or o
 
 ### Is there a trailer for Birth of Wind?
 
-Yes. The official trailer runs 2 minutes 59 seconds and was published on YouTube on 17 November 2026. A separate 71-second film introduces the whole Wind Trilogy in the [screening room](https://stephenfmontagnabooks.com/films/).
+Yes. The official trailer runs 2 minutes 44 seconds and was published on YouTube (@StephenFMontagna) on 27 November 2026. A separate 71-second film introduces the whole Wind Trilogy in the [screening room](https://stephenfmontagnabooks.com/films/).
 
 ### Where does Birth of Wind fit in the Wind Trilogy?
 

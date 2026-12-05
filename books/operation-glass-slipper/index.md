@@ -49,9 +49,9 @@ Yes. Operation Glass Slipper stands alone; no other book needs to be read first.
 
 Paperback: ISBN-13 978-1-970301-40-3. Hardback: ISBN-13 978-1-970301-41-0. Any bookshop can order it with the ISBN.
 
-### Is there a book trailer for Operation Glass Slipper?
+### Is there an official book trailer for Operation Glass Slipper?
 
-Yes. Watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-operation-glass-slipper) on this site or on Stephen Francis Montagna’s YouTube channel (@StephenFMontagna).
+Yes. The official book trailer runs 2 minutes 55 seconds and plays directly on this page (#official-trailer), in the [screening room](https://stephenfmontagnabooks.com/films/#trailer-operation-glass-slipper) and on Stephen Francis Montagna’s official YouTube channel (@StephenFMontagna).
 
 ## Sources
 

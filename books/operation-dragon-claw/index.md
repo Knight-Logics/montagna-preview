@@ -49,6 +49,10 @@ Yes. Operation Dragon Claw stands alone; no other book needs to be read first. I
 
 Paperback: ISBN-13 978-1-970301-20-5. Hardback: ISBN-13 978-1-970301-23-6. Any bookshop can order it with the ISBN.
 
+### Is there an official book trailer for Operation Dragon Claw?
+
+Yes. The official book trailer runs 2 minutes 40 seconds and plays directly on this page (#official-trailer), in the [screening room](https://stephenfmontagnabooks.com/films/#trailer-operation-dragon-claw) and on Stephen Francis Montagna’s official YouTube channel (@StephenFMontagna).
+
 ### Where can I read or watch more about Operation Dragon Claw?
 
 Read the [editorial review](https://stephenfmontagnabooks.com/reviews/operation-dragon-claw/) by Amber Carlisle for GoodReads Professionals, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-operation-dragon-claw).

@@ -314,6 +314,91 @@ a.buy-format:hover em{background:#e6cd96}
 .about-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:24px}
 .review-actions{display:flex;flex-wrap:wrap;align-items:flex-start;gap:20px 28px;margin:0 0 32px}
 .review-actions .buy-box{margin:0;max-width:440px}
+
+/* ---------- 2026-12-04 Growth, Mobile CRO, Inline Video & WCAG AA Contrast Pass (Neon) ---------- */
+.buy-note,.buy-box .buy-note,.chapter-copy p.buy-note{opacity:1;color:#47534d}
+.buy-box.on-dark .buy-note,.animated-book-detail .buy-note,.green .chapter-copy p.buy-note{opacity:1;color:#d8c69e}
+.book-meta .eyebrow,.book-meta p{color:#47534d}
+.chapter-number{opacity:1;color:#4a5851}
+.green .chapter-number{opacity:1;color:#c2cdc5}
+.section.green .eyebrow,.section.green .section-heading .eyebrow{color:var(--gold)}
+.detail-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:14px 0 8px}
+.detail-copy>.buy-box{max-width:460px;margin:16px 0 14px}
+@media(max-width:760px){
+ .book-detail,.book-detail.animated-book-detail{padding:92px 5vw 38px}
+ .book-detail .breadcrumb{font-size:10px;margin-bottom:10px;gap:8px}
+ .book-detail .detail-grid{grid-template-columns:1fr;gap:12px}
+ .book-detail .detail-cover{min-height:0;padding:2px 0}
+ .book-detail .detail-cover>img{max-height:185px;width:auto;max-width:132px}
+ .book-detail .cover-caption{display:none}
+ .book-detail .detail-copy>.eyebrow{margin-bottom:5px;font-size:9px}
+ .book-detail .detail-copy h1{font-size:clamp(30px,7.8vw,38px);line-height:1.05}
+ .book-detail .detail-tagline{font-size:16px;line-height:1.35;margin:6px 0 5px;max-width:none}
+ .book-detail .byline{font-size:9px;margin:0 0 6px}
+ .book-detail .detail-copy>.buy-box{margin:6px 0 8px;gap:6px}
+ .book-detail .buy-format{padding:7px 8px}
+ .book-detail .buy-format b{font-size:16px}
+ .book-detail .buy-format em{margin-top:5px;padding:6px 4px;font-size:9px}
+ .book-detail .detail-actions{margin:6px 0 10px;gap:12px}
+ .book-detail .detail-facts{margin-top:16px}
+}
+.book-trailer-stage{border-top:1px solid rgba(217,187,128,.24);border-bottom:1px solid rgba(217,187,128,.24);padding:74px 8vw}
+.trailer-stage-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:48px;align-items:center}
+.trailer-stage-player{position:relative;aspect-ratio:16/9;width:100%;background:#04120f;box-shadow:0 24px 60px rgba(0,0,0,.45);border:1px solid rgba(217,187,128,.36);overflow:hidden}
+.trailer-stage-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.trailer-stage-copy .eyebrow{color:var(--gold);margin-bottom:14px}
+.trailer-stage-copy h2{font-size:clamp(32px,3.2vw,48px);margin:0 0 14px;color:var(--paper)}
+.trailer-stage-copy h2 em{color:#e4cca0}
+.trailer-stage-copy>p:not(.eyebrow){font-size:14px;color:#cdd8cf;line-height:1.75;margin:0 0 18px}
+.trailer-stage-links{display:flex;flex-wrap:wrap;gap:14px 24px;margin-top:18px;align-items:center}
+.trailer-stage-links .text-link{color:var(--gold);font-size:11px}
+@media(max-width:900px){
+ .book-trailer-stage{padding:52px 6vw}
+ .trailer-stage-grid{grid-template-columns:1fr;gap:26px}
+}
+.card-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 12px}
+.card-trailer-btn{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;min-height:30px;font:500 10px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#122b2a;border:1px solid #122b2a55;background:transparent;transition:background .2s,color .2s,border-color .2s}
+.card-trailer-btn:hover,.card-trailer-btn:focus-visible{background:var(--green);color:var(--gold);border-color:var(--green)}
+.films-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding-bottom:32px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.films-count{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#47534d}
+.guides-strip{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;padding:16px 8vw;background:#153635;color:#eef0e8;border-top:1px solid #ffffff1a;font-size:11px;letter-spacing:.07em}
+.guides-strip span{color:var(--gold);text-transform:uppercase;letter-spacing:.14em;font-size:10px}
+.guides-strip a{color:#f7f4ec;border-bottom:1px solid rgba(217,187,128,.6);padding-bottom:2px}
+.guides-strip a:hover{color:var(--gold)}
+.guide-hub-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.guide-hub-card{display:flex;flex-direction:column;justify-content:space-between;padding:34px 32px;background:#fffdf7;border:1px solid #dfd7c4;border-top:3px solid #997540;color:var(--ink);transition:transform .3s,box-shadow .3s}
+.guide-hub-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgba(12,36,36,.35)}
+.guide-hub-card .eyebrow{color:#6d5630;margin-bottom:14px}
+.guide-hub-card h2{font-size:clamp(30px,2.8vw,42px);margin:0 0 14px;color:var(--green)}
+.guide-hub-card p{font-size:14px;line-height:1.75;color:#3d4d46;margin:0 0 22px}
+.guide-hub-card .text-link{align-self:flex-start;color:#122b2a;font-size:11px}
+.guide-lanes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:26px}
+.guide-lane{background:#fffdf7;border:1px solid #dfd7c4;border-top:2px solid #997540;padding:24px 24px 20px;display:flex;flex-direction:column;gap:10px}
+.guide-lane .eyebrow{color:#6d5630}
+.guide-lane h3{font-size:28px;color:var(--green)}
+.guide-lane p{font-size:14px;line-height:1.7;color:#3d4d46}
+.guide-lane .buy-box{margin-top:auto}
+.guide-quote-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.guide-quote{margin:0;padding:26px 28px;background:#fffdf7;border-left:3px solid #997540;border-top:1px solid #e4dccb;border-right:1px solid #e4dccb;border-bottom:1px solid #e4dccb}
+.guide-quote p{font:italic 20px/1.55 var(--serif);color:var(--ink);margin:0 0 14px}
+.guide-quote footer{font-size:12px;color:#47534d;line-height:1.6}
+.guide-quote footer a{color:#122b2a;border-bottom:1px solid #997540}
+.guide-trailers-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.guide-trailer-card{display:flex;flex-direction:column;gap:14px}
+.guide-trailer-frame{position:relative;aspect-ratio:16/9;width:100%;background:#04120f;border:1px solid rgba(217,187,128,.35);overflow:hidden}
+.guide-trailer-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.guide-trailer-card h3{font-size:28px;color:var(--paper)}
+.guide-trailer-card p{font-size:13px;color:#cdd8cf;line-height:1.65}
+.guide-trailer-card .text-link{color:var(--gold);align-self:flex-start;font-size:11px}
+.guide-table-wrap{overflow-x:auto;margin-top:24px;border:1px solid #d7cfbe;background:#fffdf7}
+.guide-table{width:100%;border-collapse:collapse;font-size:14px;color:var(--ink)}
+.guide-table th,.guide-table td{padding:14px 16px;text-align:left;border-bottom:1px solid #e6dfd0;vertical-align:top}
+.guide-table th{background:#0c2424;color:#f7f4ec;font:600 10px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.guide-table td a{color:#122b2a;border-bottom:1px solid #997540;font-weight:500}
+@media(max-width:860px){
+ .guide-hub-grid,.guide-lanes,.guide-quote-grid,.guide-trailers-grid{grid-template-columns:1fr}
+ .guide-hub-card{padding:26px 22px}
+}
 /* Independently animated photographic worlds, with a static fallback underneath. */
 .living-scene{position:absolute;inset:0;z-index:-3;overflow:hidden;pointer-events:none;background:#102b2b;contain:strict}
 .scene-still,.scene-surface,.scene-life,.scene-vignette,.scene-grain{position:absolute;inset:0;width:100%;height:100%}
