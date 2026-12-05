@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/night-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The FBI finds Wind’s sword and an agent brings it to America, where the samurai bound to the blade must protect whoever holds it. Book 3 of the Wind Trilogy.
 
@@ -16,7 +16,7 @@ The FBI finds Wind’s sword and an agent brings it to America, where the samura
 - Series: Wind Trilogy, Book 3
 - Paperback: ISBN-13 978-1-970301-04-5
 - Hardback: ISBN-13 978-1-970301-05-2
-- Trailer: https://www.youtube.com/watch?v=Ty8m-8fCx0Y
+- Trailer: https://www.youtube.com/watch?v=2Lmi_uoLI9o
 
 **The sword crosses an ocean. The warrior’s duty follows.**
 
@@ -50,22 +50,24 @@ Yes. It runs 3 minutes 29 seconds and was published on YouTube on 17 November 20
 
 Paperback: ISBN-13 978-1-970301-04-5. Hardback: ISBN-13 978-1-970301-05-2. Any bookshop can order it with the ISBN.
 
-### Where can I read more about Night Wind?
+### Where can I read or watch more about Night Wind?
 
-Read the [editorial review](https://stephenfmontagnabooks.com/reviews/night-wind/) by Jon Carlisle for Pacific Book Review.
+Read the [editorial review](https://stephenfmontagnabooks.com/reviews/night-wind/) by Jon Carlisle for Pacific Book Review, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-night-wind).
 
 ## Sources
 
 - The author’s own description of Night Wind, given in full on this page
+- [Official book trailer for Night Wind on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=2Lmi_uoLI9o)
 - [Editorial review of Night Wind — Jon Carlisle, Pacific Book Review](https://stephenfmontagnabooks.com/reviews/night-wind/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-04-5; Hardback ISBN-13 978-1-970301-05-2
 - [Bookseller listing: Night Wind (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=2Y3RZWIwXEVK8eUMopHlDiBHGljzjW4RPZHG9yIM8rG)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Night Wind: Wind Trilogy Book 3, an FBI Samurai Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/night-wind/.
-- APA: Montagna, S. F. (2026, November 7). *Night Wind: Wind Trilogy Book 3, an FBI Samurai Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/night-wind/
+- MLA: Montagna, Stephen Francis. “Night Wind: Wind Trilogy Book 3, an FBI Samurai Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/night-wind/.
+- APA: Montagna, S. F. (2026, December 4). *Night Wind: Wind Trilogy Book 3, an FBI Samurai Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/night-wind/
 - The novel: Montagna, Stephen Francis. *Night Wind*. Paperback, ISBN 978-1-970301-04-5.
+- The trailer: Montagna, Stephen Francis. “Night Wind — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-04, https://www.youtube.com/watch?v=2Lmi_uoLI9o.
 
 ## Keywords
 

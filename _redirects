@@ -1,4 +1,5 @@
 # Old routes from the previous site layout -> the page that now holds the content (Cloudflare Pages / Netlify)
+/llm.txt /llms.txt 301
 /the-author /about/ 301
 /the-author/ /about/ 301
 /trailers /films/ 301

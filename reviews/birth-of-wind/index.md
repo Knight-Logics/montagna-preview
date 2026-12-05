@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/birth-of-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The full Pacific Book Review of Birth of Wind by Dan Holloway: book 1 of Stephen Francis Montagna’s female samurai Wind Trilogy, from Izanagi’s myth to 1333.
 
@@ -55,14 +55,15 @@ The [book page](https://stephenfmontagnabooks.com/books/birth-of-wind/) has the 
 
 - [The author’s own description of Birth of Wind](https://stephenfmontagnabooks.com/books/birth-of-wind/)
 - [Birth of Wind book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/birth-of-wind/#book-reader)
+- [Official book trailer for Birth of Wind on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=irs0yP0mksI)
 - [Editorial review of Birth of Wind — Dan Holloway, Pacific Book Review](https://stephenfmontagnabooks.com/reviews/birth-of-wind/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-00-7; Hardback ISBN-13 978-1-970301-01-4
 - [Bookseller listing: Birth Of Wind (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=cFPWj7UuXFwZMai2eW1QYOFlbddiq46evFxlfAyLhBs)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Birth of Wind Book Review — Pacific Book Review.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/birth-of-wind/.
-- APA: Montagna, S. F. (2026, November 7). *Birth of Wind Book Review — Pacific Book Review*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/birth-of-wind/
+- MLA: Montagna, Stephen Francis. “Birth of Wind Book Review — Pacific Book Review.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/birth-of-wind/.
+- APA: Montagna, S. F. (2026, December 4). *Birth of Wind Book Review — Pacific Book Review*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/birth-of-wind/
 - The novel: Montagna, Stephen Francis. *Birth of Wind*. Paperback, ISBN 978-1-970301-00-7.
 - The review: Dan Holloway. Review of *Birth of Wind*, by Stephen Francis Montagna. Pacific Book Review. Reproduced at https://stephenfmontagnabooks.com/reviews/birth-of-wind/.
 

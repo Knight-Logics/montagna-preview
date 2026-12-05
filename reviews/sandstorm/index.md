@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/sandstorm/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Read the full editorial review of Sandstorm, Stephen Francis Montagna’s Iran nuclear special forces thriller, by Caroline Reyes for Authors Choice LLC.
 
@@ -93,13 +93,14 @@ The [book page](https://stephenfmontagnabooks.com/books/sandstorm/) has the desc
 
 - [The author’s own description of Sandstorm](https://stephenfmontagnabooks.com/books/sandstorm/)
 - [Sandstorm book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/sandstorm/#book-reader)
+- [Official book trailer for Sandstorm on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=cZ_kicwtYsU)
 - [Editorial review of Sandstorm — Caroline Reyes, Resident Reviewer, Authors Choice LLC](https://stephenfmontagnabooks.com/reviews/sandstorm/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-14-4; Hardback ISBN-13 978-1-970301-15-1
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Sandstorm Book Review — Iran Nuclear Military Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/sandstorm/.
-- APA: Montagna, S. F. (2026, November 7). *Sandstorm Book Review — Iran Nuclear Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/sandstorm/
+- MLA: Montagna, Stephen Francis. “Sandstorm Book Review — Iran Nuclear Military Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/sandstorm/.
+- APA: Montagna, S. F. (2026, December 4). *Sandstorm Book Review — Iran Nuclear Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/sandstorm/
 - The novel: Montagna, Stephen Francis. *Sandstorm*. Paperback, ISBN 978-1-970301-14-4.
 - The review: Caroline Reyes. Review of *Sandstorm*, by Stephen Francis Montagna. Authors Choice LLC. Reproduced at https://stephenfmontagnabooks.com/reviews/sandstorm/.
 

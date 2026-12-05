@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The sequel to Sandstorm: robbers storm Trump Tower and seize the Vice-President before the U.N. sees the Iran evidence. Robert Walker is already inside.
 
@@ -15,6 +15,7 @@ The sequel to Sandstorm: robbers storm Trump Tower and seize the Vice-President 
 - Genre: Hostage rescue thriller
 - Paperback: ISBN-13 978-1-970301-16-8
 - Hardback: ISBN-13 978-1-970301-17-5
+- Trailer: https://www.youtube.com/watch?v=X4CmRo8bFU4
 
 **A hostage crisis interrupts a mission to expose the truth.**
 
@@ -48,22 +49,24 @@ The title refers to Trump Tower in New York, where the hostage crisis takes plac
 
 Paperback: ISBN-13 978-1-970301-16-8. Hardback: ISBN-13 978-1-970301-17-5. Any bookshop can order it with the ISBN.
 
-### Where can I read more about Trump’s Brass Escalator?
+### Where can I read or watch more about Trump’s Brass Escalator?
 
-Read the [editorial review](https://stephenfmontagnabooks.com/reviews/trump-s-brass-escalator/) by Patricia L. Harmon, Senior Reviewer for BlueInk Review and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/trump-s-brass-escalator/), with its characters and themes.
+Read the [editorial review](https://stephenfmontagnabooks.com/reviews/trump-s-brass-escalator/) by Patricia L. Harmon, Senior Reviewer for BlueInk Review and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/trump-s-brass-escalator/), with its characters and themes, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-trump-s-brass-escalator).
 
 ## Sources
 
 - The author’s own description of Trump’s Brass Escalator, given in full on this page
 - [Trump’s Brass Escalator book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/#book-reader)
+- [Official book trailer for Trump’s Brass Escalator on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=X4CmRo8bFU4)
 - [Editorial review of Trump’s Brass Escalator — Patricia L. Harmon, Senior Reviewer, BlueInk Review](https://stephenfmontagnabooks.com/reviews/trump-s-brass-escalator/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-16-8; Hardback ISBN-13 978-1-970301-17-5
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Trump’s Brass Escalator: A Trump Tower Hostage Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/.
-- APA: Montagna, S. F. (2026, November 7). *Trump’s Brass Escalator: A Trump Tower Hostage Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/
+- MLA: Montagna, Stephen Francis. “Trump’s Brass Escalator: A Trump Tower Hostage Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/.
+- APA: Montagna, S. F. (2026, December 4). *Trump’s Brass Escalator: A Trump Tower Hostage Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/
 - The novel: Montagna, Stephen Francis. *Trump’s Brass Escalator*. Paperback, ISBN 978-1-970301-16-8.
+- The trailer: Montagna, Stephen Francis. “Trump’s Brass Escalator — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-04, https://www.youtube.com/watch?v=X4CmRo8bFU4.
 
 ## Keywords
 

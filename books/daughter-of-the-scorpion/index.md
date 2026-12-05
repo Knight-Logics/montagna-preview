@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/daughter-of-the-scorpion/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Secret papers expose an Iraqi designer bioweapon that could end all life. Captain Robert Walker hunts the one woman who knows where it is. With trailer.
 
@@ -54,22 +54,24 @@ It is book 3 of 3. The reading order is [Eagle’s Talon](https://stephenfmontag
 
 Paperback: ISBN-13 978-1-970301-08-3. Hardback: ISBN-13 978-1-970301-09-0. Any bookshop can order it with the ISBN.
 
-### Where can I read more about Daughter of the Scorpion?
+### Where can I read or watch more about Daughter of the Scorpion?
 
-Read the [editorial review](https://stephenfmontagnabooks.com/reviews/daughter-of-the-scorpion/) by Caroline M. Reyes, Senior Resident Reviewer for Author’s Choice LLC.
+Read the [editorial review](https://stephenfmontagnabooks.com/reviews/daughter-of-the-scorpion/) by Caroline M. Reyes, Senior Resident Reviewer for Author’s Choice LLC, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-daughter-of-the-scorpion).
 
 ## Sources
 
 - The author’s own description of Daughter of the Scorpion, given in full on this page
+- [Official book trailer for Daughter of the Scorpion on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=kSLZMgifSlo)
 - [Editorial review of Daughter of the Scorpion — Caroline M. Reyes, Senior Resident Reviewer, Author’s Choice LLC](https://stephenfmontagnabooks.com/reviews/daughter-of-the-scorpion/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-08-3; Hardback ISBN-13 978-1-970301-09-0
 - [Bookseller listing: Daughter Of The Scorpion: Designer Biological Weapon of Mass Destruction (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=oL1I9wJ1JychdigKkVtsEJXIlndxKbgtiGxv6BvLwF6)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Daughter of the Scorpion: Iraq Bioweapon Military Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/daughter-of-the-scorpion/.
-- APA: Montagna, S. F. (2026, November 7). *Daughter of the Scorpion: Iraq Bioweapon Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/daughter-of-the-scorpion/
+- MLA: Montagna, Stephen Francis. “Daughter of the Scorpion: Iraq Bioweapon Military Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/daughter-of-the-scorpion/.
+- APA: Montagna, S. F. (2026, December 4). *Daughter of the Scorpion: Iraq Bioweapon Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/daughter-of-the-scorpion/
 - The novel: Montagna, Stephen Francis. *Daughter of the Scorpion*. Paperback, ISBN 978-1-970301-08-3.
+- The trailer: Montagna, Stephen Francis. “Daughter of the Scorpion — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=kSLZMgifSlo.
 
 ## Keywords
 

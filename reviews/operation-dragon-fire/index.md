@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/operation-dragon-fire/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Read the full editorial review of Operation Dragon Fire, Stephen Francis Montagna’s Dragon Fire troops thriller, by Santi Singh for AuthorsChoice LLC.
 
@@ -58,8 +58,8 @@ The [book page](https://stephenfmontagnabooks.com/books/operation-dragon-fire/) 
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Operation Dragon Fire Book Review — Military Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/operation-dragon-fire/.
-- APA: Montagna, S. F. (2026, November 7). *Operation Dragon Fire Book Review — Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/operation-dragon-fire/
+- MLA: Montagna, Stephen Francis. “Operation Dragon Fire Book Review — Military Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/operation-dragon-fire/.
+- APA: Montagna, S. F. (2026, December 4). *Operation Dragon Fire Book Review — Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/operation-dragon-fire/
 - The novel: Montagna, Stephen Francis. *Operation Dragon Fire*. Paperback, ISBN 978-1-970301-18-2.
 - The review: Santi Singh. Review of *Operation Dragon Fire*, by Stephen Francis Montagna. AuthorsChoice LLC. Reproduced at https://stephenfmontagnabooks.com/reviews/operation-dragon-fire/.
 

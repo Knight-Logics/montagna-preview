@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/eagle-s-talon/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Saddam Hussein sends assassins after the American President. Robert Walker’s Special Forces stop them, then go into Iraq for their leader. Scorpion book 1.
 
@@ -50,22 +50,24 @@ Yes. The book trailer runs 2 minutes 46 seconds and was published on YouTube on 
 
 Paperback: ISBN-13 978-1-970301-10-6. Hardback: ISBN-13 978-1-970301-11-3. Any bookshop can order it with the ISBN.
 
-### Where can I read more about Eagle’s Talon?
+### Where can I read or watch more about Eagle’s Talon?
 
-Read the [editorial review](https://stephenfmontagnabooks.com/reviews/eagle-s-talon/) by Caroline M. Reyes, Senior Resident Reviewer for Author’s Choice LLC.
+Read the [editorial review](https://stephenfmontagnabooks.com/reviews/eagle-s-talon/) by Caroline M. Reyes, Senior Resident Reviewer for Author’s Choice LLC, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-eagle-s-talon).
 
 ## Sources
 
 - The author’s own description of Eagle’s Talon, given in full on this page
+- [Official book trailer for Eagle’s Talon on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=ggWJuD2Q2K4)
 - [Editorial review of Eagle’s Talon — Caroline M. Reyes, Senior Resident Reviewer, Author’s Choice LLC](https://stephenfmontagnabooks.com/reviews/eagle-s-talon/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-10-6; Hardback ISBN-13 978-1-970301-11-3
 - [Bookseller listing: Eagle's Talon (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=ApnW4a5E6cGLqkQB6CAtcGPtOzsCnttOUMwtB1xc17r)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Eagle’s Talon: Scorpion Trilogy Book 1, a Military Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/eagle-s-talon/.
-- APA: Montagna, S. F. (2026, November 7). *Eagle’s Talon: Scorpion Trilogy Book 1, a Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/eagle-s-talon/
+- MLA: Montagna, Stephen Francis. “Eagle’s Talon: Scorpion Trilogy Book 1, a Military Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/eagle-s-talon/.
+- APA: Montagna, S. F. (2026, December 4). *Eagle’s Talon: Scorpion Trilogy Book 1, a Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/eagle-s-talon/
 - The novel: Montagna, Stephen Francis. *Eagle’s Talon*. Paperback, ISBN 978-1-970301-10-6.
+- The trailer: Montagna, Stephen Francis. “Eagle’s Talon — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=ggWJuD2Q2K4.
 
 ## Keywords
 

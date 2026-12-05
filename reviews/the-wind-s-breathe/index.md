@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The full Pacific Book Review of The Wind’s Breathe by Alexandra Pierce: book two of Stephen Francis Montagna’s Wind Trilogy, a cursed sword in 1996 Japan.
 
@@ -54,14 +54,15 @@ The [book page](https://stephenfmontagnabooks.com/books/the-wind-s-breathe/) has
 ## Sources
 
 - [The author’s own description of The Wind’s Breathe](https://stephenfmontagnabooks.com/books/the-wind-s-breathe/)
+- [Official book trailer for The Wind’s Breathe on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=wKYLvfWFBew)
 - [Editorial review of The Wind’s Breathe — Alexandra Pierce, Pacific Book Review](https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-02-1; Hardback ISBN-13 978-1-970301-03-8
 - [Bookseller listing: The Wind's Breathe (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=wTycvMsg90lKl1sH6QfyXiv5G6jXRQdrJlwXuBccgNt)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Wind’s Breathe Book Review — Wind Trilogy Book 2.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/.
-- APA: Montagna, S. F. (2026, November 7). *The Wind’s Breathe Book Review — Wind Trilogy Book 2*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/
+- MLA: Montagna, Stephen Francis. “The Wind’s Breathe Book Review — Wind Trilogy Book 2.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/.
+- APA: Montagna, S. F. (2026, December 4). *The Wind’s Breathe Book Review — Wind Trilogy Book 2*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/
 - The novel: Montagna, Stephen Francis. *The Wind’s Breathe*. Paperback, ISBN 978-1-970301-02-1.
 - The review: Alexandra Pierce. Review of *The Wind’s Breathe*, by Stephen Francis Montagna. Pacific Book Review. Reproduced at https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/.
 

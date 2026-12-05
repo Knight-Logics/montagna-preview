@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/daughter-of-the-scorpion/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The full editorial review of Daughter of the Scorpion, book 3 of Stephen Francis Montagna’s Scorpion Trilogy, by Caroline M. Reyes for Author’s Choice LLC.
 
@@ -66,14 +66,15 @@ The [book page](https://stephenfmontagnabooks.com/books/daughter-of-the-scorpion
 ## Sources
 
 - [The author’s own description of Daughter of the Scorpion](https://stephenfmontagnabooks.com/books/daughter-of-the-scorpion/)
+- [Official book trailer for Daughter of the Scorpion on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=kSLZMgifSlo)
 - [Editorial review of Daughter of the Scorpion — Caroline M. Reyes, Senior Resident Reviewer, Author’s Choice LLC](https://stephenfmontagnabooks.com/reviews/daughter-of-the-scorpion/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-08-3; Hardback ISBN-13 978-1-970301-09-0
 - [Bookseller listing: Daughter Of The Scorpion: Designer Biological Weapon of Mass Destruction (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=oL1I9wJ1JychdigKkVtsEJXIlndxKbgtiGxv6BvLwF6)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Daughter of the Scorpion Book Review — Scorpion Trilogy.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/daughter-of-the-scorpion/.
-- APA: Montagna, S. F. (2026, November 7). *Daughter of the Scorpion Book Review — Scorpion Trilogy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/daughter-of-the-scorpion/
+- MLA: Montagna, Stephen Francis. “Daughter of the Scorpion Book Review — Scorpion Trilogy.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/daughter-of-the-scorpion/.
+- APA: Montagna, S. F. (2026, December 4). *Daughter of the Scorpion Book Review — Scorpion Trilogy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/daughter-of-the-scorpion/
 - The novel: Montagna, Stephen Francis. *Daughter of the Scorpion*. Paperback, ISBN 978-1-970301-08-3.
 - The review: Caroline M. Reyes. Review of *Daughter of the Scorpion*, by Stephen Francis Montagna. Author’s Choice LLC. Reproduced at https://stephenfmontagnabooks.com/reviews/daughter-of-the-scorpion/.
 

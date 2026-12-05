@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/sandstorm/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 A rogue Russian admiral sells Iran nuclear-tipped submarine missiles. U.S. special operators go in to destroy them and bring out the proof. A Walker thriller.
 
@@ -15,6 +15,7 @@ A rogue Russian admiral sells Iran nuclear-tipped submarine missiles. U.S. speci
 - Genre: Special forces nuclear thriller
 - Paperback: ISBN-13 978-1-970301-14-4
 - Hardback: ISBN-13 978-1-970301-15-1
+- Trailer: https://www.youtube.com/watch?v=cZ_kicwtYsU
 
 **A covert mission into Iran to stop a nuclear threat.**
 
@@ -48,22 +49,24 @@ Yes. IngramSpark sells Sandstorm in hardback (ISBN 978-1-970301-15-1) and in pap
 
 Paperback: ISBN-13 978-1-970301-14-4. Hardback: ISBN-13 978-1-970301-15-1. Any bookshop can order it with the ISBN.
 
-### Where can I read more about Sandstorm?
+### Where can I read or watch more about Sandstorm?
 
-Read the [editorial review](https://stephenfmontagnabooks.com/reviews/sandstorm/) by Caroline Reyes, Resident Reviewer for Authors Choice LLC and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/sandstorm/), with its characters and themes.
+Read the [editorial review](https://stephenfmontagnabooks.com/reviews/sandstorm/) by Caroline Reyes, Resident Reviewer for Authors Choice LLC and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/sandstorm/), with its characters and themes, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-sandstorm).
 
 ## Sources
 
 - The author’s own description of Sandstorm, given in full on this page
 - [Sandstorm book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/sandstorm/#book-reader)
+- [Official book trailer for Sandstorm on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=cZ_kicwtYsU)
 - [Editorial review of Sandstorm — Caroline Reyes, Resident Reviewer, Authors Choice LLC](https://stephenfmontagnabooks.com/reviews/sandstorm/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-14-4; Hardback ISBN-13 978-1-970301-15-1
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Sandstorm: An Iran Nuclear Special Forces Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/sandstorm/.
-- APA: Montagna, S. F. (2026, November 7). *Sandstorm: An Iran Nuclear Special Forces Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/sandstorm/
+- MLA: Montagna, Stephen Francis. “Sandstorm: An Iran Nuclear Special Forces Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/sandstorm/.
+- APA: Montagna, S. F. (2026, December 4). *Sandstorm: An Iran Nuclear Special Forces Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/sandstorm/
 - The novel: Montagna, Stephen Francis. *Sandstorm*. Paperback, ISBN 978-1-970301-14-4.
+- The trailer: Montagna, Stephen Francis. “Sandstorm — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-04, https://www.youtube.com/watch?v=cZ_kicwtYsU.
 
 ## Keywords
 

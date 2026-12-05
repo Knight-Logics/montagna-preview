@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Read the full editorial review of The Scorpion Sting, from Stephen Francis Montagna’s Scorpion Trilogy, by Daniel P. Whitaker for Author’s Choice LLC.
 
@@ -64,13 +64,14 @@ The [book page](https://stephenfmontagnabooks.com/books/the-scorpion-sting/) has
 ## Sources
 
 - [The author’s own description of The Scorpion Sting](https://stephenfmontagnabooks.com/books/the-scorpion-sting/)
+- [Official book trailer for The Scorpion Sting on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=XgwzDz-Adsg)
 - [Editorial review of The Scorpion Sting — Daniel P. Whitaker, Resident Reviewer, Author’s Choice LLC](https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-06-9; Hardback ISBN-13 978-1-970301-07-6
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Scorpion Sting Book Review — Scorpion Trilogy.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/.
-- APA: Montagna, S. F. (2026, November 7). *The Scorpion Sting Book Review — Scorpion Trilogy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/
+- MLA: Montagna, Stephen Francis. “The Scorpion Sting Book Review — Scorpion Trilogy.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/.
+- APA: Montagna, S. F. (2026, December 4). *The Scorpion Sting Book Review — Scorpion Trilogy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/
 - The novel: Montagna, Stephen Francis. *The Scorpion Sting*. Paperback, ISBN 978-1-970301-06-9.
 - The review: Daniel P. Whitaker. Review of *The Scorpion Sting*, by Stephen Francis Montagna. Author’s Choice LLC. Reproduced at https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/.
 

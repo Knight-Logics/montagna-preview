@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/night-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The full Pacific Book Review of Night Wind by Jon Carlisle: the last book of Stephen Francis Montagna’s Wind Trilogy, where samurai legend meets an FBI agent.
 
@@ -52,14 +52,15 @@ The [book page](https://stephenfmontagnabooks.com/books/night-wind/) has the des
 ## Sources
 
 - [The author’s own description of Night Wind](https://stephenfmontagnabooks.com/books/night-wind/)
+- [Official book trailer for Night Wind on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=2Lmi_uoLI9o)
 - [Editorial review of Night Wind — Jon Carlisle, Pacific Book Review](https://stephenfmontagnabooks.com/reviews/night-wind/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-04-5; Hardback ISBN-13 978-1-970301-05-2
 - [Bookseller listing: Night Wind (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=2Y3RZWIwXEVK8eUMopHlDiBHGljzjW4RPZHG9yIM8rG)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Night Wind Book Review — Wind Trilogy Book 3.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/night-wind/.
-- APA: Montagna, S. F. (2026, November 7). *Night Wind Book Review — Wind Trilogy Book 3*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/night-wind/
+- MLA: Montagna, Stephen Francis. “Night Wind Book Review — Wind Trilogy Book 3.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/night-wind/.
+- APA: Montagna, S. F. (2026, December 4). *Night Wind Book Review — Wind Trilogy Book 3*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/night-wind/
 - The novel: Montagna, Stephen Francis. *Night Wind*. Paperback, ISBN 978-1-970301-04-5.
 - The review: Jon Carlisle. Review of *Night Wind*, by Stephen Francis Montagna. Pacific Book Review. Reproduced at https://stephenfmontagnabooks.com/reviews/night-wind/.
 

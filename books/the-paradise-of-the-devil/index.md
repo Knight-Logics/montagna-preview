@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 He killed Castro to save Cuba—now Cuba wants him dead. A coup, a civilian uprising and a Cuban Missile Crisis secret in a political thriller.
 
@@ -65,8 +65,8 @@ Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/the-paradi
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Paradise of the Devil: A Cuba Coup Political Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/.
-- APA: Montagna, S. F. (2026, November 7). *The Paradise of the Devil: A Cuba Coup Political Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/
+- MLA: Montagna, Stephen Francis. “The Paradise of the Devil: A Cuba Coup Political Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/.
+- APA: Montagna, S. F. (2026, December 4). *The Paradise of the Devil: A Cuba Coup Political Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/
 - The novel: Montagna, Stephen Francis. *The Paradise of the Devil*. Paperback, ISBN 978-1-970301-28-1.
 
 ## Keywords

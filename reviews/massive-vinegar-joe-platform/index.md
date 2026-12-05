@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/massive-vinegar-joe-platform/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The full editorial review of Massive Vinegar Joe Platform, Stephen Francis Montagna’s China–Taiwan Pacific thriller, by Olivia Johnson for PacificReviews.
 
@@ -67,8 +67,8 @@ The [book page](https://stephenfmontagnabooks.com/books/massive-vinegar-joe-plat
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Massive Vinegar Joe Platform Book Review.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/massive-vinegar-joe-platform/.
-- APA: Montagna, S. F. (2026, November 7). *Massive Vinegar Joe Platform Book Review*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/massive-vinegar-joe-platform/
+- MLA: Montagna, Stephen Francis. “Massive Vinegar Joe Platform Book Review.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/massive-vinegar-joe-platform/.
+- APA: Montagna, S. F. (2026, December 4). *Massive Vinegar Joe Platform Book Review*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/massive-vinegar-joe-platform/
 - The novel: Montagna, Stephen Francis. *Massive Vinegar Joe Platform*. Paperback, ISBN 978-1-970301-12-0.
 - The review: Olivia Johnson. Review of *Massive Vinegar Joe Platform*, by Stephen Francis Montagna. PacificReviews. Reproduced at https://stephenfmontagnabooks.com/reviews/massive-vinegar-joe-platform/.
 

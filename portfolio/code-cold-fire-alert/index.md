@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/code-cold-fire-alert/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Turn the pages of the Code Cold Fire Alert portfolio: a weapons-destruction plant, a spill, crews sworn to stay inside, and a colonel who goes in alone.
 
@@ -36,8 +36,8 @@ The Code Cold Fire Alert [book page](https://stephenfmontagnabooks.com/books/cod
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Code Cold Fire Alert Book Portfolio &amp; Flipbook.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/portfolio/code-cold-fire-alert/.
-- APA: Montagna, S. F. (2026, November 7). *Code Cold Fire Alert Book Portfolio &amp; Flipbook*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/code-cold-fire-alert/
+- MLA: Montagna, Stephen Francis. “Code Cold Fire Alert Book Portfolio &amp; Flipbook.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/code-cold-fire-alert/.
+- APA: Montagna, S. F. (2026, December 4). *Code Cold Fire Alert Book Portfolio &amp; Flipbook*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/code-cold-fire-alert/
 - The novel: Montagna, Stephen Francis. *Code Cold Fire Alert*. Paperback, ISBN 978-1-970301-26-7.
 
 ## Keywords

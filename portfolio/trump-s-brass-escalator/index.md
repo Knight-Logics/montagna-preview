@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/trump-s-brass-escalator/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The Trump’s Brass Escalator portfolio: President Albert Cole, Vice President Mary Hirshfield, Lt. Robert Walker, the Trump Tower siege and its themes.
 
@@ -56,13 +56,14 @@ The Trump’s Brass Escalator [book page](https://stephenfmontagnabooks.com/book
 
 - [The author’s own description of Trump’s Brass Escalator](https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/)
 - [Trump’s Brass Escalator book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/#book-reader)
+- [Official book trailer for Trump’s Brass Escalator on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=X4CmRo8bFU4)
 - [Editorial review of Trump’s Brass Escalator — Patricia L. Harmon, Senior Reviewer, BlueInk Review](https://stephenfmontagnabooks.com/reviews/trump-s-brass-escalator/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-16-8; Hardback ISBN-13 978-1-970301-17-5
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Trump’s Brass Escalator Portfolio: Characters &amp; Themes.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/portfolio/trump-s-brass-escalator/.
-- APA: Montagna, S. F. (2026, November 7). *Trump’s Brass Escalator Portfolio: Characters &amp; Themes*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/trump-s-brass-escalator/
+- MLA: Montagna, Stephen Francis. “Trump’s Brass Escalator Portfolio: Characters &amp; Themes.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/trump-s-brass-escalator/.
+- APA: Montagna, S. F. (2026, December 4). *Trump’s Brass Escalator Portfolio: Characters &amp; Themes*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/trump-s-brass-escalator/
 - The novel: Montagna, Stephen Francis. *Trump’s Brass Escalator*. Paperback, ISBN 978-1-970301-16-8.
 
 ## Keywords

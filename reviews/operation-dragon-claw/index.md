@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/operation-dragon-claw/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The full editorial review of Operation Dragon Claw, Stephen Francis Montagna’s La Palma mega-tsunami thriller, by Amber Carlisle, in readable text.
 
@@ -50,14 +50,15 @@ The [book page](https://stephenfmontagnabooks.com/books/operation-dragon-claw/) 
 ## Sources
 
 - [The author’s own description of Operation Dragon Claw](https://stephenfmontagnabooks.com/books/operation-dragon-claw/)
+- [Official book trailer for Operation Dragon Claw on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=pO6adGoakfI)
 - [Editorial review of Operation Dragon Claw — Amber Carlisle, GoodReads Professionals](https://stephenfmontagnabooks.com/reviews/operation-dragon-claw/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-20-5; Hardback ISBN-13 978-1-970301-23-6
 - [Bookseller listing: OPERATION DRAGON CLAW (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=fITtykIBLSma6zmI4ngjBH9e6CMfHM3OQXe0EszvS3Z)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Operation Dragon Claw Book Review — Tsunami Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/operation-dragon-claw/.
-- APA: Montagna, S. F. (2026, November 7). *Operation Dragon Claw Book Review — Tsunami Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/operation-dragon-claw/
+- MLA: Montagna, Stephen Francis. “Operation Dragon Claw Book Review — Tsunami Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/operation-dragon-claw/.
+- APA: Montagna, S. F. (2026, December 4). *Operation Dragon Claw Book Review — Tsunami Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/operation-dragon-claw/
 - The novel: Montagna, Stephen Francis. *Operation Dragon Claw*. Paperback, ISBN 978-1-970301-20-5.
 - The review: Amber Carlisle. Review of *Operation Dragon Claw*, by Stephen Francis Montagna. GoodReads Professionals. Reproduced at https://stephenfmontagnabooks.com/reviews/operation-dragon-claw/.
 

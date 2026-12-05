@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/code-cold-fire-alert/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 A spill inside a U.S. chemical and biological weapons destruction plant, crews ordered to die in place, and one colonel ready to fire the safeguard by hand.
 
@@ -62,8 +62,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/code-cold-
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Code Cold Fire Alert: A Chemical Weapons Techno-Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/code-cold-fire-alert/.
-- APA: Montagna, S. F. (2026, November 7). *Code Cold Fire Alert: A Chemical Weapons Techno-Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/code-cold-fire-alert/
+- MLA: Montagna, Stephen Francis. “Code Cold Fire Alert: A Chemical Weapons Techno-Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/code-cold-fire-alert/.
+- APA: Montagna, S. F. (2026, December 4). *Code Cold Fire Alert: A Chemical Weapons Techno-Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/code-cold-fire-alert/
 - The novel: Montagna, Stephen Francis. *Code Cold Fire Alert*. Paperback, ISBN 978-1-970301-26-7.
 
 ## Keywords

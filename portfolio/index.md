@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Turn the pages of twelve Stephen Francis Montagna book portfolios: synopses, characters, themes and settings for the thrillers and Birth of Wind.
 
@@ -26,8 +26,8 @@ No. A portfolio describes the novel—its story, characters and themes—rather 
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Book Portfolios &amp; Flipbooks — Stephen Francis Montagna.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/portfolio/.
-- APA: Montagna, S. F. (2026, November 7). *Book Portfolios &amp; Flipbooks — Stephen Francis Montagna*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/
+- MLA: Montagna, Stephen Francis. “Book Portfolios &amp; Flipbooks — Stephen Francis Montagna.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/.
+- APA: Montagna, S. F. (2026, December 4). *Book Portfolios &amp; Flipbooks — Stephen Francis Montagna*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/
 
 ## Keywords
 

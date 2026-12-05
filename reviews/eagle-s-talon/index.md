@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/eagle-s-talon/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Read the full editorial review of Eagle’s Talon, book one of Stephen Francis Montagna’s Scorpion Trilogy, by Caroline M. Reyes for Author’s Choice LLC.
 
@@ -62,14 +62,15 @@ The [book page](https://stephenfmontagnabooks.com/books/eagle-s-talon/) has the 
 ## Sources
 
 - [The author’s own description of Eagle’s Talon](https://stephenfmontagnabooks.com/books/eagle-s-talon/)
+- [Official book trailer for Eagle’s Talon on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=ggWJuD2Q2K4)
 - [Editorial review of Eagle’s Talon — Caroline M. Reyes, Senior Resident Reviewer, Author’s Choice LLC](https://stephenfmontagnabooks.com/reviews/eagle-s-talon/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-10-6; Hardback ISBN-13 978-1-970301-11-3
 - [Bookseller listing: Eagle's Talon (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=ApnW4a5E6cGLqkQB6CAtcGPtOzsCnttOUMwtB1xc17r)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Eagle’s Talon Book Review — Scorpion Trilogy Book 1.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/eagle-s-talon/.
-- APA: Montagna, S. F. (2026, November 7). *Eagle’s Talon Book Review — Scorpion Trilogy Book 1*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/eagle-s-talon/
+- MLA: Montagna, Stephen Francis. “Eagle’s Talon Book Review — Scorpion Trilogy Book 1.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/eagle-s-talon/.
+- APA: Montagna, S. F. (2026, December 4). *Eagle’s Talon Book Review — Scorpion Trilogy Book 1*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/eagle-s-talon/
 - The novel: Montagna, Stephen Francis. *Eagle’s Talon*. Paperback, ISBN 978-1-970301-10-6.
 - The review: Caroline M. Reyes. Review of *Eagle’s Talon*, by Stephen Francis Montagna. Author’s Choice LLC. Reproduced at https://stephenfmontagnabooks.com/reviews/eagle-s-talon/.
 

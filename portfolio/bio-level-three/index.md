@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/bio-level-three/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The Bio-Level Three portfolio: Lt. Robert Walker and Sgt. Dorothy Ramirez, a 1998 mission from Port Said into Libya, and themes of duty and sacrifice.
 
@@ -56,13 +56,14 @@ The Bio-Level Three [book page](https://stephenfmontagnabooks.com/books/bio-leve
 
 - [The author’s own description of Bio-Level Three](https://stephenfmontagnabooks.com/books/bio-level-three/)
 - [Bio-Level Three book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/bio-level-three/#book-reader)
+- [Official book trailer for Bio-Level Three on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=j2v2cs2AFhc)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-22-9; Hardback ISBN-13 978-1-970301-21-2
 - [Bookseller listing: Bio-Level Three (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=EFmbpdSMHWrFYmPsx3jMY1ZOqCBVk3fcxpRqthidh0v)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Bio-Level Three Portfolio: Characters, Setting &amp; Themes.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/portfolio/bio-level-three/.
-- APA: Montagna, S. F. (2026, November 7). *Bio-Level Three Portfolio: Characters, Setting &amp; Themes*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/bio-level-three/
+- MLA: Montagna, Stephen Francis. “Bio-Level Three Portfolio: Characters, Setting &amp; Themes.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/bio-level-three/.
+- APA: Montagna, S. F. (2026, December 4). *Bio-Level Three Portfolio: Characters, Setting &amp; Themes*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/bio-level-three/
 - The novel: Montagna, Stephen Francis. *Bio-Level Three*. Paperback, ISBN 978-1-970301-22-9.
 
 ## Keywords

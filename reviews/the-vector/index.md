@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/the-vector/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The full editorial review of The Vector, Stephen Francis Montagna’s post–October 7 bioterror thriller, by Darwin Jenkins for Authors Choice LLC.
 
@@ -58,14 +58,15 @@ The [book page](https://stephenfmontagnabooks.com/books/the-vector/) has the des
 ## Sources
 
 - [The author’s own description of The Vector](https://stephenfmontagnabooks.com/books/the-vector/)
+- [Official book trailer for The Vector on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=1yzh-fP3NOQ)
 - [Editorial review of The Vector — Darwin Jenkins, Authors Choice LLC](https://stephenfmontagnabooks.com/reviews/the-vector/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-32-8; Hardback ISBN-13 978-1-970301-33-5
 - [Bookseller listing: The Vector (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=fyhiQfPMx9ki9h4AEz9YBX59TWt3N2VHr1FuHou5DkG)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Vector Book Review — Iran Bioterror Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/the-vector/.
-- APA: Montagna, S. F. (2026, November 7). *The Vector Book Review — Iran Bioterror Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-vector/
+- MLA: Montagna, Stephen Francis. “The Vector Book Review — Iran Bioterror Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/the-vector/.
+- APA: Montagna, S. F. (2026, December 4). *The Vector Book Review — Iran Bioterror Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-vector/
 - The novel: Montagna, Stephen Francis. *The Vector*. Paperback, ISBN 978-1-970301-32-8.
 - The review: Darwin Jenkins. Review of *The Vector*, by Stephen Francis Montagna. Authors Choice LLC. Reproduced at https://stephenfmontagnabooks.com/reviews/the-vector/.
 

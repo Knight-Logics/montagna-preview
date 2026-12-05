@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-scorpion-sting/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Saddam Hussein sends a new cell into the U.S. to kill the captured operative and the soldiers who took him. Walker’s team hunts it. Continues Eagle’s Talon.
 
@@ -54,21 +54,23 @@ Yes. It runs 3 minutes 32 seconds and was published on YouTube on 17 November 20
 
 Paperback: ISBN-13 978-1-970301-06-9. Hardback: ISBN-13 978-1-970301-07-6. Any bookshop can order it with the ISBN.
 
-### Where can I read more about The Scorpion Sting?
+### Where can I read or watch more about The Scorpion Sting?
 
-Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/) by Daniel P. Whitaker, Resident Reviewer for Author’s Choice LLC.
+Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/) by Daniel P. Whitaker, Resident Reviewer for Author’s Choice LLC, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-the-scorpion-sting).
 
 ## Sources
 
 - The author’s own description of The Scorpion Sting, given in full on this page
+- [Official book trailer for The Scorpion Sting on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=XgwzDz-Adsg)
 - [Editorial review of The Scorpion Sting — Daniel P. Whitaker, Resident Reviewer, Author’s Choice LLC](https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-06-9; Hardback ISBN-13 978-1-970301-07-6
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Scorpion Sting: A Special Forces Military Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/the-scorpion-sting/.
-- APA: Montagna, S. F. (2026, November 7). *The Scorpion Sting: A Special Forces Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-scorpion-sting/
+- MLA: Montagna, Stephen Francis. “The Scorpion Sting: A Special Forces Military Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/the-scorpion-sting/.
+- APA: Montagna, S. F. (2026, December 4). *The Scorpion Sting: A Special Forces Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-scorpion-sting/
 - The novel: Montagna, Stephen Francis. *The Scorpion Sting*. Paperback, ISBN 978-1-970301-06-9.
+- The trailer: Montagna, Stephen Francis. “The Scorpion Sting — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=XgwzDz-Adsg.
 
 ## Keywords
 

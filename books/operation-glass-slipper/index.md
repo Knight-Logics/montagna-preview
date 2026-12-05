@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/operation-glass-slipper/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 A doctor engineers a carbon-eating microbe from crude oil to clean the air, until terrorists see a bioweapon in it. A science thriller by Stephen F. Montagna.
 
@@ -49,17 +49,23 @@ Yes. Operation Glass Slipper stands alone; no other book needs to be read first.
 
 Paperback: ISBN-13 978-1-970301-40-3. Hardback: ISBN-13 978-1-970301-41-0. Any bookshop can order it with the ISBN.
 
+### Is there a book trailer for Operation Glass Slipper?
+
+Yes. Watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-operation-glass-slipper) on this site or on Stephen Francis Montagna’s YouTube channel (@StephenFMontagna).
+
 ## Sources
 
 - The author’s own description of Operation Glass Slipper, given in full on this page
+- [Official book trailer for Operation Glass Slipper on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=bO1Mx-vX1-8)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-40-3; Hardback ISBN-13 978-1-970301-41-0
 - [Bookseller listing: Operation Glass Slipper (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=hJHDk2urmDuAexXLymeIX7oEjuddwsTgQhJYVFIHHvE)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Operation Glass Slipper: A Carbon Microbe Bioterror Thriller.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/operation-glass-slipper/.
-- APA: Montagna, S. F. (2026, November 7). *Operation Glass Slipper: A Carbon Microbe Bioterror Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/operation-glass-slipper/
+- MLA: Montagna, Stephen Francis. “Operation Glass Slipper: A Carbon Microbe Bioterror Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/operation-glass-slipper/.
+- APA: Montagna, S. F. (2026, December 4). *Operation Glass Slipper: A Carbon Microbe Bioterror Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/operation-glass-slipper/
 - The novel: Montagna, Stephen Francis. *Operation Glass Slipper*. Paperback, ISBN 978-1-970301-40-3.
+- The trailer: Montagna, Stephen Francis. “Operation Glass Slipper — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=bO1Mx-vX1-8.
 
 ## Keywords
 

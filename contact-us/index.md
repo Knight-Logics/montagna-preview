@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/contact-us/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Contact author Stephen Francis Montagna: reader questions, bookshop and event enquiries, press and interview requests, and permission or rights enquiries.
 
@@ -23,8 +23,8 @@ Send the passage and how you would like to use it through this page. The [copyri
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Contact Stephen Francis Montagna — Readers, Press &amp; Events.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/contact-us/.
-- APA: Montagna, S. F. (2026, November 7). *Contact Stephen Francis Montagna — Readers, Press &amp; Events*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/contact-us/
+- MLA: Montagna, Stephen Francis. “Contact Stephen Francis Montagna — Readers, Press &amp; Events.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/contact-us/.
+- APA: Montagna, S. F. (2026, December 4). *Contact Stephen Francis Montagna — Readers, Press &amp; Events*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/contact-us/
 
 ## Keywords
 

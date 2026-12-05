@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-vector/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 After October 7, Iran hides a bioweapon in the false teeth of eight volunteers and sends them through Mexico toward eight U.S. cities. A bioterror thriller.
 
@@ -57,22 +57,24 @@ Yes. The Vector stands alone; no other book needs to be read first.
 
 Paperback: ISBN-13 978-1-970301-32-8. Hardback: ISBN-13 978-1-970301-33-5. Any bookshop can order it with the ISBN.
 
-### Where can I read more about The Vector?
+### Where can I read or watch more about The Vector?
 
-Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-vector/) by Darwin Jenkins for Authors Choice LLC.
+Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-vector/) by Darwin Jenkins for Authors Choice LLC, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-the-vector).
 
 ## Sources
 
 - The author’s own description of The Vector, given in full on this page
+- [Official book trailer for The Vector on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=1yzh-fP3NOQ)
 - [Editorial review of The Vector — Darwin Jenkins, Authors Choice LLC](https://stephenfmontagnabooks.com/reviews/the-vector/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-32-8; Hardback ISBN-13 978-1-970301-33-5
 - [Bookseller listing: The Vector (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=fyhiQfPMx9ki9h4AEz9YBX59TWt3N2VHr1FuHou5DkG)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Vector: An Iran Bioterror Thriller After October 7.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/the-vector/.
-- APA: Montagna, S. F. (2026, November 7). *The Vector: An Iran Bioterror Thriller After October 7*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-vector/
+- MLA: Montagna, Stephen Francis. “The Vector: An Iran Bioterror Thriller After October 7.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/the-vector/.
+- APA: Montagna, S. F. (2026, December 4). *The Vector: An Iran Bioterror Thriller After October 7*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-vector/
 - The novel: Montagna, Stephen Francis. *The Vector*. Paperback, ISBN 978-1-970301-32-8.
+- The trailer: Montagna, Stephen Francis. “The Vector — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=1yzh-fP3NOQ.
 
 ## Keywords
 

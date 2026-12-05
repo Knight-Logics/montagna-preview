@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/beyond-yesterday/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The full editorial review of Beyond Yesterday, Stephen Francis Montagna’s post-apocalyptic time travel novel, by Caroline Reyes, in readable text.
 
@@ -91,14 +91,15 @@ The [book page](https://stephenfmontagnabooks.com/books/beyond-yesterday/) has t
 
 - [The author’s own description of Beyond Yesterday](https://stephenfmontagnabooks.com/books/beyond-yesterday/)
 - [Beyond Yesterday book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/beyond-yesterday/#book-reader)
+- [Official book trailer for Beyond Yesterday on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=A0upAMQDwTQ)
 - [Editorial review of Beyond Yesterday — Caroline Reyes](https://stephenfmontagnabooks.com/reviews/beyond-yesterday/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-24-3; Hardback ISBN-13 978-1-970301-25-0
 - [Bookseller listing: BEYOND YESTERDAY (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=Mf1Nq0uQCE0FUVvfuA3czQWHgwFB4fuTvO3lFSjj0aT)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Beyond Yesterday Book Review — Time Travel Novel.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/reviews/beyond-yesterday/.
-- APA: Montagna, S. F. (2026, November 7). *Beyond Yesterday Book Review — Time Travel Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/beyond-yesterday/
+- MLA: Montagna, Stephen Francis. “Beyond Yesterday Book Review — Time Travel Novel.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/beyond-yesterday/.
+- APA: Montagna, S. F. (2026, December 4). *Beyond Yesterday Book Review — Time Travel Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/beyond-yesterday/
 - The novel: Montagna, Stephen Francis. *Beyond Yesterday*. Paperback, ISBN 978-1-970301-24-3.
 - The review: Caroline Reyes. Review of *Beyond Yesterday*, by Stephen Francis Montagna. Reproduced at https://stephenfmontagnabooks.com/reviews/beyond-yesterday/.
 

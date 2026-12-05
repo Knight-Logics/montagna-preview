@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/series/wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 The Wind Trilogy in order: Birth of Wind (Japan, 1333), The Wind’s Breathe (1996) and Night Wind. A female samurai, a cursed sword, a duty across centuries.
 
@@ -30,8 +30,8 @@ Yes. The [screening room](https://stephenfmontagnabooks.com/films/) has trailers
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Wind Trilogy Books in Order — Female Samurai Fantasy.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/series/wind/.
-- APA: Montagna, S. F. (2026, November 7). *The Wind Trilogy Books in Order — Female Samurai Fantasy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/series/wind/
+- MLA: Montagna, Stephen Francis. “The Wind Trilogy Books in Order — Female Samurai Fantasy.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/series/wind/.
+- APA: Montagna, S. F. (2026, December 4). *The Wind Trilogy Books in Order — Female Samurai Fantasy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/series/wind/
 
 ## Keywords
 

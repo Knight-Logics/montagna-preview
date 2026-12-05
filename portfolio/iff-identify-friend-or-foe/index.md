@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/iff-identify-friend-or-foe/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Inside the IFF: Identify Friend or Foe portfolio: Major Nohghassr, President Albert Cole, the USS Harry S. Truman, a seven-act arc, and themes of trust.
 
@@ -59,13 +59,14 @@ The IFF: Identify Friend or Foe [book page](https://stephenfmontagnabooks.com/bo
 
 - [The author’s own description of IFF: Identify Friend or Foe](https://stephenfmontagnabooks.com/books/iff-identify-friend-or-foe/)
 - [IFF: Identify Friend or Foe book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/iff-identify-friend-or-foe/#book-reader)
+- [Official book trailer for IFF: Identify Friend or Foe on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=4qpDq41wS_k)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-38-0; Hardback ISBN-13 978-1-970301-39-7
 - [Bookseller listing: IFF: Identify Friend Or Foe (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=T1g5rKWc6Pdi8aKJpbRWcTYqs6KxlQwFHjYH7NS0jyw)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “IFF: Identify Friend or Foe Portfolio — Characters &amp; Themes.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/portfolio/iff-identify-friend-or-foe/.
-- APA: Montagna, S. F. (2026, November 7). *IFF: Identify Friend or Foe Portfolio — Characters &amp; Themes*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/iff-identify-friend-or-foe/
+- MLA: Montagna, Stephen Francis. “IFF: Identify Friend or Foe Portfolio — Characters &amp; Themes.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/iff-identify-friend-or-foe/.
+- APA: Montagna, S. F. (2026, December 4). *IFF: Identify Friend or Foe Portfolio — Characters &amp; Themes*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/iff-identify-friend-or-foe/
 - The novel: Montagna, Stephen Francis. *IFF: Identify Friend or Foe*. Paperback, ISBN 978-1-970301-38-0.
 
 ## Keywords

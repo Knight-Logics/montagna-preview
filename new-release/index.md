@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/new-release/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Seven new thriller books by Stephen Francis Montagna: a coup in Cuba, a Miami seaport attack, Iran’s human bioweapons, a Nile water war and a stolen F-18.
 
@@ -26,8 +26,8 @@ For Cuba and Cold War history, [The Paradise of the Devil](https://stephenfmonta
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “New Release Thriller Books by Stephen Francis Montagna.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/new-release/.
-- APA: Montagna, S. F. (2026, November 7). *New Release Thriller Books by Stephen Francis Montagna*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/new-release/
+- MLA: Montagna, Stephen Francis. “New Release Thriller Books by Stephen Francis Montagna.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/new-release/.
+- APA: Montagna, S. F. (2026, December 4). *New Release Thriller Books by Stephen Francis Montagna*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/new-release/
 
 ## Keywords
 

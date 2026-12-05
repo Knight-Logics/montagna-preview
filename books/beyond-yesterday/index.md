@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/beyond-yesterday/  
 Author: Stephen Francis Montagna  
-Updated: 2026-11-07
+Updated: 2026-12-04
 
 Beyond Yesterday by Stephen Francis Montagna: post-nuclear time travelers take Flight 19 from the Bermuda Triangle. Preview the flipbook or order.
 
@@ -15,6 +15,7 @@ Beyond Yesterday by Stephen Francis Montagna: post-nuclear time travelers take F
 - Genre: Post-apocalyptic time travel novel
 - Paperback: ISBN-13 978-1-970301-24-3
 - Hardback: ISBN-13 978-1-970301-25-0
+- Trailer: https://www.youtube.com/watch?v=A0upAMQDwTQ
 
 **To save the future, they must steal lives from the past.**
 
@@ -52,23 +53,25 @@ Yes. Beyond Yesterday stands alone; no other book needs to be read first.
 
 Paperback: ISBN-13 978-1-970301-24-3. Hardback: ISBN-13 978-1-970301-25-0. Any bookshop can order it with the ISBN.
 
-### Where can I read more about Beyond Yesterday?
+### Where can I read or watch more about Beyond Yesterday?
 
-Read the [editorial review](https://stephenfmontagnabooks.com/reviews/beyond-yesterday/) by Caroline Reyes and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/beyond-yesterday/), with its characters and themes.
+Read the [editorial review](https://stephenfmontagnabooks.com/reviews/beyond-yesterday/) by Caroline Reyes and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/beyond-yesterday/), with its characters and themes, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-beyond-yesterday).
 
 ## Sources
 
 - The author’s own description of Beyond Yesterday, given in full on this page
 - [Beyond Yesterday book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/beyond-yesterday/#book-reader)
+- [Official book trailer for Beyond Yesterday on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=A0upAMQDwTQ)
 - [Editorial review of Beyond Yesterday — Caroline Reyes](https://stephenfmontagnabooks.com/reviews/beyond-yesterday/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-24-3; Hardback ISBN-13 978-1-970301-25-0
 - [Bookseller listing: BEYOND YESTERDAY (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=Mf1Nq0uQCE0FUVvfuA3czQWHgwFB4fuTvO3lFSjj0aT)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Beyond Yesterday — Time Travel Novel.” *Stephen Francis Montagna*, 7 Nov. 2026, https://stephenfmontagnabooks.com/books/beyond-yesterday/.
-- APA: Montagna, S. F. (2026, November 7). *Beyond Yesterday — Time Travel Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/beyond-yesterday/
+- MLA: Montagna, Stephen Francis. “Beyond Yesterday — Time Travel Novel.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/beyond-yesterday/.
+- APA: Montagna, S. F. (2026, December 4). *Beyond Yesterday — Time Travel Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/beyond-yesterday/
 - The novel: Montagna, Stephen Francis. *Beyond Yesterday*. Paperback, ISBN 978-1-970301-24-3.
+- The trailer: Montagna, Stephen Francis. “Beyond Yesterday — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-04, https://www.youtube.com/watch?v=A0upAMQDwTQ.
 
 ## Keywords
 

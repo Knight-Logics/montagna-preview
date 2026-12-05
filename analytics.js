@@ -144,6 +144,16 @@
     sendReaderEvent('reading_list_add', {book_slug:slug, placement:placementOf(button)});
   }, true);
 
+  // 2026-12-03 (Neon): track YouTube trailer plays on /films/ (.yt-facade[data-yt]) and book/home modal buttons ([data-trailer]).
+  document.addEventListener('click', event => {
+    if (!canMeasure()) return;
+    const trigger = event.target.closest?.('[data-yt], [data-trailer]');
+    if (!trigger) return;
+    const ytId = (trigger.dataset.yt || trigger.dataset.trailer || '').trim();
+    if (!/^[A-Za-z0-9_-]{8,16}$/.test(ytId)) return;
+    sendReaderEvent('trailer_start', {trailer_id:ytId, video_provider:'youtube', placement:placementOf(trigger)});
+  }, true);
+
   const videoStates = new WeakMap();
   const media = event => {
     const video = event.target;
