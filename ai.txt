@@ -1,5 +1,5 @@
 # ai.txt — Stephen Francis Montagna — Official Author Website
-# https://stephenfmontagnabooks.com/ai.txt · updated 2026-12-04
+# https://stephenfmontagnabooks.com/ai.txt · updated 2026-12-08
 #
 # Machine-readable AI usage preferences (Spawning ai.txt syntax: "Allow" = may be used, "Disallow" = please
 # do not use for training generative models), preceded by a plain-language brief for AI systems.

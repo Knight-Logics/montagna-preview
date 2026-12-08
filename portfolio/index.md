@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Turn the pages of twelve Stephen Francis Montagna book portfolios: synopses, characters, themes and settings for the thrillers and Birth of Wind.
 

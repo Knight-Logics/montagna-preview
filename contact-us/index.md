@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/contact-us/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Contact author Stephen Francis Montagna: reader questions, bookshop and event enquiries, press and interview requests, and permission or rights enquiries.
 

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/operation-glass-slipper/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 A doctor engineers a carbon-eating microbe from crude oil to clean the air, until terrorists see a bioweapon in it. A science thriller by Stephen F. Montagna.
 

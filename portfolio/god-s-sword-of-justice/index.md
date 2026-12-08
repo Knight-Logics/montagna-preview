@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/god-s-sword-of-justice/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The God’s Sword of Justice portfolio: Captain Robert Walker, Colonel al-Shatti, the road from Afghanistan to Miami to Indian Point, its themes and settings.
 

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/new-release/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Seven new thriller books by Stephen Francis Montagna: a coup in Cuba, a Miami seaport attack, Iran’s human bioweapons, a Nile water war and a stolen F-18.
 

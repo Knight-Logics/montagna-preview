@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-warning-of-ramses/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Ethiopia dams the Blue Nile, and Egypt, joined by Libya, goes to war with Ethiopia and the U.S. A geopolitical thriller built on Ramses II’s ancient warning.
 

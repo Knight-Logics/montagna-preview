@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/beyond-yesterday/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The Beyond Yesterday portfolio: the Flight 19 connection, Commander Andy Graff and the survivors, the hurricanes each trip leaves, and what the title means.
 

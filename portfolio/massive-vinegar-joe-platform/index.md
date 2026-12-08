@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Turn the pages of the Massive Vinegar Joe Platform portfolio: China, North Korea, Hong Kong, Taiwan, and the floating base America builds in the Pacific.
 

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/guides/military-thrillers/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Military, special forces and counterterrorism thrillers by Stephen Francis Montagna: Robert Walker’s 9 novels, Dragon Fire missions and geopolitical fiction.
 

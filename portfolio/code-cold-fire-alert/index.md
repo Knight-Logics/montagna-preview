@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/code-cold-fire-alert/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Turn the pages of the Code Cold Fire Alert portfolio: a weapons-destruction plant, a spill, crews sworn to stay inside, and a colonel who goes in alone.
 

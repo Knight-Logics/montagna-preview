@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/daughter-of-the-scorpion/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The full editorial review of Daughter of the Scorpion, book 3 of Stephen Francis Montagna’s Scorpion Trilogy, by Caroline M. Reyes for Author’s Choice LLC.
 

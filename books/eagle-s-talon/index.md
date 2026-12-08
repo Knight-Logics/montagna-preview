@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/eagle-s-talon/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Saddam Hussein sends assassins after the American President. Robert Walker’s Special Forces stop them, then go into Iraq for their leader. Scorpion book 1.
 

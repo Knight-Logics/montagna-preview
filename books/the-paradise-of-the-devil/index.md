@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 He killed Castro to save Cuba—now Cuba wants him dead. A coup, a civilian uprising and a Cuban Missile Crisis secret in a political thriller.
 

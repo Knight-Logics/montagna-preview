@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/collections/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Stephen Francis Montagna’s books on three shelves: seven new releases, the 2026 collection of military thrillers, and the 2025 collection with both trilogies.
 

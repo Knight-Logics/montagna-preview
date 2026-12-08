@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/the-vulture-will-lead-you-to-death/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Read the full editorial review of The Vulture Will Lead You to Death, Stephen Francis Montagna’s Miami seaport thriller, as published by Authors Choice LLC.
 

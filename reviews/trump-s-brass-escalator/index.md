@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/trump-s-brass-escalator/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The full BlueInk Review of Trump’s Brass Escalator by Patricia L. Harmon: Stephen Francis Montagna’s Trump Tower hostage thriller and sequel to Sandstorm.
 

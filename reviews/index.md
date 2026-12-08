@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Seventeen editorial reviews of Stephen Francis Montagna’s novels and trilogies, from Pacific Book Review, BlueInk Review and more, in full text.
 

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/operation-dragon-claw/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The full editorial review of Operation Dragon Claw, Stephen Francis Montagna’s La Palma mega-tsunami thriller, by Amber Carlisle, in readable text.
 

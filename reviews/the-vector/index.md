@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/the-vector/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The full editorial review of The Vector, Stephen Francis Montagna’s post–October 7 bioterror thriller, by Darwin Jenkins for Authors Choice LLC.
 

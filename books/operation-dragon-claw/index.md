@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/operation-dragon-claw/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Terrorists seize La Palma to blast the Cumbre Vieja volcano and send a mega-tsunami across the Atlantic. The Dragon Fire troops go in. A disaster thriller.
 

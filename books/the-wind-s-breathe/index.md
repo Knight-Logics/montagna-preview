@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-wind-s-breathe/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Wind’s cursed sword resurfaces in Japan in 1996, and its new owner turns her samurai skills on his business rivals. Book 2 of the female-samurai Wind Trilogy.
 

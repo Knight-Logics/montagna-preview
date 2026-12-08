@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reading-list/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The Stephen Francis Montagna novels you saved in this browser.
 

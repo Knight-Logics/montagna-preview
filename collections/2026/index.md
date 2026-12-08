@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/collections/2026/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Explore five 2026 military thriller and time-travel novels by Stephen Francis Montagna, including Operation Dragon Fire and Beyond Yesterday. Order direct.
 

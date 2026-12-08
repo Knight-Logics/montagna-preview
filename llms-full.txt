@@ -656,4 +656,4 @@ In his words: “My writing allows me to be whoever I am writing about.” And o
 - [Sitemap](https://stephenfmontagnabooks.com/sitemap.xml)
 - [Your reading list](https://stephenfmontagnabooks.com/reading-list/): saved in the visitor’s browser.
 
-Last updated: 2026-12-04. Website by Knight Logics.
+Last updated: 2026-12-08. Website by Knight Logics.

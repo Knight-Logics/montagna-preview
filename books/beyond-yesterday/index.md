@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/beyond-yesterday/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Beyond Yesterday by Stephen Francis Montagna: post-nuclear time travelers take Flight 19 from the Bermuda Triangle. Preview the flipbook or order.
 

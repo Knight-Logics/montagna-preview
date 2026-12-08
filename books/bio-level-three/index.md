@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/bio-level-three/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 A rebel Libyan command builds twin chemical and biological weapons plants in the desert. Lt. Robert Walker’s Dragon Fire unit must destroy them in time.
 

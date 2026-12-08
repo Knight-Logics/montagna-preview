@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/guides/reading-order/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Complete reading order for all 21 Stephen Francis Montagna books: Wind Trilogy, Scorpion Trilogy, Robert Walker’s 9 missions, Dragon Fire and best starters.
 

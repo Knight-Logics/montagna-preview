@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/sandstorm/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 A rogue Russian admiral sells Iran nuclear-tipped submarine missiles. U.S. special operators go in to destroy them and bring out the proof. A Walker thriller.
 

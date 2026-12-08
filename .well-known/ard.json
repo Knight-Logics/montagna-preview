@@ -26,8 +26,8 @@
         "reading order",
         "ISBN"
       ],
-      "version": "2026-12-04",
-      "updatedAt": "2026-12-04T00:00:00Z",
+      "version": "2026-12-08",
+      "updatedAt": "2026-12-08T00:00:00Z",
       "metadata": {
         "llmsTxt": "https://stephenfmontagnabooks.com/llms.txt",
         "catalog": "https://stephenfmontagnabooks.com/catalog.json",

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/iff-identify-friend-or-foe/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 An Iranian pilot steals an F-18 and flies it at a U.S. carrier in the Persian Gulf, where the system built to stop friendly fire now blocks the defense.
 

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/code-cold-fire-alert/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 A spill inside a U.S. chemical and biological weapons destruction plant, crews ordered to die in place, and one colonel ready to fire the safeguard by hand.
 

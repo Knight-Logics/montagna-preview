@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/sandstorm/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Read the full editorial review of Sandstorm, Stephen Francis Montagna’s Iran nuclear special forces thriller, by Caroline Reyes for Authors Choice LLC.
 

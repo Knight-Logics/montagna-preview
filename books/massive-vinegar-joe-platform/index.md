@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 China moves on North Korea, Hong Kong and Taiwan in this 1,026-page Pacific war thriller by Stephen F. Montagna. Browse the flipbook or order direct.
 

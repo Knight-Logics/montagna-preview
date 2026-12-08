@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/daughter-of-the-scorpion/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Secret papers expose an Iraqi designer bioweapon that could end all life. Captain Robert Walker hunts the one woman who knows where it is. With trailer.
 

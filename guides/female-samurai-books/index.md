@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/guides/female-samurai-books/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Female samurai historical fantasy by Stephen Francis Montagna: the Wind Trilogy from 1333 Japan and Shinto myth to modern Tokyo and the FBI, with trailers.
 

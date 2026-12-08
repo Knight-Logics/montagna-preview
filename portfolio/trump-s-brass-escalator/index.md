@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/trump-s-brass-escalator/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The Trump’s Brass Escalator portfolio: President Albert Cole, Vice President Mary Hirshfield, Lt. Robert Walker, the Trump Tower siege and its themes.
 

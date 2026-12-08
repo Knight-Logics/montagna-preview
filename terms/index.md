@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/terms/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Terms for using the Stephen Francis Montagna website: the reading list, trailers, flipbooks, the IngramSpark links that sell his books, and the fiction here.
 

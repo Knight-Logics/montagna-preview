@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Watch Stephen Francis Montagna’s 15 official YouTube book trailers and the Wind Trilogy film, including Night Wind, The Vector and Trump’s Brass Escalator.
 

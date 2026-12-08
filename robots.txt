@@ -32,6 +32,8 @@ User-agent: Bytespider
 User-agent: Amazonbot
 User-agent: cohere-ai
 User-agent: PetalBot
+User-agent: DeepseekBot
+User-agent: xAI-Bot
 Allow: /
 Disallow: /cart/
 Disallow: /checkout/

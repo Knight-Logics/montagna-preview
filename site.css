@@ -399,6 +399,36 @@ a.buy-format:hover em{background:#e6cd96}
  .guide-hub-grid,.guide-lanes,.guide-quote-grid,.guide-trailers-grid{grid-template-columns:1fr}
  .guide-hub-card{padding:26px 22px}
 }
+
+/* ---------- 2026-12-06 Tier-0 Mobile CRO Pass: 44x44px Tap Targets & Near-Fold Trust Cues (Neon) ---------- */
+.hero-trust,.intro-trust,.book-trust{position:relative;z-index:2;font:500 11px/1.6 var(--sans);letter-spacing:.08em;color:#e6e2d6;margin:14px 0 0;max-width:560px}
+.hero-trust a,.intro-trust a,.book-trust a{color:#e4cca0;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.hero-trust a:hover,.intro-trust a:hover,.book-trust a:hover{color:#fff}
+.intro-trust{margin-top:16px}
+.book-trust{margin:10px 0 2px;font-size:11px;letter-spacing:.05em}
+@media(max-width:760px){
+ .site-header{padding:0 12px}
+ .brand{gap:6px;min-width:0}
+ .brand-monogram{font-size:29px;width:34px}
+ .brand-monogram span{font-size:25px}
+ .brand-name{font-size:8px;letter-spacing:.12em}
+ .nav-tools{gap:2px;flex-shrink:0}
+ .nav-tools>.icon-button{width:44px;height:44px;min-width:44px;min-height:44px}
+ .nav-tools .list-link{width:44px;height:44px;min-width:44px;min-height:44px;margin:0;justify-content:center;align-items:center}
+ .hero-actions .play-link,.detail-actions .play-link{min-height:44px}
+ .book-detail .breadcrumb{align-items:center;margin-bottom:4px;gap:6px}
+ .book-detail .breadcrumb a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:10px 4px 10px 0;border-bottom:0;text-decoration:underline;text-underline-offset:4px}
+ .book-detail .detail-facts a{display:inline-flex;align-items:center;min-height:44px}
+ .book-companion-link .text-link{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:8px 0}
+ .collection-jump{gap:4px 14px;padding:10px 5vw}
+ .collection-jump a,.guides-strip a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:10px 2px;border-bottom:0;text-decoration:underline;text-underline-offset:4px}
+ .guides-strip{gap:2px 16px;padding:8px 5vw}
+ .filter-tabs button{min-height:44px;min-width:44px;padding:10px 14px;font-size:11px;display:inline-flex;align-items:center;justify-content:center}
+ .hero-trust,.intro-trust,.book-trust{font-size:11px;line-height:1.55}
+ .hero-trust a,.intro-trust a,.book-trust a{display:inline-flex;align-items:center;min-height:44px}
+ .book-trust{margin:4px 0 0}
+ .book-detail .detail-facts{margin-top:8px}
+}
 /* Independently animated photographic worlds, with a static fallback underneath. */
 .living-scene{position:absolute;inset:0;z-index:-3;overflow:hidden;pointer-events:none;background:#102b2b;contain:strict}
 .scene-still,.scene-surface,.scene-life,.scene-vignette,.scene-grain{position:absolute;inset:0;width:100%;height:100%}

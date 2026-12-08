@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/privacy/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 How the Stephen Francis Montagna website handles your reading list, enquiries, optional analytics (only if you allow them), trailers and IngramSpark links.
 

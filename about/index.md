@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/about/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Biography of novelist Stephen Francis Montagna: born in Brooklyn, drawn to the Florida Keys, writing since 1996—military thrillers, espionage and fantasy.
 

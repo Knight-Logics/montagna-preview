@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/code-cold-fire-alert/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The full editorial review of Code Cold Fire Alert, Stephen Francis Montagna’s chemical weapons techno-thriller, by Chancy Smith for The BookMarks Reviewer.
 

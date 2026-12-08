@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Official website of novelist Stephen Francis Montagna: 21 books, from the Scorpion Trilogy military thrillers to the female-samurai Wind Trilogy.
 

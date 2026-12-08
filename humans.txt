@@ -10,7 +10,7 @@ Design and build: Knight Logics
 Site: https://knightlogics.com
 
 /* SITE */
-Last update: 2026/12/04
+Last update: 2026/12/08
 Language: English (United States)
 Standards: HTML5, CSS3, schema.org JSON-LD, llms.txt, ai.txt, Markdown page twins
 Components: StPageFlip (page-turn flipbooks), YouTube privacy-enhanced embeds

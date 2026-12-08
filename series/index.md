@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/series/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Stephen Francis Montagna books in order: both trilogies, the Sandstorm sequel, and every novel featuring Robert Walker or the Dragon Fire troops.
 

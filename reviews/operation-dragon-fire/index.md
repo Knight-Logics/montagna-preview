@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/operation-dragon-fire/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Read the full editorial review of Operation Dragon Fire, Stephen Francis Montagna’s Dragon Fire troops thriller, by Santi Singh for AuthorsChoice LLC.
 

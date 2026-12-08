@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/series/wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The Wind Trilogy in order: Birth of Wind (Japan, 1333), The Wind’s Breathe (1996) and Night Wind. A female samurai, a cursed sword, a duty across centuries.
 

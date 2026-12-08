@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/bio-level-three/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 The Bio-Level Three portfolio: Lt. Robert Walker and Sgt. Dorothy Ramirez, a 1998 mission from Port Said into Libya, and themes of duty and sacrifice.
 

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/copyright/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-04
+Updated: 2026-12-08
 
 Copyright in Stephen Francis Montagna’s novels, covers, book portfolios, reviews and trailers, what you may share, and how to request permission to quote.
 
