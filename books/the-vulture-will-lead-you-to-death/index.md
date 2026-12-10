@@ -15,6 +15,7 @@ Terrorists cross from Cuba to strike the Port of Miami and a supertanker, unawar
 - Genre: Counterterrorism thriller
 - Paperback: ISBN-13 978-1-970301-30-4
 - Hardback: ISBN-13 978-1-970301-31-1
+- Trailer: https://www.youtube.com/watch?v=TmoF55suWf8
 
 **At the Port of Miami, one attack could change everything.**
 
@@ -44,6 +45,10 @@ General Abdol Karim Kalantari, the Iranian commander behind the attack, accordin
 
 The elite strike force at the center of the novel, led in the field by Captain Robert Walker. The review of [Trump’s Brass Escalator](https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/) also describes the force, by its initials MNRRF.
 
+### Is there a trailer for The Vulture Will Lead You to Death?
+
+Yes. The official trailer runs 2 minutes 40 seconds and was published on YouTube (@StephenFMontagna) on 9 December 2026. Play it on this page or in the [screening room](https://stephenfmontagnabooks.com/films/).
+
 ### Is The Vulture Will Lead You to Death a standalone novel?
 
 Yes. The Vulture Will Lead You to Death stands alone; no other book needs to be read first. It shares characters with other novels: Captain Robert Walker also appears across the author’s other thrillers and leads the [Scorpion Trilogy](https://stephenfmontagnabooks.com/series/scorpion/).
@@ -52,14 +57,15 @@ Yes. The Vulture Will Lead You to Death stands alone; no other book needs to be 
 
 Paperback: ISBN-13 978-1-970301-30-4. Hardback: ISBN-13 978-1-970301-31-1. Any bookshop can order it with the ISBN.
 
-### Where can I read more about The Vulture Will Lead You to Death?
+### Where can I read or watch more about The Vulture Will Lead You to Death?
 
-Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-vulture-will-lead-you-to-death/) by Santi Sigh for Authors Choice LLC and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/the-vulture-will-lead-you-to-death/), with its characters and themes.
+Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-vulture-will-lead-you-to-death/) by Santi Sigh for Authors Choice LLC and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/the-vulture-will-lead-you-to-death/), with its characters and themes, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-the-vulture-will-lead-you-to-death).
 
 ## Sources
 
 - The author’s own description of The Vulture Will Lead You to Death, given in full on this page
 - [The Vulture Will Lead You to Death book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/the-vulture-will-lead-you-to-death/#book-reader)
+- [Official book trailer for The Vulture Will Lead You to Death on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=TmoF55suWf8)
 - [Editorial review of The Vulture Will Lead You to Death — Santi Sigh, Authors Choice LLC](https://stephenfmontagnabooks.com/reviews/the-vulture-will-lead-you-to-death/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-30-4; Hardback ISBN-13 978-1-970301-31-1
 - [Bookseller listing: The Vulture Will Lead You To Death (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=r3VTQg19IL9zaV17oZW10Zrz3XraScbaQQr1HYbWBIS)
@@ -69,6 +75,7 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-vultur
 - MLA: Montagna, Stephen Francis. “The Vulture Will Lead You to Death: Miami Seaport Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/the-vulture-will-lead-you-to-death/.
 - APA: Montagna, S. F. (2026, December 4). *The Vulture Will Lead You to Death: Miami Seaport Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-vulture-will-lead-you-to-death/
 - The novel: Montagna, Stephen Francis. *The Vulture Will Lead You to Death*. Paperback, ISBN 978-1-970301-30-4.
+- The trailer: Montagna, Stephen Francis. “The Vulture Will Lead You to Death — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-09, https://www.youtube.com/watch?v=TmoF55suWf8.
 
 ## Keywords
 

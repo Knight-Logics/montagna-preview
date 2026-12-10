@@ -15,6 +15,7 @@ Terrorists seize the Indian Point reactor control room and cut its cooling water
 - Genre: Nuclear terrorism thriller
 - Paperback: ISBN-13 978-1-970301-36-6
 - Hardback: ISBN-13 978-1-970301-37-3
+- Trailer: https://www.youtube.com/watch?v=rpv6LHtn9oM
 
 **A nuclear reactor. A narrowing window. An impossible mission.**
 
@@ -44,6 +45,10 @@ Yes. Indian Point was a real nuclear plant on the Hudson River north of New York
 
 740 pages, according to the book’s portfolio, which also gives its genre as a military and counterterrorism thriller and its copyright year as 2026.
 
+### Is there a trailer for God’s Sword of Justice?
+
+Yes. The official trailer runs 2 minutes 40 seconds and was published on YouTube (@StephenFMontagna) on 9 December 2026. Play it on this page or in the [screening room](https://stephenfmontagnabooks.com/films/).
+
 ### Is God’s Sword of Justice a standalone novel?
 
 Yes. God’s Sword of Justice stands alone; no other book needs to be read first. It shares characters with other novels: Captain Robert Walker also appears across the author’s other thrillers and leads the [Scorpion Trilogy](https://stephenfmontagnabooks.com/series/scorpion/).
@@ -52,14 +57,15 @@ Yes. God’s Sword of Justice stands alone; no other book needs to be read first
 
 Paperback: ISBN-13 978-1-970301-36-6. Hardback: ISBN-13 978-1-970301-37-3. Any bookshop can order it with the ISBN.
 
-### Where can I read more about God’s Sword of Justice?
+### Where can I read or watch more about God’s Sword of Justice?
 
-Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/god-s-sword-of-justice/), with its characters and themes.
+Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/god-s-sword-of-justice/), with its characters and themes, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-god-s-sword-of-justice).
 
 ## Sources
 
 - The author’s own description of God’s Sword of Justice, given in full on this page
 - [God’s Sword of Justice book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/god-s-sword-of-justice/#book-reader)
+- [Official book trailer for God’s Sword of Justice on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=rpv6LHtn9oM)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-36-6; Hardback ISBN-13 978-1-970301-37-3
 - [Bookseller listing: God's Sword Of Justice (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=91D3CWjRX3mWZzxrlR36nu14nskKXQhgR5XsmznpD8x)
 
@@ -68,6 +74,7 @@ Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/god-s-swor
 - MLA: Montagna, Stephen Francis. “God’s Sword of Justice: An Indian Point Nuclear Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/god-s-sword-of-justice/.
 - APA: Montagna, S. F. (2026, December 4). *God’s Sword of Justice: An Indian Point Nuclear Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/god-s-sword-of-justice/
 - The novel: Montagna, Stephen Francis. *God’s Sword of Justice*. Paperback, ISBN 978-1-970301-36-6.
+- The trailer: Montagna, Stephen Francis. “God’s Sword of Justice — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-09, https://www.youtube.com/watch?v=rpv6LHtn9oM.
 
 ## Keywords
 
