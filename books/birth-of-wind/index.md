@@ -16,7 +16,7 @@ Japan, 1333: a female samurai fights for her place in a world of men, and the sh
 - Series: Wind Trilogy, Book 1
 - Paperback: ISBN-13 978-1-970301-00-7
 - Hardback: ISBN-13 978-1-970301-01-4
-- Trailer: https://www.youtube.com/watch?v=irs0yP0mksI
+- Trailer: https://www.youtube.com/watch?v=UGbKTVpMRnw
 
 **In a world that denied her a place, she became a legend.**
 
@@ -44,7 +44,7 @@ Women of samurai families who trained for battle are known as onna-bugeisha or o
 
 ### Is there a trailer for Birth of Wind?
 
-Yes. The official trailer runs 2 minutes 44 seconds and was published on YouTube (@StephenFMontagna) on 27 November 2026. A separate 71-second film introduces the whole Wind Trilogy in the [screening room](https://stephenfmontagnabooks.com/films/).
+Yes. The official theatrical trailer runs 3 minutes 17 seconds and was published on YouTube (@StephenFMontagna) on 12 December 2026. A separate 71-second film introduces the whole Wind Trilogy in the [screening room](https://stephenfmontagnabooks.com/films/).
 
 ### Where does Birth of Wind fit in the Wind Trilogy?
 
@@ -62,7 +62,7 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/birth-of-w
 
 - The author’s own description of Birth of Wind, given in full on this page
 - [Birth of Wind book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/birth-of-wind/#book-reader)
-- [Official book trailer for Birth of Wind on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=irs0yP0mksI)
+- [Official book trailer for Birth of Wind on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=UGbKTVpMRnw)
 - [Editorial review of Birth of Wind — Dan Holloway, Pacific Book Review](https://stephenfmontagnabooks.com/reviews/birth-of-wind/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-00-7; Hardback ISBN-13 978-1-970301-01-4
 - [Bookseller listing: Birth Of Wind (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=cFPWj7UuXFwZMai2eW1QYOFlbddiq46evFxlfAyLhBs)
@@ -72,7 +72,7 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/birth-of-w
 - MLA: Montagna, Stephen Francis. “Birth of Wind: A Female Samurai Novel, Wind Trilogy Book 1.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/birth-of-wind/.
 - APA: Montagna, S. F. (2026, December 12). *Birth of Wind: A Female Samurai Novel, Wind Trilogy Book 1*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/birth-of-wind/
 - The novel: Montagna, Stephen Francis. *Birth of Wind*. Paperback, ISBN 978-1-970301-00-7.
-- The trailer: Montagna, Stephen Francis. “Birth of Wind — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=irs0yP0mksI.
+- The trailer: Montagna, Stephen Francis. “Birth of Wind — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-12, https://www.youtube.com/watch?v=UGbKTVpMRnw.
 
 ## Keywords
 

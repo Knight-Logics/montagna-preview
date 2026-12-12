@@ -10,7 +10,7 @@ Watch Stephen Francis Montagna’s 17 official YouTube book trailers and the Win
 
 ## A trailer for each of these books
 
-- [Birth of Wind](https://stephenfmontagnabooks.com/books/birth-of-wind/) — official trailer, 2 minutes 44 seconds, published 27 November 2026
+- [Birth of Wind](https://stephenfmontagnabooks.com/books/birth-of-wind/) — official theatrical trailer, 3 minutes 17 seconds, published 12 December 2026
 - [The Wind’s Breathe](https://stephenfmontagnabooks.com/books/the-wind-s-breathe/) — official trailer, 2 minutes 50 seconds, published 27 November 2026
 - [Night Wind](https://stephenfmontagnabooks.com/books/night-wind/) — official trailer, 3 minutes 14 seconds, published 4 December 2026
 - [Eagle’s Talon](https://stephenfmontagnabooks.com/books/eagle-s-talon/) — official trailer, 2 minutes 31 seconds, published 27 November 2026
@@ -49,7 +49,7 @@ All seventeen official book trailers are on Stephen Francis Montagna’s officia
 
 - [Official YouTube channel: Stephen Francis Montagna (@StephenFMontagna)](https://www.youtube.com/@StephenFMontagna)
 - [The Wind Trilogy — trailer (hosted on this site)](https://stephenfmontagnabooks.com/films/wind-trilogy-trailer.mp4)
-- [Birth of Wind — official trailer (YouTube, 2026-11-27)](https://www.youtube.com/watch?v=irs0yP0mksI)
+- [Birth of Wind — official theatrical trailer (YouTube, 2026-12-12)](https://www.youtube.com/watch?v=UGbKTVpMRnw)
 - [The Wind’s Breathe — official trailer (YouTube, 2026-11-27)](https://www.youtube.com/watch?v=wKYLvfWFBew)
 - [Night Wind — official trailer (YouTube, 2026-12-04)](https://www.youtube.com/watch?v=2Lmi_uoLI9o)
 - [Eagle’s Talon — official trailer (YouTube, 2026-11-27)](https://www.youtube.com/watch?v=ggWJuD2Q2K4)
