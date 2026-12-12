@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-wind-s-breathe/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Wind’s cursed sword resurfaces in Japan in 1996, and its new owner turns her samurai skills on his business rivals. Book 2 of the female-samurai Wind Trilogy.
 
@@ -68,8 +68,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-wind-s
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Wind’s Breathe: Wind Trilogy Book 2, a Samurai Fantasy.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/the-wind-s-breathe/.
-- APA: Montagna, S. F. (2026, December 4). *The Wind’s Breathe: Wind Trilogy Book 2, a Samurai Fantasy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-wind-s-breathe/
+- MLA: Montagna, Stephen Francis. “The Wind’s Breathe: Wind Trilogy Book 2, a Samurai Fantasy.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/the-wind-s-breathe/.
+- APA: Montagna, S. F. (2026, December 12). *The Wind’s Breathe: Wind Trilogy Book 2, a Samurai Fantasy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-wind-s-breathe/
 - The novel: Montagna, Stephen Francis. *The Wind’s Breathe*. Paperback, ISBN 978-1-970301-02-1.
 - The trailer: Montagna, Stephen Francis. “The Wind’s Breathe — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=wKYLvfWFBew.
 

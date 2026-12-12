@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/birth-of-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Japan, 1333: a female samurai fights for her place in a world of men, and the shogun curses her sword to bind them forever. Wind Trilogy book 1, with trailer.
 
@@ -69,8 +69,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/birth-of-w
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Birth of Wind: A Female Samurai Novel, Wind Trilogy Book 1.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/birth-of-wind/.
-- APA: Montagna, S. F. (2026, December 4). *Birth of Wind: A Female Samurai Novel, Wind Trilogy Book 1*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/birth-of-wind/
+- MLA: Montagna, Stephen Francis. “Birth of Wind: A Female Samurai Novel, Wind Trilogy Book 1.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/birth-of-wind/.
+- APA: Montagna, S. F. (2026, December 12). *Birth of Wind: A Female Samurai Novel, Wind Trilogy Book 1*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/birth-of-wind/
 - The novel: Montagna, Stephen Francis. *Birth of Wind*. Paperback, ISBN 978-1-970301-00-7.
 - The trailer: Montagna, Stephen Francis. “Birth of Wind — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=irs0yP0mksI.
 

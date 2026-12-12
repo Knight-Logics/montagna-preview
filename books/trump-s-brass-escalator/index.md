@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 The sequel to Sandstorm: robbers storm Trump Tower and seize the Vice-President before the U.N. sees the Iran evidence. Robert Walker is already inside.
 
@@ -67,8 +67,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/trump-s-br
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Trump’s Brass Escalator: A Trump Tower Hostage Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/.
-- APA: Montagna, S. F. (2026, December 4). *Trump’s Brass Escalator: A Trump Tower Hostage Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/
+- MLA: Montagna, Stephen Francis. “Trump’s Brass Escalator: A Trump Tower Hostage Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/.
+- APA: Montagna, S. F. (2026, December 12). *Trump’s Brass Escalator: A Trump Tower Hostage Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/
 - The novel: Montagna, Stephen Francis. *Trump’s Brass Escalator*. Paperback, ISBN 978-1-970301-16-8.
 - The trailer: Montagna, Stephen Francis. “Trump’s Brass Escalator — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-04, https://www.youtube.com/watch?v=X4CmRo8bFU4.
 

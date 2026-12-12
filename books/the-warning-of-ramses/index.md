@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-warning-of-ramses/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Ethiopia dams the Blue Nile, and Egypt, joined by Libya, goes to war with Ethiopia and the U.S. A geopolitical thriller built on Ramses II’s ancient warning.
 
@@ -71,8 +71,8 @@ Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/the-warnin
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Warning of Ramses: A Nile Water War Military Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/the-warning-of-ramses/.
-- APA: Montagna, S. F. (2026, December 4). *The Warning of Ramses: A Nile Water War Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-warning-of-ramses/
+- MLA: Montagna, Stephen Francis. “The Warning of Ramses: A Nile Water War Military Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/the-warning-of-ramses/.
+- APA: Montagna, S. F. (2026, December 12). *The Warning of Ramses: A Nile Water War Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-warning-of-ramses/
 - The novel: Montagna, Stephen Francis. *The Warning of Ramses*. Paperback, ISBN 978-1-970301-34-2.
 - The trailer: Montagna, Stephen Francis. “The Warning of Ramses — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-04, https://www.youtube.com/watch?v=mhjw1lveRUs.
 

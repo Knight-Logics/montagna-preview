@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Turn the pages of the Massive Vinegar Joe Platform portfolio: China, North Korea, Hong Kong, Taiwan, and the floating base America builds in the Pacific.
 
@@ -36,8 +36,8 @@ The Massive Vinegar Joe Platform [book page](https://stephenfmontagnabooks.com/b
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Massive Vinegar Joe Platform Book Portfolio &amp; Flipbook.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/.
-- APA: Montagna, S. F. (2026, December 4). *Massive Vinegar Joe Platform Book Portfolio &amp; Flipbook*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/
+- MLA: Montagna, Stephen Francis. “Massive Vinegar Joe Platform Book Portfolio &amp; Flipbook.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/.
+- APA: Montagna, S. F. (2026, December 12). *Massive Vinegar Joe Platform Book Portfolio &amp; Flipbook*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/
 - The novel: Montagna, Stephen Francis. *Massive Vinegar Joe Platform*. Paperback, ISBN 978-1-970301-12-0.
 
 ## Keywords

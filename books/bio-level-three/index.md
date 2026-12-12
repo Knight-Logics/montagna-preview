@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/bio-level-three/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 A rebel Libyan command builds twin chemical and biological weapons plants in the desert. Lt. Robert Walker’s Dragon Fire unit must destroy them in time.
 
@@ -67,8 +67,8 @@ Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/bio-level-
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Bio-Level Three: A Libya Bioweapon Special Ops Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/bio-level-three/.
-- APA: Montagna, S. F. (2026, December 4). *Bio-Level Three: A Libya Bioweapon Special Ops Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/bio-level-three/
+- MLA: Montagna, Stephen Francis. “Bio-Level Three: A Libya Bioweapon Special Ops Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/bio-level-three/.
+- APA: Montagna, S. F. (2026, December 12). *Bio-Level Three: A Libya Bioweapon Special Ops Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/bio-level-three/
 - The novel: Montagna, Stephen Francis. *Bio-Level Three*. Paperback, ISBN 978-1-970301-22-9.
 - The trailer: Montagna, Stephen Francis. “Bio-Level Three — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-04, https://www.youtube.com/watch?v=j2v2cs2AFhc.
 

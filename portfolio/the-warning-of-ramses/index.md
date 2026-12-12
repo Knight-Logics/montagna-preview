@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/the-warning-of-ramses/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 The Warning of Ramses portfolio: Colonel “Popeye” Campanelli, Ambassador Kheir, the five acts from warning to war, and why the Nile was never just a river.
 
@@ -64,8 +64,8 @@ The Warning of Ramses [book page](https://stephenfmontagnabooks.com/books/the-wa
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Warning of Ramses Portfolio: Characters, Themes &amp; Acts.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/the-warning-of-ramses/.
-- APA: Montagna, S. F. (2026, December 4). *The Warning of Ramses Portfolio: Characters, Themes &amp; Acts*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/the-warning-of-ramses/
+- MLA: Montagna, Stephen Francis. “The Warning of Ramses Portfolio: Characters, Themes &amp; Acts.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/the-warning-of-ramses/.
+- APA: Montagna, S. F. (2026, December 12). *The Warning of Ramses Portfolio: Characters, Themes &amp; Acts*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/the-warning-of-ramses/
 - The novel: Montagna, Stephen Francis. *The Warning of Ramses*. Paperback, ISBN 978-1-970301-34-2.
 
 ## Keywords

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Read the full editorial review of The Scorpion Sting, from Stephen Francis Montagna’s Scorpion Trilogy, by Daniel P. Whitaker for Author’s Choice LLC.
 
@@ -70,8 +70,8 @@ The [book page](https://stephenfmontagnabooks.com/books/the-scorpion-sting/) has
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Scorpion Sting Book Review — Scorpion Trilogy.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/.
-- APA: Montagna, S. F. (2026, December 4). *The Scorpion Sting Book Review — Scorpion Trilogy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/
+- MLA: Montagna, Stephen Francis. “The Scorpion Sting Book Review — Scorpion Trilogy.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/.
+- APA: Montagna, S. F. (2026, December 12). *The Scorpion Sting Book Review — Scorpion Trilogy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/
 - The novel: Montagna, Stephen Francis. *The Scorpion Sting*. Paperback, ISBN 978-1-970301-06-9.
 - The review: Daniel P. Whitaker. Review of *The Scorpion Sting*, by Stephen Francis Montagna. Author’s Choice LLC. Reproduced at https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/.
 

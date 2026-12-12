@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/eagle-s-talon/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Read the full editorial review of Eagle’s Talon, book one of Stephen Francis Montagna’s Scorpion Trilogy, by Caroline M. Reyes for Author’s Choice LLC.
 
@@ -69,8 +69,8 @@ The [book page](https://stephenfmontagnabooks.com/books/eagle-s-talon/) has the 
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Eagle’s Talon Book Review — Scorpion Trilogy Book 1.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/eagle-s-talon/.
-- APA: Montagna, S. F. (2026, December 4). *Eagle’s Talon Book Review — Scorpion Trilogy Book 1*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/eagle-s-talon/
+- MLA: Montagna, Stephen Francis. “Eagle’s Talon Book Review — Scorpion Trilogy Book 1.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/reviews/eagle-s-talon/.
+- APA: Montagna, S. F. (2026, December 12). *Eagle’s Talon Book Review — Scorpion Trilogy Book 1*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/eagle-s-talon/
 - The novel: Montagna, Stephen Francis. *Eagle’s Talon*. Paperback, ISBN 978-1-970301-10-6.
 - The review: Caroline M. Reyes. Review of *Eagle’s Talon*, by Stephen Francis Montagna. Author’s Choice LLC. Reproduced at https://stephenfmontagnabooks.com/reviews/eagle-s-talon/.
 

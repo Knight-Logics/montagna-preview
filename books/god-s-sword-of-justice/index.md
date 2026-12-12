@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/god-s-sword-of-justice/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Terrorists seize the Indian Point reactor control room and cut its cooling water—nine hours to meltdown. Captain Robert Walker’s soldiers must stop them.
 
@@ -71,8 +71,8 @@ Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/god-s-swor
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “God’s Sword of Justice: An Indian Point Nuclear Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/god-s-sword-of-justice/.
-- APA: Montagna, S. F. (2026, December 4). *God’s Sword of Justice: An Indian Point Nuclear Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/god-s-sword-of-justice/
+- MLA: Montagna, Stephen Francis. “God’s Sword of Justice: An Indian Point Nuclear Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/god-s-sword-of-justice/.
+- APA: Montagna, S. F. (2026, December 12). *God’s Sword of Justice: An Indian Point Nuclear Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/god-s-sword-of-justice/
 - The novel: Montagna, Stephen Francis. *God’s Sword of Justice*. Paperback, ISBN 978-1-970301-36-6.
 - The trailer: Montagna, Stephen Francis. “God’s Sword of Justice — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-09, https://www.youtube.com/watch?v=rpv6LHtn9oM.
 

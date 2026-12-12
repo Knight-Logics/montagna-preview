@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/operation-glass-slipper/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 A doctor engineers a carbon-eating microbe from crude oil to clean the air, until terrorists see a bioweapon in it. A science thriller by Stephen F. Montagna.
 
@@ -62,8 +62,8 @@ Yes. The official book trailer runs 2 minutes 55 seconds and plays directly on t
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Operation Glass Slipper: A Carbon Microbe Bioterror Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/operation-glass-slipper/.
-- APA: Montagna, S. F. (2026, December 4). *Operation Glass Slipper: A Carbon Microbe Bioterror Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/operation-glass-slipper/
+- MLA: Montagna, Stephen Francis. “Operation Glass Slipper: A Carbon Microbe Bioterror Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/operation-glass-slipper/.
+- APA: Montagna, S. F. (2026, December 12). *Operation Glass Slipper: A Carbon Microbe Bioterror Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/operation-glass-slipper/
 - The novel: Montagna, Stephen Francis. *Operation Glass Slipper*. Paperback, ISBN 978-1-970301-40-3.
 - The trailer: Montagna, Stephen Francis. “Operation Glass Slipper — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=bO1Mx-vX1-8.
 

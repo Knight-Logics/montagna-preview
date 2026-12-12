@@ -4,14 +4,14 @@
 
 Canonical: https://stephenfmontagnabooks.com/terms/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Terms for using the Stephen Francis Montagna website: the reading list, trailers, flipbooks, the IngramSpark links that sell his books, and the fiction here.
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Terms of Use.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/terms/.
-- APA: Montagna, S. F. (2026, December 4). *Terms of Use*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/terms/
+- MLA: Montagna, Stephen Francis. “Terms of Use.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/terms/.
+- APA: Montagna, S. F. (2026, December 12). *Terms of Use*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/terms/
 
 ## Keywords
 

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/iff-identify-friend-or-foe/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Inside the IFF: Identify Friend or Foe portfolio: Major Nohghassr, President Albert Cole, the USS Harry S. Truman, a seven-act arc, and themes of trust.
 
@@ -65,8 +65,8 @@ The IFF: Identify Friend or Foe [book page](https://stephenfmontagnabooks.com/bo
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “IFF: Identify Friend or Foe Portfolio — Characters &amp; Themes.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/iff-identify-friend-or-foe/.
-- APA: Montagna, S. F. (2026, December 4). *IFF: Identify Friend or Foe Portfolio — Characters &amp; Themes*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/iff-identify-friend-or-foe/
+- MLA: Montagna, Stephen Francis. “IFF: Identify Friend or Foe Portfolio — Characters &amp; Themes.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/iff-identify-friend-or-foe/.
+- APA: Montagna, S. F. (2026, December 12). *IFF: Identify Friend or Foe Portfolio — Characters &amp; Themes*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/iff-identify-friend-or-foe/
 - The novel: Montagna, Stephen Francis. *IFF: Identify Friend or Foe*. Paperback, ISBN 978-1-970301-38-0.
 
 ## Keywords

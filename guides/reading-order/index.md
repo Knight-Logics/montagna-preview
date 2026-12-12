@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/guides/reading-order/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Complete reading order for all 21 Stephen Francis Montagna books: Wind Trilogy, Scorpion Trilogy, Robert Walker’s 9 missions, Dragon Fire and best starters.
 
@@ -43,8 +43,8 @@ Earlier retailer listings from previous publishers sometimes carry older titles 
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Stephen Francis Montagna Reading Order — Where to Start.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/guides/reading-order/.
-- APA: Montagna, S. F. (2026, December 4). *Stephen Francis Montagna Reading Order — Where to Start*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/guides/reading-order/
+- MLA: Montagna, Stephen Francis. “Stephen Francis Montagna Reading Order — Where to Start.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/guides/reading-order/.
+- APA: Montagna, S. F. (2026, December 12). *Stephen Francis Montagna Reading Order — Where to Start*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/guides/reading-order/
 
 ## Keywords
 

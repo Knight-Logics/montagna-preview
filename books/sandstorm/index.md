@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/sandstorm/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 A rogue Russian admiral sells Iran nuclear-tipped submarine missiles. U.S. special operators go in to destroy them and bring out the proof. A Walker thriller.
 
@@ -67,8 +67,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/sandstorm/
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Sandstorm: An Iran Nuclear Special Forces Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/sandstorm/.
-- APA: Montagna, S. F. (2026, December 4). *Sandstorm: An Iran Nuclear Special Forces Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/sandstorm/
+- MLA: Montagna, Stephen Francis. “Sandstorm: An Iran Nuclear Special Forces Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/sandstorm/.
+- APA: Montagna, S. F. (2026, December 12). *Sandstorm: An Iran Nuclear Special Forces Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/sandstorm/
 - The novel: Montagna, Stephen Francis. *Sandstorm*. Paperback, ISBN 978-1-970301-14-4.
 - The trailer: Montagna, Stephen Francis. “Sandstorm — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-04, https://www.youtube.com/watch?v=cZ_kicwtYsU.
 

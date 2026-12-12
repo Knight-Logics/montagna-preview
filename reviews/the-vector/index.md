@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/the-vector/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 The full editorial review of The Vector, Stephen Francis Montagna’s post–October 7 bioterror thriller, by Darwin Jenkins for Authors Choice LLC.
 
@@ -65,8 +65,8 @@ The [book page](https://stephenfmontagnabooks.com/books/the-vector/) has the des
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Vector Book Review — Iran Bioterror Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/the-vector/.
-- APA: Montagna, S. F. (2026, December 4). *The Vector Book Review — Iran Bioterror Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-vector/
+- MLA: Montagna, Stephen Francis. “The Vector Book Review — Iran Bioterror Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/reviews/the-vector/.
+- APA: Montagna, S. F. (2026, December 12). *The Vector Book Review — Iran Bioterror Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-vector/
 - The novel: Montagna, Stephen Francis. *The Vector*. Paperback, ISBN 978-1-970301-32-8.
 - The review: Darwin Jenkins. Review of *The Vector*, by Stephen Francis Montagna. Authors Choice LLC. Reproduced at https://stephenfmontagnabooks.com/reviews/the-vector/.
 

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Watch Stephen Francis Montagna’s 17 official YouTube book trailers and the Wind Trilogy film—from Birth of Wind and The Vector to God’s Sword of Justice.
 
@@ -69,8 +69,8 @@ All seventeen official book trailers are on Stephen Francis Montagna’s officia
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Stephen Francis Montagna Book Trailers &amp; Films.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/films/.
-- APA: Montagna, S. F. (2026, December 4). *Stephen Francis Montagna Book Trailers &amp; Films*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/
+- MLA: Montagna, Stephen Francis. “Stephen Francis Montagna Book Trailers &amp; Films.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/films/.
+- APA: Montagna, S. F. (2026, December 12). *Stephen Francis Montagna Book Trailers &amp; Films*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/
 
 ## Keywords
 

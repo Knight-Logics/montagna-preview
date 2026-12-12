@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/night-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 The FBI finds Wind’s sword and an agent brings it to America, where the samurai bound to the blade must protect whoever holds it. Book 3 of the Wind Trilogy.
 
@@ -64,8 +64,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/night-wind
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Night Wind: Wind Trilogy Book 3, an FBI Samurai Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/night-wind/.
-- APA: Montagna, S. F. (2026, December 4). *Night Wind: Wind Trilogy Book 3, an FBI Samurai Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/night-wind/
+- MLA: Montagna, Stephen Francis. “Night Wind: Wind Trilogy Book 3, an FBI Samurai Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/night-wind/.
+- APA: Montagna, S. F. (2026, December 12). *Night Wind: Wind Trilogy Book 3, an FBI Samurai Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/night-wind/
 - The novel: Montagna, Stephen Francis. *Night Wind*. Paperback, ISBN 978-1-970301-04-5.
 - The trailer: Montagna, Stephen Francis. “Night Wind — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-04, https://www.youtube.com/watch?v=2Lmi_uoLI9o.
 

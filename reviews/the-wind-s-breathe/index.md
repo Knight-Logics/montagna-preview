@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 The full Pacific Book Review of The Wind’s Breathe by Alexandra Pierce: book two of Stephen Francis Montagna’s Wind Trilogy, a cursed sword in 1996 Japan.
 
@@ -61,8 +61,8 @@ The [book page](https://stephenfmontagnabooks.com/books/the-wind-s-breathe/) has
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Wind’s Breathe Book Review — Wind Trilogy Book 2.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/.
-- APA: Montagna, S. F. (2026, December 4). *The Wind’s Breathe Book Review — Wind Trilogy Book 2*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/
+- MLA: Montagna, Stephen Francis. “The Wind’s Breathe Book Review — Wind Trilogy Book 2.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/.
+- APA: Montagna, S. F. (2026, December 12). *The Wind’s Breathe Book Review — Wind Trilogy Book 2*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/
 - The novel: Montagna, Stephen Francis. *The Wind’s Breathe*. Paperback, ISBN 978-1-970301-02-1.
 - The review: Alexandra Pierce. Review of *The Wind’s Breathe*, by Stephen Francis Montagna. Pacific Book Review. Reproduced at https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/.
 

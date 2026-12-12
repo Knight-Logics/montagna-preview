@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/beyond-yesterday/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 The full editorial review of Beyond Yesterday, Stephen Francis Montagna’s post-apocalyptic time travel novel, by Caroline Reyes, in readable text.
 
@@ -98,8 +98,8 @@ The [book page](https://stephenfmontagnabooks.com/books/beyond-yesterday/) has t
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Beyond Yesterday Book Review — Time Travel Novel.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/beyond-yesterday/.
-- APA: Montagna, S. F. (2026, December 4). *Beyond Yesterday Book Review — Time Travel Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/beyond-yesterday/
+- MLA: Montagna, Stephen Francis. “Beyond Yesterday Book Review — Time Travel Novel.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/reviews/beyond-yesterday/.
+- APA: Montagna, S. F. (2026, December 12). *Beyond Yesterday Book Review — Time Travel Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/beyond-yesterday/
 - The novel: Montagna, Stephen Francis. *Beyond Yesterday*. Paperback, ISBN 978-1-970301-24-3.
 - The review: Caroline Reyes. Review of *Beyond Yesterday*, by Stephen Francis Montagna. Reproduced at https://stephenfmontagnabooks.com/reviews/beyond-yesterday/.
 

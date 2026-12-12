@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/eagle-s-talon/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Saddam Hussein sends assassins after the American President. Robert Walker’s Special Forces stop them, then go into Iraq for their leader. Scorpion book 1.
 
@@ -64,8 +64,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/eagle-s-ta
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Eagle’s Talon: Scorpion Trilogy Book 1, a Military Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/eagle-s-talon/.
-- APA: Montagna, S. F. (2026, December 4). *Eagle’s Talon: Scorpion Trilogy Book 1, a Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/eagle-s-talon/
+- MLA: Montagna, Stephen Francis. “Eagle’s Talon: Scorpion Trilogy Book 1, a Military Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/eagle-s-talon/.
+- APA: Montagna, S. F. (2026, December 12). *Eagle’s Talon: Scorpion Trilogy Book 1, a Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/eagle-s-talon/
 - The novel: Montagna, Stephen Francis. *Eagle’s Talon*. Paperback, ISBN 978-1-970301-10-6.
 - The trailer: Montagna, Stephen Francis. “Eagle’s Talon — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=ggWJuD2Q2K4.
 

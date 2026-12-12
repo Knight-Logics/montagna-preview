@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/iff-identify-friend-or-foe/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 An Iranian pilot steals an F-18 and flies it at a U.S. carrier in the Persian Gulf, where the system built to stop friendly fire now blocks the defense.
 
@@ -71,8 +71,8 @@ Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/iff-identi
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “IFF: Identify Friend or Foe — An Aircraft Carrier Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/iff-identify-friend-or-foe/.
-- APA: Montagna, S. F. (2026, December 4). *IFF: Identify Friend or Foe — An Aircraft Carrier Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/iff-identify-friend-or-foe/
+- MLA: Montagna, Stephen Francis. “IFF: Identify Friend or Foe — An Aircraft Carrier Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/iff-identify-friend-or-foe/.
+- APA: Montagna, S. F. (2026, December 12). *IFF: Identify Friend or Foe — An Aircraft Carrier Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/iff-identify-friend-or-foe/
 - The novel: Montagna, Stephen Francis. *IFF: Identify Friend or Foe*. Paperback, ISBN 978-1-970301-38-0.
 - The trailer: Montagna, Stephen Francis. “IFF: Identify Friend or Foe — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-01, https://www.youtube.com/watch?v=4qpDq41wS_k.
 

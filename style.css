@@ -428,4 +428,7 @@ a.buy-format:hover em{background:#e6cd96}
  .hero-trust a,.intro-trust a,.book-trust a{display:inline-flex;align-items:center;min-height:44px}
  .book-trust{margin:4px 0 0}
  .book-detail .detail-facts{margin-top:8px}
+ .save-book.icon-button,.detail-actions .icon-button{width:44px;height:44px;min-width:44px;min-height:44px}
+ .folio-mode-tabs button{min-height:44px;min-width:44px}
+ .about-photo,.reader-guide .guide-shelf,.portfolio-reader aside{position:static;top:auto}
 }

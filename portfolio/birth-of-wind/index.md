@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/birth-of-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 The Birth of Wind book portfolio: overview, synopsis, six themes from defiance to sacrifice, and an excerpt of Wind silencing the men who mocked her.
 
@@ -58,8 +58,8 @@ The Birth of Wind [book page](https://stephenfmontagnabooks.com/books/birth-of-w
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Birth of Wind Portfolio: Themes, Excerpt &amp; Overview.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/birth-of-wind/.
-- APA: Montagna, S. F. (2026, December 4). *Birth of Wind Portfolio: Themes, Excerpt &amp; Overview*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/birth-of-wind/
+- MLA: Montagna, Stephen Francis. “Birth of Wind Portfolio: Themes, Excerpt &amp; Overview.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/birth-of-wind/.
+- APA: Montagna, S. F. (2026, December 12). *Birth of Wind Portfolio: Themes, Excerpt &amp; Overview*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/birth-of-wind/
 - The novel: Montagna, Stephen Francis. *Birth of Wind*. Paperback, ISBN 978-1-970301-00-7.
 
 ## Keywords

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-scorpion-sting/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Saddam Hussein sends a new cell into the U.S. to kill the captured operative and the soldiers who took him. Walker’s team hunts it. Continues Eagle’s Talon.
 
@@ -67,8 +67,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-scorpi
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Scorpion Sting: A Special Forces Military Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/the-scorpion-sting/.
-- APA: Montagna, S. F. (2026, December 4). *The Scorpion Sting: A Special Forces Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-scorpion-sting/
+- MLA: Montagna, Stephen Francis. “The Scorpion Sting: A Special Forces Military Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/the-scorpion-sting/.
+- APA: Montagna, S. F. (2026, December 12). *The Scorpion Sting: A Special Forces Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-scorpion-sting/
 - The novel: Montagna, Stephen Francis. *The Scorpion Sting*. Paperback, ISBN 978-1-970301-06-9.
 - The trailer: Montagna, Stephen Francis. “The Scorpion Sting — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=XgwzDz-Adsg.
 

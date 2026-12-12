@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/operation-dragon-claw/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 Terrorists seize La Palma to blast the Cumbre Vieja volcano and send a mega-tsunami across the Atlantic. The Dragon Fire troops go in. A disaster thriller.
 
@@ -67,8 +67,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/operation-
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Operation Dragon Claw: A La Palma Mega-Tsunami Thriller.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/books/operation-dragon-claw/.
-- APA: Montagna, S. F. (2026, December 4). *Operation Dragon Claw: A La Palma Mega-Tsunami Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/operation-dragon-claw/
+- MLA: Montagna, Stephen Francis. “Operation Dragon Claw: A La Palma Mega-Tsunami Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/operation-dragon-claw/.
+- APA: Montagna, S. F. (2026, December 12). *Operation Dragon Claw: A La Palma Mega-Tsunami Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/operation-dragon-claw/
 - The novel: Montagna, Stephen Francis. *Operation Dragon Claw*. Paperback, ISBN 978-1-970301-20-5.
 - The trailer: Montagna, Stephen Francis. “Operation Dragon Claw — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-04, https://www.youtube.com/watch?v=pO6adGoakfI.
 

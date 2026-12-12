@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/night-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-08
+Updated: 2026-12-12
 
 The full Pacific Book Review of Night Wind by Jon Carlisle: the last book of Stephen Francis Montagna’s Wind Trilogy, where samurai legend meets an FBI agent.
 
@@ -59,8 +59,8 @@ The [book page](https://stephenfmontagnabooks.com/books/night-wind/) has the des
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Night Wind Book Review — Wind Trilogy Book 3.” *Stephen Francis Montagna*, 4 Dec. 2026, https://stephenfmontagnabooks.com/reviews/night-wind/.
-- APA: Montagna, S. F. (2026, December 4). *Night Wind Book Review — Wind Trilogy Book 3*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/night-wind/
+- MLA: Montagna, Stephen Francis. “Night Wind Book Review — Wind Trilogy Book 3.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/reviews/night-wind/.
+- APA: Montagna, S. F. (2026, December 12). *Night Wind Book Review — Wind Trilogy Book 3*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/night-wind/
 - The novel: Montagna, Stephen Francis. *Night Wind*. Paperback, ISBN 978-1-970301-04-5.
 - The review: Jon Carlisle. Review of *Night Wind*, by Stephen Francis Montagna. Pacific Book Review. Reproduced at https://stephenfmontagnabooks.com/reviews/night-wind/.
 

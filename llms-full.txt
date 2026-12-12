@@ -28,7 +28,11 @@
 
 - Official website: https://stephenfmontagnabooks.com/ (author page: https://stephenfmontagnabooks.com/about/)
 - Also listed at: https://www.youtube.com/@StephenFMontagna
+- Also listed at: https://www.amazon.com/stores/author/B0HDMWKKVH
 - Also listed at: https://www.amazon.com/stores/author/B00F2OSUPG
+- Also listed at: https://www.goodreads.com/author/show/4524318.Stephen_Francis_Montagna
+- Also listed at: https://www.goodreads.com/author/show/60661191.Stephen_F_Montagna
+- Also listed at: https://www.goodreads.com/author/show/62617112.Stephen_F_Montagna
 - Also listed at: https://www.abebooks.com/author/b00f2osupg/stephen-francis-montagna
 - Also listed at: https://www.thriftbooks.com/a/stephen-francis-montagna/1092601/
 - Website by Knight Logics (https://knightlogics.com)
@@ -660,4 +664,4 @@ In his words: “My writing allows me to be whoever I am writing about.” And o
 - [Sitemap](https://stephenfmontagnabooks.com/sitemap.xml)
 - [Your reading list](https://stephenfmontagnabooks.com/reading-list/): saved in the visitor’s browser.
 
-Last updated: 2026-12-08. Website by Knight Logics.
+Last updated: 2026-12-12. Website by Knight Logics.
