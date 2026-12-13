@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-vulture-will-lead-you-to-death/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 Terrorists cross from Cuba to strike the Port of Miami and a supertanker, unaware of the armament ship beside it. A Robert Walker counterterror thriller.
 

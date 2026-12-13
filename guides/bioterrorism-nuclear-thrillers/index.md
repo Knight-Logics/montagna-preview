@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/guides/bioterrorism-nuclear-thrillers/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 Bioterrorism, chemical containment and nuclear countdown thrillers by Stephen Francis Montagna: The Vector, God’s Sword of Justice, Bio-Level Three and more.
 

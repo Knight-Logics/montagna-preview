@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/collections/2025/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 The 2025 collection: the Wind and Scorpion trilogies plus Sandstorm, Trump’s Brass Escalator and Massive Vinegar Joe Platform. Nine novels in all.
 

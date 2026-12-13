@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/operation-dragon-fire/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 Operation Dragon Fire by Stephen Francis Montagna: NYC and D.C. attacks mask a dirty bomb plot. Order paperback or hardback direct via IngramSpark.
 

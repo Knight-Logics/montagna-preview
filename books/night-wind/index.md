@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/night-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 The FBI finds Wind’s sword and an agent brings it to America, where the samurai bound to the blade must protect whoever holds it. Book 3 of the Wind Trilogy.
 

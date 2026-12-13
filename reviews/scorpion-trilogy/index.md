@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/scorpion-trilogy/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 The Author’s Choice LLC review of Stephen Francis Montagna’s Scorpion Trilogy by Michael A. Kensington: three Robert Walker thrillers, in full text.
 

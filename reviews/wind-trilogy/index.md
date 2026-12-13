@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/wind-trilogy/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 The Pacific Book Review compilation review of the Wind Trilogy: a female samurai, Japanese mythology and a curse across centuries, in full text.
 

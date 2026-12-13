@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/the-vulture-will-lead-you-to-death/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 Inside The Vulture Will Lead You to Death portfolio: General Kalantari, “The Vulture”; Captain Robert Walker’s strike force; the Florida Keys and Miami.
 

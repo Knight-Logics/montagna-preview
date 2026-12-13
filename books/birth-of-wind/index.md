@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/birth-of-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 Japan, 1333: a female samurai fights for her place in a world of men, and the shogun curses her sword to bind them forever. Wind Trilogy book 1, with trailer.
 

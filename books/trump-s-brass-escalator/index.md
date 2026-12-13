@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 The sequel to Sandstorm: robbers storm Trump Tower and seize the Vice-President before the U.N. sees the Iran evidence. Robert Walker is already inside.
 

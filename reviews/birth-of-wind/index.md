@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/birth-of-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 The full Pacific Book Review of Birth of Wind by Dan Holloway: book 1 of Stephen Francis Montagna’s female samurai Wind Trilogy, from Izanagi’s myth to 1333.
 

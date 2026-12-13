@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 He killed Castro to save Cuba—now Cuba wants him dead. A coup, a civilian uprising and a Cuban Missile Crisis secret in a political thriller.
 
@@ -15,6 +15,7 @@ He killed Castro to save Cuba—now Cuba wants him dead. A coup, a civilian upri
 - Genre: Cuba political thriller
 - Paperback: ISBN-13 978-1-970301-28-1
 - Hardback: ISBN-13 978-1-970301-29-8
+- Trailer: https://www.youtube.com/watch?v=cyFkaNI1EuU
 
 **A coup in Cuba. A buried secret. A nation on the brink.**
 
@@ -44,6 +45,10 @@ No. It is fiction built on real history. Fidel Castro and the Cuban Missile Cris
 
 Colonel Carlos Rafael Hernandez Alvarez leads the coup. The book portfolio also lists Maria Ibarra, Vice President Cabrisas, Captain Carlos Calvo, Captain Haverlin and Corporal Robert Walker—the same Robert Walker who leads the Special Forces team of the Scorpion Trilogy.
 
+### Is there a trailer for The Paradise of the Devil?
+
+Yes. The official trailer runs 2 minutes 40 seconds and was published on YouTube (@StephenFMontagna) on 13 December 2026. Play it on this page or in the [screening room](https://stephenfmontagnabooks.com/films/).
+
 ### Is The Paradise of the Devil a standalone novel?
 
 Yes. The Paradise of the Devil stands alone; no other book needs to be read first. It shares characters with other novels: Corporal Robert Walker also appears across the author’s other thrillers and leads the [Scorpion Trilogy](https://stephenfmontagnabooks.com/series/scorpion/).
@@ -52,14 +57,15 @@ Yes. The Paradise of the Devil stands alone; no other book needs to be read firs
 
 Paperback: ISBN-13 978-1-970301-28-1. Hardback: ISBN-13 978-1-970301-29-8. Any bookshop can order it with the ISBN.
 
-### Where can I read more about The Paradise of the Devil?
+### Where can I read or watch more about The Paradise of the Devil?
 
-Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/the-paradise-of-the-devil/), with its characters and themes.
+Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/the-paradise-of-the-devil/), with its characters and themes, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-the-paradise-of-the-devil).
 
 ## Sources
 
 - The author’s own description of The Paradise of the Devil, given in full on this page
 - [The Paradise of the Devil book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/#book-reader)
+- [Official book trailer for The Paradise of the Devil on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=cyFkaNI1EuU)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-28-1; Hardback ISBN-13 978-1-970301-29-8
 - [Bookseller listing: The Paradise Of The Devil (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=cKicxujLdXC5yAc7CipPFDPpsstyiNmyS2Uc5pANIQE)
 
@@ -68,6 +74,7 @@ Read the [book portfolio](https://stephenfmontagnabooks.com/portfolio/the-paradi
 - MLA: Montagna, Stephen Francis. “The Paradise of the Devil: A Cuba Coup Political Thriller.” *Stephen Francis Montagna*, 12 Dec. 2026, https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/.
 - APA: Montagna, S. F. (2026, December 12). *The Paradise of the Devil: A Cuba Coup Political Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/
 - The novel: Montagna, Stephen Francis. *The Paradise of the Devil*. Paperback, ISBN 978-1-970301-28-1.
+- The trailer: Montagna, Stephen Francis. “The Paradise of the Devil — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-13, https://www.youtube.com/watch?v=cyFkaNI1EuU.
 
 ## Keywords
 

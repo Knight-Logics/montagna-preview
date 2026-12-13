@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/god-s-sword-of-justice/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 Terrorists seize the Indian Point reactor control room and cut its cooling water—nine hours to meltdown. Captain Robert Walker’s soldiers must stop them.
 

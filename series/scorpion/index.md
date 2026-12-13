@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/series/scorpion/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 The Scorpion Trilogy in order: Eagle’s Talon, The Scorpion Sting and Daughter of the Scorpion. Robert Walker’s Special Forces against Saddam Hussein’s Iraq.
 

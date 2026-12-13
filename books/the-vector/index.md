@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-vector/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 After October 7, Iran hides a bioweapon in the false teeth of eight volunteers and sends them through Mexico toward eight U.S. cities. A bioterror thriller.
 

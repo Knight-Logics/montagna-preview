@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/the-warning-of-ramses/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 The Warning of Ramses portfolio: Colonel “Popeye” Campanelli, Ambassador Kheir, the five acts from warning to war, and why the Nile was never just a river.
 

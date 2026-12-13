@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/the-paradise-of-the-devil/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 The Paradise of the Devil portfolio: Colonel Alvarez, Maria Ibarra, Corporal Robert Walker, the coup against Castro, and themes of power and revolution.
 
@@ -56,6 +56,7 @@ The Paradise of the Devil [book page](https://stephenfmontagnabooks.com/books/th
 
 - [The author’s own description of The Paradise of the Devil](https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/)
 - [The Paradise of the Devil book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/#book-reader)
+- [Official book trailer for The Paradise of the Devil on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=cyFkaNI1EuU)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-28-1; Hardback ISBN-13 978-1-970301-29-8
 - [Bookseller listing: The Paradise Of The Devil (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=cKicxujLdXC5yAc7CipPFDPpsstyiNmyS2Uc5pANIQE)
 

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-scorpion-sting/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-12
+Updated: 2026-12-13
 
 Saddam Hussein sends a new cell into the U.S. to kill the captured operative and the soldiers who took him. Walker’s team hunts it. Continues Eagle’s Talon.
 
