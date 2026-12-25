@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/wind-trilogy/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Watch the official 71-second Wind Trilogy trailer by Stephen Francis Montagna: 1333 Japan, a cursed samurai sword and three linked fantasy novels.
 
@@ -18,8 +18,8 @@ Watch the official 71-second Wind Trilogy trailer by Stephen Francis Montagna: 1
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Wind Trilogy Official Film — Watch Trailer.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/films/wind-trilogy/.
-- APA: Montagna, S. F. (2026, December 19). *The Wind Trilogy Official Film — Watch Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/wind-trilogy/
+- MLA: Montagna, Stephen Francis. “The Wind Trilogy Official Film — Watch Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/wind-trilogy/.
+- APA: Montagna, S. F. (2026, December 25). *The Wind Trilogy Official Film — Watch Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/wind-trilogy/
 
 ## Keywords
 

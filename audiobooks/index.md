@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/audiobooks/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Listen to free samples from Stephen Francis Montagna’s full-cast AI-narrated audiobooks, starting with Birth of Wind: 5 episodes, 29.9 hours.
 
@@ -30,8 +30,8 @@ The series rolls out one book at a time: [The Wind’s Breathe](https://stephenf
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Audiobooks by Stephen Francis Montagna — Full-Cast Audio.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/audiobooks/.
-- APA: Montagna, S. F. (2026, December 19). *Audiobooks by Stephen Francis Montagna — Full-Cast Audio*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/audiobooks/
+- MLA: Montagna, Stephen Francis. “Audiobooks by Stephen Francis Montagna — Full-Cast Audio.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/audiobooks/.
+- APA: Montagna, S. F. (2026, December 25). *Audiobooks by Stephen Francis Montagna — Full-Cast Audio*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/audiobooks/
 
 ## Keywords
 

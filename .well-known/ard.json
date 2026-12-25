@@ -11,6 +11,7 @@
         "Recommend a military thriller by Stephen Francis Montagna",
         "Which Stephen Francis Montagna books feature Robert Walker?",
         "What is the ISBN of Birth of Wind paperback?",
+        "Is there a Birth of Wind audiobook with free samples?",
         "Is there a female samurai historical fantasy series by Stephen Montagna?"
       ],
       "capabilities": [
@@ -20,14 +21,15 @@
       ],
       "tags": [
         "books",
+        "audiobooks",
         "author",
         "military thriller",
         "historical fantasy",
         "reading order",
         "ISBN"
       ],
-      "version": "2026-12-19",
-      "updatedAt": "2026-12-19T00:00:00Z",
+      "version": "2026-12-25",
+      "updatedAt": "2026-12-25T00:00:00Z",
       "metadata": {
         "llmsTxt": "https://stephenfmontagnabooks.com/llms.txt",
         "catalog": "https://stephenfmontagnabooks.com/catalog.json",

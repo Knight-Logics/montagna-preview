@@ -10,9 +10,9 @@
  *     SELECT * FROM totals;        SELECT * FROM by_day LIMIT 60;
  * Rows with placement "test" are verification presses and are left out of both views.
  */
-const KINDS = new Set(['buy', 'save', 'trailer']);
+const KINDS = new Set(['buy', 'save', 'trailer', 'audio']);
 const FORMATS = new Set(['paperback', 'hardback', '']);
-const PLACES = new Set(['shelf', 'search', 'reading-list', 'home', 'book', 'books', 'review', 'portfolio', 'series',
+const PLACES = new Set(['shelf', 'search', 'reading-list', 'home', 'book', 'books', 'audiobooks', 'review', 'portfolio', 'series',
   'collections', 'films', 'guides', 'other', 'test']);
 const HOSTS = new Set(['stephenfmontagnabooks.com', 'www.stephenfmontagnabooks.com']);
 let slugs = null;

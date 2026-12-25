@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/birth-of-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Watch the official 3:17 book trailer for Birth of Wind by Stephen Francis Montagna. In a world that denied her a place, she became a legend. Explore…
 
@@ -18,8 +18,8 @@ Watch the official 3:17 book trailer for Birth of Wind by Stephen Francis Montag
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Birth of Wind Official Book Trailer.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/films/birth-of-wind/.
-- APA: Montagna, S. F. (2026, December 19). *Birth of Wind Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/birth-of-wind/
+- MLA: Montagna, Stephen Francis. “Birth of Wind Official Book Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/birth-of-wind/.
+- APA: Montagna, S. F. (2026, December 25). *Birth of Wind Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/birth-of-wind/
 
 ## Keywords
 

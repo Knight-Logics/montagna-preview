@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Watch Stephen Francis Montagna’s 18 official YouTube book trailers and the Wind Trilogy film—from Birth of Wind and The Vector to The Paradise of the Devil.
 
@@ -71,8 +71,8 @@ All eighteen official book trailers are on Stephen Francis Montagna’s official
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Stephen Francis Montagna Book Trailers &amp; Films.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/films/.
-- APA: Montagna, S. F. (2026, December 19). *Stephen Francis Montagna Book Trailers &amp; Films*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/
+- MLA: Montagna, Stephen Francis. “Stephen Francis Montagna Book Trailers &amp; Films.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/.
+- APA: Montagna, S. F. (2026, December 25). *Stephen Francis Montagna Book Trailers &amp; Films*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/
 
 ## Keywords
 

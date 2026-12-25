@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/the-vulture-will-lead-you-to-death/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Terrorists cross from Cuba to strike the Port of Miami and a supertanker, unaware of the armament ship beside it. A Robert Walker counterterror thriller.
 
@@ -72,8 +72,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-vultur
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Vulture Will Lead You to Death: Miami Seaport Thriller.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/books/the-vulture-will-lead-you-to-death/.
-- APA: Montagna, S. F. (2026, December 19). *The Vulture Will Lead You to Death: Miami Seaport Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-vulture-will-lead-you-to-death/
+- MLA: Montagna, Stephen Francis. “The Vulture Will Lead You to Death: Miami Seaport Thriller.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/books/the-vulture-will-lead-you-to-death/.
+- APA: Montagna, S. F. (2026, December 25). *The Vulture Will Lead You to Death: Miami Seaport Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-vulture-will-lead-you-to-death/
 - The novel: Montagna, Stephen Francis. *The Vulture Will Lead You to Death*. Paperback, ISBN 978-1-970301-30-4.
 - The trailer: Montagna, Stephen Francis. “The Vulture Will Lead You to Death — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-09, https://www.youtube.com/watch?v=TmoF55suWf8.
 

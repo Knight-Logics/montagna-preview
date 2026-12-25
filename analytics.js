@@ -97,6 +97,7 @@
     if (path === '/') return 'home';
     if (/^\/books\/[^/]+/.test(path)) return 'book';
     if (/^\/books\/?$/.test(path)) return 'books';
+    if (/^\/audiobooks(\/|$)/.test(path)) return 'audiobooks';
     if (/^\/reviews\//.test(path)) return 'review';
     if (/^\/portfolio\//.test(path)) return 'portfolio';
     if (/^\/series\//.test(path)) return 'series';
@@ -111,7 +112,7 @@
       window.gtag('event', name, {...parameters, send_to:ga4});
     }
     if (clarityId && typeof window.clarity === 'function') {
-      for (const key of ['book_slug', 'book_format', 'placement', 'trailer_id']) {
+      for (const key of ['book_slug', 'book_format', 'placement', 'trailer_id', 'episode_id']) {
         if (parameters[key]) window.clarity('set', key, parameters[key]);
       }
       window.clarity('event', name + (name === 'trailer_progress' ? '_' + parameters.video_percent : ''));
@@ -157,6 +158,36 @@
     const params = {trailer_id:ytId, video_provider:'youtube', placement:placementOf(trigger)};
     if (/^[a-z0-9-]{1,80}$/.test(slug)) params.book_slug = slug;
     sendReaderEvent('trailer_start', params);
+  }, true);
+
+  // 2026-12-25 (Neon): consent-gated, zero-PII audiobook tile clicks and free HTML5 sample playback events.
+  document.addEventListener('click', event => {
+    if (!canMeasure()) return;
+    const tile = event.target.closest?.('a[data-audiobook]');
+    if (!tile) return;
+    const slug = (tile.dataset.audiobook || '').trim();
+    if (!/^[a-z0-9-]{1,80}$/.test(slug)) return;
+    sendReaderEvent('audiobook_tile_click', {book_slug:slug, placement:placementOf(tile)});
+  }, true);
+  const audioStarted = new WeakSet();
+  document.addEventListener('playing', event => {
+    const audio = event.target;
+    if (!canMeasure() || audio.tagName !== 'AUDIO' || !audio.classList.contains('audiobook-audio')) return;
+    if (audioStarted.has(audio)) return;
+    const slug = (audio.dataset.audioSlug || '').trim();
+    const epId = (audio.dataset.episodeId || '').trim();
+    if (!/^[a-z0-9-]{1,80}$/.test(slug) || !/^[a-z0-9-]{3,32}$/.test(epId)) return;
+    audioStarted.add(audio);
+    sendReaderEvent('audio_sample_play', {book_slug:slug, episode_id:epId, placement:placementOf(audio)});
+  }, true);
+  document.addEventListener('ended', event => {
+    const audio = event.target;
+    if (!canMeasure() || audio.tagName !== 'AUDIO' || !audio.classList.contains('audiobook-audio')) return;
+    const slug = (audio.dataset.audioSlug || '').trim();
+    const epId = (audio.dataset.episodeId || '').trim();
+    if (!/^[a-z0-9-]{1,80}$/.test(slug) || !/^[a-z0-9-]{3,32}$/.test(epId)) return;
+    audioStarted.delete(audio);
+    sendReaderEvent('audio_sample_complete', {book_slug:slug, episode_id:epId, placement:placementOf(audio)});
   }, true);
 
   const videoStates = new WeakMap();

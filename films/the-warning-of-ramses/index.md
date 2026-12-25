@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/the-warning-of-ramses/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Watch the official 2:39 book trailer for The Warning of Ramses by Stephen Francis Montagna. When the Nile stops flowing, the world moves toward war. Explore…
 
@@ -18,8 +18,8 @@ Watch the official 2:39 book trailer for The Warning of Ramses by Stephen Franci
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Warning of Ramses Official Book Trailer.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/films/the-warning-of-ramses/.
-- APA: Montagna, S. F. (2026, December 19). *The Warning of Ramses Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/the-warning-of-ramses/
+- MLA: Montagna, Stephen Francis. “The Warning of Ramses Official Book Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/the-warning-of-ramses/.
+- APA: Montagna, S. F. (2026, December 25). *The Warning of Ramses Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/the-warning-of-ramses/
 
 ## Keywords
 

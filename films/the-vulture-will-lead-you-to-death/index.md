@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/the-vulture-will-lead-you-to-death/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Watch the official 2:40 book trailer for The Vulture Will Lead You to Death by Stephen Francis Montagna. At the Port of Miami, one attack could change…
 
@@ -18,8 +18,8 @@ Watch the official 2:40 book trailer for The Vulture Will Lead You to Death by S
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Vulture Will Lead You to Death Official Book Trailer.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/films/the-vulture-will-lead-you-to-death/.
-- APA: Montagna, S. F. (2026, December 19). *The Vulture Will Lead You to Death Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/the-vulture-will-lead-you-to-death/
+- MLA: Montagna, Stephen Francis. “The Vulture Will Lead You to Death Official Book Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/the-vulture-will-lead-you-to-death/.
+- APA: Montagna, S. F. (2026, December 25). *The Vulture Will Lead You to Death Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/the-vulture-will-lead-you-to-death/
 
 ## Keywords
 

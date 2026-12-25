@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/the-vector/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Watch the official 2:55 book trailer for The Vector by Stephen Francis Montagna. Eight operatives. Eight cities. A threat without borders. Explore editions…
 
@@ -18,8 +18,8 @@ Watch the official 2:55 book trailer for The Vector by Stephen Francis Montagna.
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “The Vector Official Book Trailer.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/films/the-vector/.
-- APA: Montagna, S. F. (2026, December 19). *The Vector Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/the-vector/
+- MLA: Montagna, Stephen Francis. “The Vector Official Book Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/the-vector/.
+- APA: Montagna, S. F. (2026, December 25). *The Vector Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/the-vector/
 
 ## Keywords
 

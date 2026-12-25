@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/daughter-of-the-scorpion/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Watch the official 2:57 book trailer for Daughter of the Scorpion by Stephen Francis Montagna. One woman may know the location of a weapon that could end…
 
@@ -18,8 +18,8 @@ Watch the official 2:57 book trailer for Daughter of the Scorpion by Stephen Fra
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Daughter of the Scorpion Official Book Trailer.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/films/daughter-of-the-scorpion/.
-- APA: Montagna, S. F. (2026, December 19). *Daughter of the Scorpion Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/daughter-of-the-scorpion/
+- MLA: Montagna, Stephen Francis. “Daughter of the Scorpion Official Book Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/daughter-of-the-scorpion/.
+- APA: Montagna, S. F. (2026, December 25). *Daughter of the Scorpion Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/daughter-of-the-scorpion/
 
 ## Keywords
 

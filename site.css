@@ -420,12 +420,30 @@ a.buy-format:hover em{background:#e6cd96}
 .watch-actions{display:flex;flex-wrap:wrap;gap:16px 22px;align-items:center;margin-bottom:20px}
 
 /* ---------- 2026-12-24 Scalable Multi-Book Audiobooks Hub & Series Pages (/audiobooks/) ---------- */
+.button.outline-gold{background:rgba(9,26,27,.68);color:#f7f4ec;border:1px solid var(--gold)}
+.button.outline-gold:hover{background:var(--gold);color:var(--deep);border-color:var(--gold)}
 .buy-formats:has(.buy-audio) .buy-audio{grid-column:1 / -1}
-.buy-audio{border-color:#997540;background:#fbf7ee}
-.buy-audio em{background:#0c2424;color:#f4efe4}
-.buy-audio:hover em{background:#183a36;color:#fff}
-.buy-box.on-dark .buy-audio{border-color:rgba(221,189,125,.75);background:rgba(221,189,125,.12)}
-.buy-box.on-dark .buy-audio em{background:var(--gold);color:#122b2a}
+a.buy-format.buy-audio{border:1px solid #997540;background:#0c2424;color:#f7f4ec}
+a.buy-format.buy-audio span{color:#ddbd7d}
+a.buy-format.buy-audio b{color:#f7f4ec}
+a.buy-format.buy-audio em{background:var(--gold);color:#0c2424;font-weight:600}
+a.buy-format.buy-audio:hover{border-color:#d9bb80;background:#133332}
+a.buy-format.buy-audio:hover em{background:#edcf95;color:#091a1b}
+.buy-box.on-dark a.buy-format.buy-audio{border-color:var(--gold);background:rgba(217,187,128,.16)}
+.buy-box.on-dark a.buy-format.buy-audio span{color:#e6cc93}
+.buy-box.on-dark a.buy-format.buy-audio b{color:#fff}
+.buy-box.on-dark a.buy-format.buy-audio em{background:var(--gold);color:#0c2424}
+.buy-box.on-dark a.buy-format.buy-audio:hover{background:rgba(217,187,128,.24)}
+.home-audiobook-band{color:#f7f4ec;border-top:1px solid rgba(217,187,128,.22);border-bottom:1px solid rgba(217,187,128,.22)}
+.home-ab-grid{display:grid;grid-template-columns:minmax(240px,360px) 1fr;gap:44px;align-items:center;max-width:1160px;margin:0 auto}
+.home-ab-art img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border:1px solid rgba(217,187,128,.45);box-shadow:0 22px 54px rgba(0,0,0,.4)}
+.home-ab-copy .eyebrow{color:#ddbd7d;margin-bottom:10px}
+.home-ab-copy h2{font-family:var(--serif);font-size:clamp(34px,3.8vw,52px);font-weight:400;line-height:1.08;color:#f7f4ec;margin:0 0 12px}
+.home-ab-copy h2 em{color:#e6cc93}
+.home-ab-lead{color:#dce5df;font-size:15px;line-height:1.7;margin:0 0 14px;max-width:640px}
+.home-ab-copy .audiobook-sample-box{background:rgba(244,239,228,.96);color:#122b2a;border-color:rgba(217,187,128,.65)}
+.home-ab-copy .about-actions{margin-top:16px}
+.home-ab-disclosure{margin-top:14px;font-size:12px;line-height:1.55;color:#c3d2c9;max-width:640px}
 .audiobook-feature-card{display:grid;grid-template-columns:minmax(240px,360px) 1fr;gap:36px;align-items:start;background:#fffdf7;border:1px solid #dfd7c7;padding:34px;max-width:1160px;margin:0 auto}
 .audiobook-feature-art img,.audiobook-hero-art img,.audiobook-ep-cover img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border:1px solid rgba(12,36,36,.15)}
 .audiobook-feature-copy h2{font-family:var(--serif);font-size:clamp(30px,3.2vw,42px);font-weight:400;margin:6px 0 10px;color:var(--green)}
@@ -477,7 +495,8 @@ a.buy-format:hover em{background:#e6cd96}
  .site-header nav{font-size:clamp(13px,.9vw,16px);gap:clamp(10px,.9vw,18px)}
 }
 @media(max-width:900px){
- .audiobook-feature-card,.audiobook-hero-grid,.audiobook-ep-card,.audiobook-road-grid,.audiobook-print-pair{grid-template-columns:1fr}
+ .audiobook-feature-card,.audiobook-hero-grid,.audiobook-ep-card,.audiobook-road-grid,.audiobook-print-pair,.home-ab-grid{grid-template-columns:1fr}
+ .home-ab-art{max-width:300px}
  .audiobook-feature-card{padding:22px}
  .audiobook-ep-card{padding:18px}
  .audiobook-ep-cover{max-width:260px}

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/operation-dragon-fire/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Operation Dragon Fire by Stephen Francis Montagna: NYC and D.C. attacks mask a dirty bomb plot. Order paperback or hardback direct via IngramSpark.
 
@@ -65,8 +65,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/operation-
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Operation Dragon Fire — Thriller Novel.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/books/operation-dragon-fire/.
-- APA: Montagna, S. F. (2026, December 19). *Operation Dragon Fire — Thriller Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/operation-dragon-fire/
+- MLA: Montagna, Stephen Francis. “Operation Dragon Fire — Thriller Novel.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/books/operation-dragon-fire/.
+- APA: Montagna, S. F. (2026, December 25). *Operation Dragon Fire — Thriller Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/operation-dragon-fire/
 - The novel: Montagna, Stephen Francis. *Operation Dragon Fire*. Paperback, ISBN 978-1-970301-18-2.
 
 ## Keywords

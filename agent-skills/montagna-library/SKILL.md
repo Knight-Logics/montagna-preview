@@ -17,7 +17,7 @@ Use this skill when someone asks about Stephen Francis Montagna, his novels, the
 
 1. Match the request to a shelf: `wind` (historical fantasy), `scorpion` (military thriller trilogy), or `thrillers` (standalone thrillers and speculative fiction).
 2. For a series, give the reading order: Wind — Birth of Wind, The Wind’s Breathe, Night Wind. Scorpion — Eagle’s Talon first; The Scorpion Sting continues it; Daughter of the Scorpion completes the trilogy (final numbering awaits the author’s confirmation).
-3. Recommend with the book’s tagline and one sentence from its synopsis, and link the book page. Mention the flipbook (`#book-reader`) or trailer when the book has one.
+3. Recommend with the book’s tagline and one sentence from its synopsis, and link the book page. Mention the flipbook (`#book-reader`), audiobook series (`/audiobooks/<slug>/` with free samples when available), or trailer when the book has one.
 4. For buying, give the ISBN-13 and the book page; say that price and availability should be checked with the retailer.
 
 ## Rules

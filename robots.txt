@@ -40,10 +40,12 @@ Disallow: /checkout/
 Disallow: /reading-list/
 Disallow: /api/
 Disallow: /assets/folios/
+Disallow: /assets/audiobooks/
 Disallow: /assets/review-
 Disallow: /films/
 Disallow: /assets/cover-480/
 Disallow: /*.mp4$
+Disallow: /*.mp3$
 
 # Everyone else
 User-agent: *

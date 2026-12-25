@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/eagle-s-talon/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Watch the official 2:31 book trailer for Eagle’s Talon by Stephen Francis Montagna. An assassination plot. An elite team. A race into hostile territory.…
 
@@ -18,8 +18,8 @@ Watch the official 2:31 book trailer for Eagle’s Talon by Stephen Francis Mont
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Eagle’s Talon Official Book Trailer.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/films/eagle-s-talon/.
-- APA: Montagna, S. F. (2026, December 19). *Eagle’s Talon Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/eagle-s-talon/
+- MLA: Montagna, Stephen Francis. “Eagle’s Talon Official Book Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/eagle-s-talon/.
+- APA: Montagna, S. F. (2026, December 25). *Eagle’s Talon Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/eagle-s-talon/
 
 ## Keywords
 

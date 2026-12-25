@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Seventeen editorial reviews of Stephen Francis Montagna’s novels and trilogies, from Pacific Book Review, BlueInk Review and more, in full text.
 
@@ -32,8 +32,8 @@ Reviewers for Pacific Book Review, BlueInk Review, Author’s Choice LLC, Pacifi
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Stephen Francis Montagna Book Reviews — 17 Editorial Reviews.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/reviews/.
-- APA: Montagna, S. F. (2026, December 19). *Stephen Francis Montagna Book Reviews — 17 Editorial Reviews*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/
+- MLA: Montagna, Stephen Francis. “Stephen Francis Montagna Book Reviews — 17 Editorial Reviews.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/reviews/.
+- APA: Montagna, S. F. (2026, December 25). *Stephen Francis Montagna Book Reviews — 17 Editorial Reviews*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/
 
 ## Keywords
 

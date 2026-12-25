@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/iff-identify-friend-or-foe/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Watch the official 2:40 book trailer for IFF: Identify Friend or Foe by Stephen Francis Montagna. The system built to protect them becomes their greatest…
 
@@ -18,8 +18,8 @@ Watch the official 2:40 book trailer for IFF: Identify Friend or Foe by Stephen 
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “IFF: Identify Friend or Foe Official Book Trailer.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/films/iff-identify-friend-or-foe/.
-- APA: Montagna, S. F. (2026, December 19). *IFF: Identify Friend or Foe Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/iff-identify-friend-or-foe/
+- MLA: Montagna, Stephen Francis. “IFF: Identify Friend or Foe Official Book Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/iff-identify-friend-or-foe/.
+- APA: Montagna, S. F. (2026, December 25). *IFF: Identify Friend or Foe Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/iff-identify-friend-or-foe/
 
 ## Keywords
 

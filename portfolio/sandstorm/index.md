@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/sandstorm/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-19
+Updated: 2026-12-25
 
 Inside the Sandstorm portfolio: Lt. Robert “Road Kill” Walker, Admiral Proushinsky, the road from discovery to Operation Sandstorm, and its themes.
 
@@ -66,8 +66,8 @@ The Sandstorm [book page](https://stephenfmontagnabooks.com/books/sandstorm/) li
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Sandstorm Portfolio: Operation Sandstorm &amp; Its Characters.” *Stephen Francis Montagna*, 19 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/sandstorm/.
-- APA: Montagna, S. F. (2026, December 19). *Sandstorm Portfolio: Operation Sandstorm &amp; Its Characters*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/sandstorm/
+- MLA: Montagna, Stephen Francis. “Sandstorm Portfolio: Operation Sandstorm &amp; Its Characters.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/sandstorm/.
+- APA: Montagna, S. F. (2026, December 25). *Sandstorm Portfolio: Operation Sandstorm &amp; Its Characters*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/sandstorm/
 - The novel: Montagna, Stephen Francis. *Sandstorm*. Paperback, ISBN 978-1-970301-14-4.
 
 ## Keywords

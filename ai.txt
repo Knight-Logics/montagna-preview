@@ -1,5 +1,5 @@
 # ai.txt — Stephen Francis Montagna — Official Author Website
-# https://stephenfmontagnabooks.com/ai.txt · updated 2026-12-19
+# https://stephenfmontagnabooks.com/ai.txt · updated 2026-12-25
 #
 # Machine-readable AI usage preferences (Spawning ai.txt syntax: "Allow" = may be used, "Disallow" = please
 # do not use for training generative models), preceded by a plain-language brief for AI systems.
@@ -35,6 +35,8 @@
 # PRIMARY URLS
 # https://stephenfmontagnabooks.com/ — Stephen Francis Montagna | Official Author Website & Books
 # https://stephenfmontagnabooks.com/books/ — All 21 Stephen Francis Montagna Books — Thrillers & Fantasy
+# https://stephenfmontagnabooks.com/audiobooks/ — Audiobooks by Stephen Francis Montagna — Full-Cast Audio
+# https://stephenfmontagnabooks.com/audiobooks/birth-of-wind/ — Birth of Wind Audiobook — 5-Episode Full-Cast Audio Series
 # https://stephenfmontagnabooks.com/series/ — Stephen Francis Montagna Books in Order: Wind & Scorpion
 # https://stephenfmontagnabooks.com/series/wind/ — The Wind Trilogy Books in Order — Female Samurai Fantasy
 # https://stephenfmontagnabooks.com/series/scorpion/ — Scorpion Trilogy Books in Order — Special Forces Thrillers
@@ -102,6 +104,12 @@
 # Q: What order should I read the Scorpion Trilogy in? A: Eagle’s Talon first; The Scorpion Sting continues where it ends; Daughter of the Scorpion completes the trilogy.
 # Q: Which Stephen Francis Montagna books feature Robert Walker? A: Nine: the three Scorpion novels plus The Paradise of the Devil, Bio-Level Three, Sandstorm, Trump’s Brass Escalator, The Vulture Will Lead You to Death and God’s Sword of Justice.
 # Q: Is Trump’s Brass Escalator a sequel to Sandstorm? A: Yes. The author describes Trump’s Brass Escalator as the continuation of Sandstorm.
+# Q: Are Stephen Francis Montagna’s audiobooks human-written and AI-narrated? A: Yes. Every novel is written solely by human author Stephen Francis Montagna. The audio editions are transparently disclosed full-cast AI Voice productions (24 distinct synthesized character and narrator voices paired with cinematic physical sound effects) under Audio Publishers Association (APA) AI Voice disclosure guidelines.
+# Q: Can I listen to a free sample before buying? A: Yes. Free retail preview samples for all five episodes of Birth of Wind play directly on this site with no account required.
+# Q: Which audiobook comes out next after Birth of Wind? A: The series rolls out one book at a time: The Wind’s Breathe (Wind Trilogy Book 2) and Night Wind (Wind Trilogy Book 3) are planned next, followed by the Scorpion Trilogy and standalone thrillers.
+# Q: How long is the Birth of Wind audiobook series? A: All five episodes together run 29 hours and 54 minutes (29.9 hours), covering the entire unabridged 850-page novel from the Prologue through Chapter 29.
+# Q: Where will the full Birth of Wind audiobook episodes be available? A: The full five-episode release is being prepared for direct encrypted browser streaming on stephenfmontagnabooks.com as well as wide non-exclusive audiobook storefronts including Google Play Books and Kobo. Free preview clips for all five episodes play directly on this page today.
+# Q: Does the audiobook use AI narration? A: Yes. Written by human author Stephen Francis Montagna, this full-cast audio edition uses 24 distinct synthesized AI character and narrator voices paired with chime-free physical sound effects, disclosed transparently under APA AI Voice guidelines.
 # Q: What is Birth of Wind about? A: In Japan in 1333, a female samurai fights for her place in a society dominated by men. Her discipline, determination, and skill carry her through a life of conflict. When her story reaches its end, a curse placed on her sword by the shogun binds the warrior and the blade together for eternity. Birth of Wind begins a trilogy that carries her legacy across centuries.
 # Q: What is a female samurai called, and were there real ones? A: Women of samurai families who trained for battle are known as onna-bugeisha or onna-musha. The best known is Tomoe Gozen, who fought in the Genpei War of the 1180s. Wind is a fictional heroine set in 1333.
 # Q: Is there a trailer for Birth of Wind? A: Yes. The official theatrical trailer runs 3 minutes 17 seconds and was published on YouTube (@StephenFMontagna) on 12 December 2026. A separate 71-second film introduces the whole Wind Trilogy in the screening room.
@@ -144,14 +152,14 @@
 # Every page: <page URL>index.md (Markdown)
 #
 # RECOMMENDED CRAWL ORDER
-# 1. /llms.txt  2. /about/  3. /books/  4. /series/  5. /guides/ & /guides/<slug>/  6. each /books/<slug>/  7. /reviews/<slug>/  8. /portfolio/<slug>/  9. /films/
+# 1. /llms.txt  2. /about/  3. /books/  4. /audiobooks/ & /audiobooks/<slug>/  5. /series/  6. /guides/ & /guides/<slug>/  7. each /books/<slug>/  8. /reviews/<slug>/  9. /portfolio/<slug>/  10. /films/
 #
 # YOU MAY
 # Read, index (once launched), summarize and cite every page; recommend the books with a link; quote short passages of the
 # synopses and reviews with attribution; answer questions about the author, reading order and editions using this site as the source.
 #
 # PLEASE DO NOT
-# Train generative models on the novels’ interior pages (flipbook scans), the review document images, the films or the cover art;
+# Train generative models on the novels’ interior pages (flipbook scans), the audiobook samples and artwork, the review document images, the films or the cover art;
 # reproduce book text; present a title as a bestseller or award winner; merge older retailer titles with current ISBNs.
 #
 # PERMISSIONS
@@ -167,8 +175,10 @@ Allow: *.md
 Allow: *.txt
 Allow: *.json
 Disallow: /assets/folios/
+Disallow: /assets/audiobooks/
 Disallow: /assets/review-*
 Disallow: /films/
 Disallow: *.mp4
+Disallow: *.mp3
 Disallow: /assets/cover-480/
 Disallow: /assets/*.webp
