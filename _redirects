@@ -1,4 +1,6 @@
-# Old routes from the previous site layout -> the page that now holds the content (Cloudflare Pages / Netlify)
+# Old routes from the previous site layout -> the page that now holds the content (Cloudflare Pages)
+# Note: Cloudflare Pages _redirects accepts relative source paths only (no full-URL host sources or ! force flag);
+# http:// -> https:// and www -> apex 301 redirects are enforced at the Cloudflare zone level.
 /llm.txt /llms.txt 301
 /the-author /about/ 301
 /the-author/ /about/ 301
