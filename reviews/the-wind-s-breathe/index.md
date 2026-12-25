@@ -54,7 +54,7 @@ The [book page](https://stephenfmontagnabooks.com/books/the-wind-s-breathe/) has
 ## Sources
 
 - [The author’s own description of The Wind’s Breathe](https://stephenfmontagnabooks.com/books/the-wind-s-breathe/)
-- [Official book trailer for The Wind’s Breathe on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=wKYLvfWFBew)
+- [Official book trailer for The Wind’s Breathe on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=3LPVIU4ws-o)
 - [Editorial review of The Wind’s Breathe — Alexandra Pierce, Pacific Book Review](https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-02-1; Hardback ISBN-13 978-1-970301-03-8
 - [Bookseller listing: The Wind's Breathe (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=wTycvMsg90lKl1sH6QfyXiv5G6jXRQdrJlwXuBccgNt)

@@ -16,7 +16,7 @@ Wind’s cursed sword resurfaces in Japan in 1996, and its new owner turns her s
 - Series: Wind Trilogy, Book 2
 - Paperback: ISBN-13 978-1-970301-02-1
 - Hardback: ISBN-13 978-1-970301-03-8
-- Trailer: https://www.youtube.com/watch?v=wKYLvfWFBew
+- Trailer: https://www.youtube.com/watch?v=3LPVIU4ws-o
 
 **Centuries later, a cursed sword awakens in modern Japan.**
 
@@ -61,7 +61,7 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-wind-s
 ## Sources
 
 - The author’s own description of The Wind’s Breathe, given in full on this page
-- [Official book trailer for The Wind’s Breathe on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=wKYLvfWFBew)
+- [Official book trailer for The Wind’s Breathe on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=3LPVIU4ws-o)
 - [Editorial review of The Wind’s Breathe — Alexandra Pierce, Pacific Book Review](https://stephenfmontagnabooks.com/reviews/the-wind-s-breathe/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-02-1; Hardback ISBN-13 978-1-970301-03-8
 - [Bookseller listing: The Wind's Breathe (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=wTycvMsg90lKl1sH6QfyXiv5G6jXRQdrJlwXuBccgNt)
@@ -71,7 +71,7 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/the-wind-s
 - MLA: Montagna, Stephen Francis. “The Wind’s Breathe: Wind Trilogy Book 2, a Samurai Fantasy.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/books/the-wind-s-breathe/.
 - APA: Montagna, S. F. (2026, December 25). *The Wind’s Breathe: Wind Trilogy Book 2, a Samurai Fantasy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/the-wind-s-breathe/
 - The novel: Montagna, Stephen Francis. *The Wind’s Breathe*. Paperback, ISBN 978-1-970301-02-1.
-- The trailer: Montagna, Stephen Francis. “The Wind’s Breathe — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-11-27, https://www.youtube.com/watch?v=wKYLvfWFBew.
+- The trailer: Montagna, Stephen Francis. “The Wind’s Breathe — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-22, https://www.youtube.com/watch?v=3LPVIU4ws-o.
 
 ## Keywords
 

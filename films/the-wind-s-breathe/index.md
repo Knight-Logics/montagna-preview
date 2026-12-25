@@ -1,20 +1,20 @@
 # The Wind’s Breathe Official Book Trailer
 
-> Dedicated watch page for the official book trailer of The Wind’s Breathe by Stephen Francis Montagna (2:50). Centuries later, a cursed sword awakens in modern Japan.
+> Dedicated watch page for the official book trailer of The Wind’s Breathe by Stephen Francis Montagna (3:07). Centuries later, a cursed sword awakens in modern Japan.
 
 Canonical: https://stephenfmontagnabooks.com/films/the-wind-s-breathe/  
 Author: Stephen Francis Montagna  
 Updated: 2026-12-25
 
-Watch the official 2:50 book trailer for The Wind’s Breathe by Stephen Francis Montagna. Centuries later, a cursed sword awakens in modern Japan. Explore…
+Watch the official 3:07 book trailer for The Wind’s Breathe by Stephen Francis Montagna. Centuries later, a cursed sword awakens in modern Japan. Explore…
 
 ## The trailer
 
-- Title: The Wind’s Breathe — official trailer
+- Title: The Wind’s Breathe — official theatrical trailer
 - Book: [The Wind’s Breathe](https://stephenfmontagnabooks.com/books/the-wind-s-breathe/)
-- Runtime: 2:50
-- Published: 2026-11-27
-- YouTube: https://www.youtube.com/watch?v=wKYLvfWFBew
+- Runtime: 3:07
+- Published: 2026-12-22
+- YouTube: https://www.youtube.com/watch?v=3LPVIU4ws-o
 
 ## Cite this page
 

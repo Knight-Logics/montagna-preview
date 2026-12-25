@@ -51,7 +51,7 @@ All eighteen official book trailers are on Stephen Francis Montagna’s official
 - [Official YouTube channel: Stephen Francis Montagna (@StephenFMontagna)](https://www.youtube.com/@StephenFMontagna)
 - [The Wind Trilogy — trailer (hosted on this site)](https://stephenfmontagnabooks.com/films/wind-trilogy-trailer.mp4)
 - [Birth of Wind — official theatrical trailer (YouTube, 2026-12-12)](https://www.youtube.com/watch?v=UGbKTVpMRnw)
-- [The Wind’s Breathe — official trailer (YouTube, 2026-11-27)](https://www.youtube.com/watch?v=wKYLvfWFBew)
+- [The Wind’s Breathe — official theatrical trailer (YouTube, 2026-12-22)](https://www.youtube.com/watch?v=3LPVIU4ws-o)
 - [Night Wind — official trailer (YouTube, 2026-12-04)](https://www.youtube.com/watch?v=2Lmi_uoLI9o)
 - [Eagle’s Talon — official trailer (YouTube, 2026-11-27)](https://www.youtube.com/watch?v=ggWJuD2Q2K4)
 - [The Scorpion Sting — official trailer (YouTube, 2026-11-27)](https://www.youtube.com/watch?v=XgwzDz-Adsg)
