@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/operation-dragon-fire/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Operation Dragon Fire by Stephen Francis Montagna: NYC and D.C. attacks mask a dirty bomb plot. Order paperback or hardback direct via IngramSpark.
 
@@ -15,6 +15,7 @@ Operation Dragon Fire by Stephen Francis Montagna: NYC and D.C. attacks mask a d
 - Genre: Counterterrorism military thriller
 - Paperback: ISBN-13 978-1-970301-18-2
 - Hardback: ISBN-13 978-1-970301-19-9
+- Trailer: https://stephenfmontagnabooks.com/films/operation-dragon-fire-trailer.mp4
 
 **A series of attacks conceals a far more dangerous objective.**
 
@@ -52,21 +53,26 @@ Yes. Operation Dragon Fire stands alone; no other book needs to be read first.
 
 Paperback: ISBN-13 978-1-970301-18-2. Hardback: ISBN-13 978-1-970301-19-9. Any bookshop can order it with the ISBN.
 
-### Where can I read more about Operation Dragon Fire?
+### Is there an official book trailer for Operation Dragon Fire?
 
-Read the [editorial review](https://stephenfmontagnabooks.com/reviews/operation-dragon-fire/) by Santi Singh for AuthorsChoice LLC.
+Yes. The official book trailer runs 2 minutes 24 seconds and plays directly on this page (#official-trailer), on its [dedicated watch page](https://stephenfmontagnabooks.com/films/operation-dragon-fire/), and in the [screening room](https://stephenfmontagnabooks.com/films/#trailer-operation-dragon-fire).
+
+### Where can I read or watch more about Operation Dragon Fire?
+
+Read the [editorial review](https://stephenfmontagnabooks.com/reviews/operation-dragon-fire/) by Santi Singh for AuthorsChoice LLC, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-operation-dragon-fire).
 
 ## Sources
 
 - The author’s own description of Operation Dragon Fire, given in full on this page
+- [Official book trailer for Operation Dragon Fire (hosted on this site)](https://stephenfmontagnabooks.com/films/operation-dragon-fire/)
 - [Editorial review of Operation Dragon Fire — Santi Singh, AuthorsChoice LLC](https://stephenfmontagnabooks.com/reviews/operation-dragon-fire/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-18-2; Hardback ISBN-13 978-1-970301-19-9
 - [Bookseller listing: OPERATION DRAGON FIRE (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=aXMAtX6gMIfxMk7ull6H3cKRA9ROfDRuEA6Eq6TTj60)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Operation Dragon Fire — Thriller Novel.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/books/operation-dragon-fire/.
-- APA: Montagna, S. F. (2026, December 25). *Operation Dragon Fire — Thriller Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/operation-dragon-fire/
+- MLA: Montagna, Stephen Francis. “Operation Dragon Fire — Thriller Novel.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/books/operation-dragon-fire/.
+- APA: Montagna, S. F. (2026, December 26). *Operation Dragon Fire — Thriller Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/operation-dragon-fire/
 - The novel: Montagna, Stephen Francis. *Operation Dragon Fire*. Paperback, ISBN 978-1-970301-18-2.
 
 ## Keywords

@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/operation-glass-slipper/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Watch the official 2:55 book trailer for Operation Glass Slipper by Stephen Francis Montagna. A discovery that could heal the atmosphere—or become a weapon.…
 
@@ -18,8 +18,8 @@ Watch the official 2:55 book trailer for Operation Glass Slipper by Stephen Fran
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Operation Glass Slipper Official Book Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/operation-glass-slipper/.
-- APA: Montagna, S. F. (2026, December 25). *Operation Glass Slipper Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/operation-glass-slipper/
+- MLA: Montagna, Stephen Francis. “Operation Glass Slipper Official Book Trailer.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/films/operation-glass-slipper/.
+- APA: Montagna, S. F. (2026, December 26). *Operation Glass Slipper Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/operation-glass-slipper/
 
 ## Keywords
 

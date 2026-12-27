@@ -319,6 +319,7 @@ a.buy-format:hover em{background:#e6cd96}
 .trailer-stage-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:48px;align-items:center}
 .trailer-stage-player{position:relative;aspect-ratio:16/9;width:100%;background:#04120f;box-shadow:0 24px 60px rgba(0,0,0,.45);border:1px solid rgba(217,187,128,.36);overflow:hidden}
 .trailer-stage-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.trailer-stage-player video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#04120f;border:0}
 .trailer-stage-copy .eyebrow{color:var(--gold);margin-bottom:14px}
 .trailer-stage-copy h2{font-size:clamp(32px,3.2vw,48px);margin:0 0 14px;color:var(--paper)}
 .trailer-stage-copy h2 em{color:#e4cca0}
@@ -458,7 +459,47 @@ a.buy-format.buy-audio:hover em{background:#edcf95;color:#091a1b}
 .audiobook-channels{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
 .audiobook-channel-pill{display:inline-flex;align-items:center;padding:7px 12px;border:1px solid #cfc4ae;background:#faf6ec;color:#2e3f3a;font:500 11px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase}
 .audiobook-hero{padding:118px 5vw 64px;position:relative;color:#f7f4ec}
-.audiobook-hero .breadcrumb,.audiobook-hero .audiobook-hero-grid{position:relative;z-index:2}
+.audiobook-hero .breadcrumb,.audiobook-hero .audiobook-hero-grid,.audiobook-hero .audiobook-handoff{position:relative;z-index:2}
+.audiobook-handoff{max-width:1160px;margin:18px auto 24px;padding:24px 28px;background:rgba(250,246,236,.97);color:#122b2a;border:1px solid #d5c7a8;border-left:4px solid #997540;box-shadow:0 18px 44px rgba(6,20,20,.26)}
+.audiobook-handoff[data-tone="success"]{border-left-color:#1f6a4f}
+.audiobook-handoff[data-tone="pending"]{border-left-color:#997540}
+.audiobook-handoff[data-tone="warning"]{border-left-color:#b26d1e}
+.audiobook-handoff[data-tone="error"]{border-left-color:#9e312b}
+.audiobook-handoff-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.audiobook-handoff-badge{display:inline-flex;align-items:center;padding:5px 11px;background:#0c2424;color:#e6cc93;font:600 10px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.audiobook-handoff[data-tone="success"] .audiobook-handoff-badge{background:#12382b;color:#e8d39a}
+.audiobook-handoff[data-tone="warning"] .audiobook-handoff-badge{background:#5a370d;color:#f7e4b6}
+.audiobook-handoff[data-tone="error"] .audiobook-handoff-badge{background:#66201c;color:#f9dedc}
+.audiobook-handoff-dismiss{background:transparent;border:1px solid #cfc4ae;color:#243530;padding:7px 12px;min-height:36px;font:500 11px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.audiobook-handoff-dismiss:hover,.audiobook-handoff-dismiss:focus-visible{background:#0c2424;color:#f7f4ec;border-color:#0c2424}
+.audiobook-handoff h2{font-family:var(--serif);font-size:clamp(26px,2.8vw,36px);font-weight:400;line-height:1.15;color:#0c2424;margin:4px 0 10px}
+.audiobook-handoff-lead{font-size:15px;line-height:1.65;color:#1d332f;margin:0 0 12px;max-width:780px}
+.audiobook-handoff-detail{font-size:13px;line-height:1.6;color:#3d4d46;margin:0 0 14px;max-width:780px}
+.audiobook-handoff-episodes{background:#fffdf7;border:1px solid #dfd7c7;padding:14px 16px;margin:14px 0}
+.audiobook-handoff-episodes .eyebrow{color:#6d5630;margin:0 0 8px}
+.audiobook-handoff-episodes ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:14px;line-height:1.45;color:#122b2a}
+.audiobook-handoff-episodes li span{color:#4c5952}
+.audiobook-handoff-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:14px 0}
+.audiobook-handoff-actions:empty{display:none}
+.audiobook-handoff-resend{margin:14px 0;padding:14px 16px;background:#f4efe4;border:1px solid #d9cfbc}
+.audiobook-handoff-resend summary{cursor:pointer;font:600 13px/1.4 var(--sans);color:#0c2424;list-style:none}
+.audiobook-handoff-resend summary::-webkit-details-marker{display:none}
+.audiobook-handoff-resend summary::before{content:'＋ ';color:#997540}
+.audiobook-handoff-resend[open] summary::before{content:'－ '}
+.audiobook-resend-form{margin-top:12px;display:grid;gap:8px;max-width:560px}
+.audiobook-resend-form label{font:600 11px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#3d4d46}
+.audiobook-resend-row{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.audiobook-resend-row input[type="email"]{flex:1 1 240px;min-height:44px;padding:10px 12px;border:1px solid #bfb399;background:#fffdf7;color:#0c2424;font:400 15px/1.3 var(--sans)}
+.audiobook-resend-row .button{min-height:44px}
+.audiobook-resend-status{margin:4px 0 0;font-size:13px;line-height:1.5;color:#243530}
+.audiobook-resend-status.is-error{color:#8c231e;font-weight:500}
+.audiobook-handoff-terms{margin:14px 0 0;padding-top:12px;border-top:1px solid #dfd7c7;font-size:12px;line-height:1.55;color:#4c5952}
+.audiobook-handoff-terms a{color:#0c2424;text-decoration:underline}
+@media(max-width:760px){
+ .audiobook-handoff{padding:18px 16px}
+ .audiobook-resend-row{flex-direction:column}
+ .audiobook-resend-row .button{width:100%;justify-content:center}
+}
 .audiobook-hero .breadcrumb{color:#d8c69e}
 .audiobook-hero .breadcrumb a{color:#e8d3a6}
 .audiobook-hero-grid{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:42px;align-items:start;max-width:1160px;margin:20px auto 0}

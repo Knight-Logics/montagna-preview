@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/code-cold-fire-alert/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Turn the pages of the Code Cold Fire Alert portfolio: a weapons-destruction plant, a spill, crews sworn to stay inside, and a colonel who goes in alone.
 
@@ -30,14 +30,15 @@ The Code Cold Fire Alert [book page](https://stephenfmontagnabooks.com/books/cod
 
 - [The author’s own description of Code Cold Fire Alert](https://stephenfmontagnabooks.com/books/code-cold-fire-alert/)
 - [Code Cold Fire Alert book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/code-cold-fire-alert/#book-reader)
+- [Official book trailer for Code Cold Fire Alert (hosted on this site)](https://stephenfmontagnabooks.com/films/code-cold-fire-alert/)
 - [Editorial review of Code Cold Fire Alert — Chancy Smith, The BookMarks Reviewer](https://stephenfmontagnabooks.com/reviews/code-cold-fire-alert/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-26-7; Hardback ISBN-13 978-1-970301-27-4
 - [Bookseller listing: Code Cold Fire Alert (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=SLxMMsENvE2BzAd0ZimCYol6YZ0KvXtYhPRvgAzMZ8Z)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Code Cold Fire Alert Book Portfolio &amp; Flipbook.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/code-cold-fire-alert/.
-- APA: Montagna, S. F. (2026, December 25). *Code Cold Fire Alert Book Portfolio &amp; Flipbook*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/code-cold-fire-alert/
+- MLA: Montagna, Stephen Francis. “Code Cold Fire Alert Book Portfolio &amp; Flipbook.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/code-cold-fire-alert/.
+- APA: Montagna, S. F. (2026, December 26). *Code Cold Fire Alert Book Portfolio &amp; Flipbook*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/code-cold-fire-alert/
 - The novel: Montagna, Stephen Francis. *Code Cold Fire Alert*. Paperback, ISBN 978-1-970301-26-7.
 
 ## Keywords

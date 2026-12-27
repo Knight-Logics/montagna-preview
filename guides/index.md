@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/guides/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Four reader’s guides to Stephen Francis Montagna’s 21 novels: military thrillers, female samurai fantasy, bioterror and nuclear fiction, and reading order.
 
@@ -32,8 +32,8 @@ No. Each guide uses only the author’s published synopses, character lists and 
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Reader’s Guides &amp; Reading Lists.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/guides/.
-- APA: Montagna, S. F. (2026, December 25). *Reader’s Guides &amp; Reading Lists*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/guides/
+- MLA: Montagna, Stephen Francis. “Reader’s Guides &amp; Reading Lists.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/guides/.
+- APA: Montagna, S. F. (2026, December 26). *Reader’s Guides &amp; Reading Lists*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/guides/
 
 ## Keywords
 

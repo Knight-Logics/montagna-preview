@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/guides/military-thrillers/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Military, special forces and counterterrorism thrillers by Stephen Francis Montagna: Robert Walker’s 9 novels, Dragon Fire missions and geopolitical fiction.
 
@@ -32,7 +32,7 @@ Three novels: [Operation Dragon Fire](https://stephenfmontagnabooks.com/books/op
 
 ### Which military thrillers have official book trailers?
 
-Fourteen military and geopolitical thrillers have official YouTube trailers (@StephenFMontagna): [Eagle’s Talon](https://stephenfmontagnabooks.com/books/eagle-s-talon/), [The Scorpion Sting](https://stephenfmontagnabooks.com/books/the-scorpion-sting/), [Daughter of the Scorpion](https://stephenfmontagnabooks.com/books/daughter-of-the-scorpion/), [Sandstorm](https://stephenfmontagnabooks.com/books/sandstorm/), [Trump’s Brass Escalator](https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/), [The Vector](https://stephenfmontagnabooks.com/books/the-vector/), [Operation Glass Slipper](https://stephenfmontagnabooks.com/books/operation-glass-slipper/), [IFF: Identify Friend or Foe](https://stephenfmontagnabooks.com/books/iff-identify-friend-or-foe/), [The Warning of Ramses](https://stephenfmontagnabooks.com/books/the-warning-of-ramses/), [Operation Dragon Claw](https://stephenfmontagnabooks.com/books/operation-dragon-claw/), [Bio-Level Three](https://stephenfmontagnabooks.com/books/bio-level-three/), [God’s Sword of Justice](https://stephenfmontagnabooks.com/books/god-s-sword-of-justice/) and [The Vulture Will Lead You to Death](https://stephenfmontagnabooks.com/books/the-vulture-will-lead-you-to-death/), plus post-nuclear sci-fi thriller [Beyond Yesterday](https://stephenfmontagnabooks.com/books/beyond-yesterday/). Watch them in the [screening room](https://stephenfmontagnabooks.com/films/).
+All eighteen thrillers beyond the Wind Trilogy—including every military, Special Forces, espionage and geopolitical thriller—have official book trailers: [Eagle’s Talon](https://stephenfmontagnabooks.com/books/eagle-s-talon/), [The Scorpion Sting](https://stephenfmontagnabooks.com/books/the-scorpion-sting/), [Daughter of the Scorpion](https://stephenfmontagnabooks.com/books/daughter-of-the-scorpion/), [Sandstorm](https://stephenfmontagnabooks.com/books/sandstorm/), [Trump’s Brass Escalator](https://stephenfmontagnabooks.com/books/trump-s-brass-escalator/), [The Vector](https://stephenfmontagnabooks.com/books/the-vector/), [Operation Glass Slipper](https://stephenfmontagnabooks.com/books/operation-glass-slipper/), [IFF: Identify Friend or Foe](https://stephenfmontagnabooks.com/books/iff-identify-friend-or-foe/), [The Warning of Ramses](https://stephenfmontagnabooks.com/books/the-warning-of-ramses/), [Operation Dragon Claw](https://stephenfmontagnabooks.com/books/operation-dragon-claw/), [Bio-Level Three](https://stephenfmontagnabooks.com/books/bio-level-three/), [God’s Sword of Justice](https://stephenfmontagnabooks.com/books/god-s-sword-of-justice/), [The Vulture Will Lead You to Death](https://stephenfmontagnabooks.com/books/the-vulture-will-lead-you-to-death/), [The Paradise of the Devil](https://stephenfmontagnabooks.com/books/the-paradise-of-the-devil/), [Operation Dragon Fire](https://stephenfmontagnabooks.com/books/operation-dragon-fire/), [Massive Vinegar Joe Platform](https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/) and [Code Cold Fire Alert](https://stephenfmontagnabooks.com/books/code-cold-fire-alert/), plus post-nuclear sci-fi thriller [Beyond Yesterday](https://stephenfmontagnabooks.com/books/beyond-yesterday/). Watch them directly in the [screening room](https://stephenfmontagnabooks.com/films/).
 
 ## Sources
 
@@ -44,8 +44,8 @@ Fourteen military and geopolitical thrillers have official YouTube trailers (@St
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Military &amp; Special Forces Thriller Books.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/guides/military-thrillers/.
-- APA: Montagna, S. F. (2026, December 25). *Military &amp; Special Forces Thriller Books*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/guides/military-thrillers/
+- MLA: Montagna, Stephen Francis. “Military &amp; Special Forces Thriller Books.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/guides/military-thrillers/.
+- APA: Montagna, S. F. (2026, December 26). *Military &amp; Special Forces Thriller Books*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/guides/military-thrillers/
 
 ## Keywords
 

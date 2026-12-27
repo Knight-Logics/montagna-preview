@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/god-s-sword-of-justice/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Watch the official 2:40 book trailer for God’s Sword of Justice by Stephen Francis Montagna. A nuclear reactor. A narrowing window. An impossible mission.…
 
@@ -18,8 +18,8 @@ Watch the official 2:40 book trailer for God’s Sword of Justice by Stephen Fra
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “God’s Sword of Justice Official Book Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/god-s-sword-of-justice/.
-- APA: Montagna, S. F. (2026, December 25). *God’s Sword of Justice Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/god-s-sword-of-justice/
+- MLA: Montagna, Stephen Francis. “God’s Sword of Justice Official Book Trailer.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/films/god-s-sword-of-justice/.
+- APA: Montagna, S. F. (2026, December 26). *God’s Sword of Justice Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/god-s-sword-of-justice/
 
 ## Keywords
 

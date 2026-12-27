@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/beyond-yesterday/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Beyond Yesterday by Stephen Francis Montagna: post-nuclear time travelers take Flight 19 from the Bermuda Triangle. Preview the flipbook or order.
 
@@ -72,8 +72,8 @@ Read the [editorial review](https://stephenfmontagnabooks.com/reviews/beyond-yes
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Beyond Yesterday — Time Travel Novel.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/books/beyond-yesterday/.
-- APA: Montagna, S. F. (2026, December 25). *Beyond Yesterday — Time Travel Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/beyond-yesterday/
+- MLA: Montagna, Stephen Francis. “Beyond Yesterday — Time Travel Novel.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/books/beyond-yesterday/.
+- APA: Montagna, S. F. (2026, December 26). *Beyond Yesterday — Time Travel Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/beyond-yesterday/
 - The novel: Montagna, Stephen Francis. *Beyond Yesterday*. Paperback, ISBN 978-1-970301-24-3.
 - The trailer: Montagna, Stephen Francis. “Beyond Yesterday — Official Book Trailer.” *YouTube*, @StephenFMontagna, 2026-12-04, https://www.youtube.com/watch?v=A0upAMQDwTQ.
 

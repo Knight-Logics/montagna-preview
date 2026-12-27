@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/audiobooks/birth-of-wind/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Listen to free audio samples from all 5 episodes of Birth of Wind (29.9 hours, 24 AI voices), Book 1 of Stephen Francis Montagna’s Wind Trilogy.
 
@@ -30,8 +30,8 @@ Yes. Written by human author Stephen Francis Montagna, this full-cast audio edit
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Birth of Wind Audiobook — 5-Episode Full-Cast Audio Series.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/audiobooks/birth-of-wind/.
-- APA: Montagna, S. F. (2026, December 25). *Birth of Wind Audiobook — 5-Episode Full-Cast Audio Series*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/audiobooks/birth-of-wind/
+- MLA: Montagna, Stephen Francis. “Birth of Wind Audiobook — 5-Episode Full-Cast Audio Series.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/audiobooks/birth-of-wind/.
+- APA: Montagna, S. F. (2026, December 26). *Birth of Wind Audiobook — 5-Episode Full-Cast Audio Series*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/audiobooks/birth-of-wind/
 
 ## Keywords
 

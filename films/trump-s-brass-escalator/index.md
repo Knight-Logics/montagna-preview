@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/trump-s-brass-escalator/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Watch the official 2:46 book trailer for Trump’s Brass Escalator by Stephen Francis Montagna. A hostage crisis interrupts a mission to expose the truth.…
 
@@ -18,8 +18,8 @@ Watch the official 2:46 book trailer for Trump’s Brass Escalator by Stephen Fr
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Trump’s Brass Escalator Official Book Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/trump-s-brass-escalator/.
-- APA: Montagna, S. F. (2026, December 25). *Trump’s Brass Escalator Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/trump-s-brass-escalator/
+- MLA: Montagna, Stephen Francis. “Trump’s Brass Escalator Official Book Trailer.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/films/trump-s-brass-escalator/.
+- APA: Montagna, S. F. (2026, December 26). *Trump’s Brass Escalator Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/trump-s-brass-escalator/
 
 ## Keywords
 

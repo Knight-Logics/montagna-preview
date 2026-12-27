@@ -4,14 +4,14 @@
 
 Canonical: https://stephenfmontagnabooks.com/reading-list/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 The Stephen Francis Montagna novels you saved in this browser.
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Your Reading List.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/reading-list/.
-- APA: Montagna, S. F. (2026, December 25). *Your Reading List*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reading-list/
+- MLA: Montagna, Stephen Francis. “Your Reading List.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/reading-list/.
+- APA: Montagna, S. F. (2026, December 26). *Your Reading List*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reading-list/
 
 ## Keywords
 

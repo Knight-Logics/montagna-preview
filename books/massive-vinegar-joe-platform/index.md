@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 China moves on North Korea, Hong Kong and Taiwan in this 1,026-page Pacific war thriller by Stephen F. Montagna. Browse the flipbook or order direct.
 
@@ -15,6 +15,7 @@ China moves on North Korea, Hong Kong and Taiwan in this 1,026-page Pacific war 
 - Genre: Pacific military thriller
 - Paperback: ISBN-13 978-1-970301-12-0
 - Hardback: ISBN-13 978-1-970301-13-7
+- Trailer: https://stephenfmontagnabooks.com/films/massive-vinegar-joe-platform-trailer.mp4
 
 **Across the Pacific, deception threatens a fragile balance of power.**
 
@@ -52,22 +53,27 @@ Yes. Massive Vinegar Joe Platform stands alone; no other book needs to be read f
 
 Paperback: ISBN-13 978-1-970301-12-0. Hardback: ISBN-13 978-1-970301-13-7. Any bookshop can order it with the ISBN.
 
-### Where can I read more about Massive Vinegar Joe Platform?
+### Is there an official book trailer for Massive Vinegar Joe Platform?
 
-Read the [editorial review](https://stephenfmontagnabooks.com/reviews/massive-vinegar-joe-platform/) by Olivia Johnson for PacificReviews and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/), with its characters and themes.
+Yes. The official book trailer runs 2 minutes 29 seconds and plays directly on this page (#official-trailer), on its [dedicated watch page](https://stephenfmontagnabooks.com/films/massive-vinegar-joe-platform/), and in the [screening room](https://stephenfmontagnabooks.com/films/#trailer-massive-vinegar-joe-platform).
+
+### Where can I read or watch more about Massive Vinegar Joe Platform?
+
+Read the [editorial review](https://stephenfmontagnabooks.com/reviews/massive-vinegar-joe-platform/) by Olivia Johnson for PacificReviews and the [book portfolio](https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/), with its characters and themes, or watch the [official book trailer](https://stephenfmontagnabooks.com/films/#trailer-massive-vinegar-joe-platform).
 
 ## Sources
 
 - The author’s own description of Massive Vinegar Joe Platform, given in full on this page
 - [Massive Vinegar Joe Platform book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/#book-reader)
+- [Official book trailer for Massive Vinegar Joe Platform (hosted on this site)](https://stephenfmontagnabooks.com/films/massive-vinegar-joe-platform/)
 - [Editorial review of Massive Vinegar Joe Platform — Olivia Johnson, PacificReviews](https://stephenfmontagnabooks.com/reviews/massive-vinegar-joe-platform/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-12-0; Hardback ISBN-13 978-1-970301-13-7
 - [Bookseller listing: Massive Vinegar Joe Platform (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=qXkxD5XWxI6h96YDYuH4crYol1CG7HiyY3rPVPmwsfM)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Massive Vinegar Joe Platform — China–Taiwan War Novel.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/.
-- APA: Montagna, S. F. (2026, December 25). *Massive Vinegar Joe Platform — China–Taiwan War Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/
+- MLA: Montagna, Stephen Francis. “Massive Vinegar Joe Platform — China–Taiwan War Novel.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/.
+- APA: Montagna, S. F. (2026, December 26). *Massive Vinegar Joe Platform — China–Taiwan War Novel*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/
 - The novel: Montagna, Stephen Francis. *Massive Vinegar Joe Platform*. Paperback, ISBN 978-1-970301-12-0.
 
 ## Keywords

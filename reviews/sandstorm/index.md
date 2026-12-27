@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/reviews/sandstorm/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Read the full editorial review of Sandstorm, Stephen Francis Montagna’s Iran nuclear special forces thriller, by Caroline Reyes for Authors Choice LLC.
 
@@ -99,8 +99,8 @@ The [book page](https://stephenfmontagnabooks.com/books/sandstorm/) has the desc
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Sandstorm Book Review — Iran Nuclear Military Thriller.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/reviews/sandstorm/.
-- APA: Montagna, S. F. (2026, December 25). *Sandstorm Book Review — Iran Nuclear Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/sandstorm/
+- MLA: Montagna, Stephen Francis. “Sandstorm Book Review — Iran Nuclear Military Thriller.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/reviews/sandstorm/.
+- APA: Montagna, S. F. (2026, December 26). *Sandstorm Book Review — Iran Nuclear Military Thriller*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/reviews/sandstorm/
 - The novel: Montagna, Stephen Francis. *Sandstorm*. Paperback, ISBN 978-1-970301-14-4.
 - The review: Caroline Reyes. Review of *Sandstorm*, by Stephen Francis Montagna. Authors Choice LLC. Reproduced at https://stephenfmontagnabooks.com/reviews/sandstorm/.
 

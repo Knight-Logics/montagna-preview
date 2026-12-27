@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Turn the pages of the Massive Vinegar Joe Platform portfolio: China, North Korea, Hong Kong, Taiwan, and the floating base America builds in the Pacific.
 
@@ -30,14 +30,15 @@ The Massive Vinegar Joe Platform [book page](https://stephenfmontagnabooks.com/b
 
 - [The author’s own description of Massive Vinegar Joe Platform](https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/)
 - [Massive Vinegar Joe Platform book portfolio, the published pages on this site](https://stephenfmontagnabooks.com/books/massive-vinegar-joe-platform/#book-reader)
+- [Official book trailer for Massive Vinegar Joe Platform (hosted on this site)](https://stephenfmontagnabooks.com/films/massive-vinegar-joe-platform/)
 - [Editorial review of Massive Vinegar Joe Platform — Olivia Johnson, PacificReviews](https://stephenfmontagnabooks.com/reviews/massive-vinegar-joe-platform/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-12-0; Hardback ISBN-13 978-1-970301-13-7
 - [Bookseller listing: Massive Vinegar Joe Platform (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=qXkxD5XWxI6h96YDYuH4crYol1CG7HiyY3rPVPmwsfM)
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Massive Vinegar Joe Platform Book Portfolio &amp; Flipbook.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/.
-- APA: Montagna, S. F. (2026, December 25). *Massive Vinegar Joe Platform Book Portfolio &amp; Flipbook*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/
+- MLA: Montagna, Stephen Francis. “Massive Vinegar Joe Platform Book Portfolio &amp; Flipbook.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/.
+- APA: Montagna, S. F. (2026, December 26). *Massive Vinegar Joe Platform Book Portfolio &amp; Flipbook*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/portfolio/massive-vinegar-joe-platform/
 - The novel: Montagna, Stephen Francis. *Massive Vinegar Joe Platform*. Paperback, ISBN 978-1-970301-12-0.
 
 ## Keywords

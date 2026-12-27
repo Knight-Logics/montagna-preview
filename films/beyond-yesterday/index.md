@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/films/beyond-yesterday/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Watch the official 2:43 book trailer for Beyond Yesterday by Stephen Francis Montagna. To save the future, they must steal lives from the past. Explore…
 
@@ -18,8 +18,8 @@ Watch the official 2:43 book trailer for Beyond Yesterday by Stephen Francis Mon
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Beyond Yesterday Official Book Trailer.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/films/beyond-yesterday/.
-- APA: Montagna, S. F. (2026, December 25). *Beyond Yesterday Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/beyond-yesterday/
+- MLA: Montagna, Stephen Francis. “Beyond Yesterday Official Book Trailer.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/films/beyond-yesterday/.
+- APA: Montagna, S. F. (2026, December 26). *Beyond Yesterday Official Book Trailer*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/films/beyond-yesterday/
 
 ## Keywords
 

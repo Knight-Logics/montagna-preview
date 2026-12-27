@@ -4,14 +4,14 @@
 
 Canonical: https://stephenfmontagnabooks.com/privacy/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 How the Stephen Francis Montagna website handles your reading list, enquiries, optional analytics (only if you allow them), trailers and IngramSpark links.
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Privacy Policy.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/privacy/.
-- APA: Montagna, S. F. (2026, December 25). *Privacy Policy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/privacy/
+- MLA: Montagna, Stephen Francis. “Privacy Policy.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/privacy/.
+- APA: Montagna, S. F. (2026, December 26). *Privacy Policy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/privacy/
 
 ## Keywords
 

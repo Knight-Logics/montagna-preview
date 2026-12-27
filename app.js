@@ -151,7 +151,7 @@ document.addEventListener('click',e=>{const f=e.target.closest&&e.target.closest
 i.src='https://www.youtube-nocookie.com/embed/'+f.dataset.yt+'?rel=0&modestbranding=1&playsinline=1&autoplay=1';i.title=f.dataset.ytTitle||'Trailer';
 i.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';i.allowFullscreen=true;i.referrerPolicy='strict-origin-when-cross-origin';f.replaceWith(i);i.focus();});
 // Screening-room "Play the trailer" links scroll into view and immediately trigger the facade (2026-12-04, Neon).
-document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-play-target]');if(!a)return;const box=document.getElementById(a.dataset.playTarget);if(!box)return;e.preventDefault();box.scrollIntoView({behavior:reduced.matches?'auto':'smooth',block:'center'});const f=box.querySelector('.yt-facade');if(f)f.click();});
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-play-target]');if(!a)return;const box=document.getElementById(a.dataset.playTarget);if(!box)return;e.preventDefault();box.scrollIntoView({behavior:reduced.matches?'auto':'smooth',block:'center'});const f=box.querySelector('.yt-facade');if(f){f.click();}else{const v=box.querySelector('video');if(v)v.play().catch(()=>{});}});
 // Screening-room category filters (2026-12-04, Neon).
 (()=>{const tabs=$$('[data-film-filter]');if(!tabs.length)return;const rows=$$('.film-list .film-row[data-group]');const out=$('#film-result-count');
  const apply=g=>{let n=0;tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.filmFilter===g)));rows.forEach(r=>{const ok=g==='all'||r.dataset.group===g;r.hidden=!ok;if(ok)n++;});if(out)out.textContent=`${n} ${n===1?'trailer':'trailers'} shown`;};

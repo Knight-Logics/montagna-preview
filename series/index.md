@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/series/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Stephen Francis Montagna books in order: both trilogies, the Sandstorm sequel, and every novel featuring Robert Walker or the Dragon Fire troops.
 
@@ -51,8 +51,8 @@ Yes. The author describes [Trump’s Brass Escalator](https://stephenfmontagnabo
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “Stephen Francis Montagna Books in Order: Wind &amp; Scorpion.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/series/.
-- APA: Montagna, S. F. (2026, December 25). *Stephen Francis Montagna Books in Order: Wind &amp; Scorpion*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/series/
+- MLA: Montagna, Stephen Francis. “Stephen Francis Montagna Books in Order: Wind &amp; Scorpion.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/series/.
+- APA: Montagna, S. F. (2026, December 26). *Stephen Francis Montagna Books in Order: Wind &amp; Scorpion*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/series/
 
 ## Keywords
 

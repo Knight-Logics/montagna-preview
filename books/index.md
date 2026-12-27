@@ -4,7 +4,7 @@
 
 Canonical: https://stephenfmontagnabooks.com/books/  
 Author: Stephen Francis Montagna  
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Every Stephen Francis Montagna book: military, spy and counterterrorism thrillers, a time travel novel, and the Wind and Scorpion trilogies, with ISBNs.
 
@@ -44,8 +44,8 @@ Use the filters at the top of the page, or add a search to the address: /books/?
 
 ## Cite this page
 
-- MLA: Montagna, Stephen Francis. “All 21 Stephen Francis Montagna Books — Thrillers &amp; Fantasy.” *Stephen Francis Montagna*, 25 Dec. 2026, https://stephenfmontagnabooks.com/books/.
-- APA: Montagna, S. F. (2026, December 25). *All 21 Stephen Francis Montagna Books — Thrillers &amp; Fantasy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/
+- MLA: Montagna, Stephen Francis. “All 21 Stephen Francis Montagna Books — Thrillers &amp; Fantasy.” *Stephen Francis Montagna*, 26 Dec. 2026, https://stephenfmontagnabooks.com/books/.
+- APA: Montagna, S. F. (2026, December 26). *All 21 Stephen Francis Montagna Books — Thrillers &amp; Fantasy*. Stephen Francis Montagna. https://stephenfmontagnabooks.com/books/
 
 ## Keywords
 
