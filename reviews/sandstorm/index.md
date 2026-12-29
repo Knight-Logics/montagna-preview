@@ -96,6 +96,7 @@ The [book page](https://stephenfmontagnabooks.com/books/sandstorm/) has the desc
 - [Official book trailer for Sandstorm on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=cZ_kicwtYsU)
 - [Editorial review of Sandstorm — Caroline Reyes, Resident Reviewer, Authors Choice LLC](https://stephenfmontagnabooks.com/reviews/sandstorm/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-14-4; Hardback ISBN-13 978-1-970301-15-1
+- [Bookseller listing: SANDSTORM (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=wKavW9RobuqWOxc8UJveFz7NcOOWAcLes4nXARtjJKq)
 
 ## Cite this page
 

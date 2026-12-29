@@ -1,13 +1,22 @@
 'use strict';
 /**
- * Staged post-checkout confirmation & lost-link recovery controller for /audiobooks/<slug>/.
+ * Staged direct-checkout SKU selector, Ep 1 -> Bundle upgrade, post-checkout confirmation,
+ * and lost-link recovery controller for /audiobooks/<slug>/.
  *
  * Security & Privacy Guarantees:
  * - Fail-closed in staging: when `data-api-base` is empty (default before Gate 5 approval),
- *   ZERO network requests are issued and an honest staged preview confirmation is rendered.
- * - Strictly non-PII: only polls `GET /api/checkout/status?session_id=...` for sanitized
- *   boolean/enum fulfillment states and public episode titles. Never handles or expects
- *   grantToken, buyer email, or billing PII in status responses.
+ *   ZERO network requests are issued, direct checkout stays disabled, and an honest staged
+ *   preview is rendered.
+ * - Server-authoritative pricing: the storefront NEVER submits client prices, currencies,
+ *   Stripe Price IDs, coupons, or redirect URLs. All pricing & redirect URLs come strictly
+ *   from the Worker (`GET /api/catalog` and `POST /api/checkout`), and Stripe redirects are
+ *   strictly allowlisted to `https://checkout.stripe.com`.
+ * - Grant-token hygiene: Ep 1 -> Bundle upgrade tokens are kept strictly in memory, sent
+ *   via `Authorization: Bearer` over HTTPS, scrubbed immediately from URL fragments if
+ *   present, rejected if supplied in query strings, never stored in browser storage, and
+ *   cleared before redirect.
+ * - Strictly non-PII status polling: `GET /api/checkout/status?session_id=...` returns only
+ *   sanitized boolean/enum fulfillment states and public episode titles.
  * - URL hygiene: copies valid `session_id` to tab-scoped `sessionStorage` and scrubs
  *   `session_id` from the browser URL via `history.replaceState` so it never leaks in
  *   outbound `Referer` headers while still surviving a same-tab refresh.
@@ -17,6 +26,11 @@
 (function (globalObj) {
   const SESSION_ID_RE = /^cs_(?:test|live)_[a-zA-Z0-9_]{8,128}$/;
   const EMAIL_RE = /^[^\s@]{1,64}@[^\s@]{1,189}\.[^\s@]{2,63}$/;
+  const GRANT_TOKEN_RE = /^ent_[a-zA-Z0-9_-]{8,48}\.[A-Za-z0-9_-]{32,128}$/;
+  const BUNDLE_SKU = 'bow-complete';
+  const UPGRADE_BUNDLE_SKU = 'bow-upgrade-ep1-to-complete';
+  const VALID_EPISODE_SKUS = Object.freeze(['bow-ep1', 'bow-ep2', 'bow-ep3', 'bow-ep4', 'bow-ep5']);
+  const VALID_EPISODE_SET = new Set(VALID_EPISODE_SKUS);
   const ALLOWED_API_HOSTS = new Set([
     'audio.stephenfmontagnabooks.com',
     'stephenfmontagnabooks.com',
@@ -38,6 +52,206 @@
     if (typeof value !== 'string') return false;
     const trimmed = value.trim();
     return trimmed.length > 0 && trimmed.length <= 254 && !/[\r\n\0]/.test(trimmed) && EMAIL_RE.test(trimmed);
+  }
+
+  function formatUsdCents(cents) {
+    if (!Number.isInteger(cents) || cents <= 0) return null;
+    return `$${(cents / 100).toFixed(2)}`;
+  }
+
+  function formatDurationMinutes(minutes) {
+    if (!Number.isFinite(minutes) || minutes <= 0) return '';
+    const rounded = Math.round(minutes);
+    const hrs = Math.floor(rounded / 60);
+    const mins = rounded % 60;
+    if (hrs > 0 && mins > 0) return `${hrs} hr ${String(mins).padStart(2, '0')} min`;
+    if (hrs > 0) return `${hrs} hr`;
+    return `${mins} min`;
+  }
+
+  function extractGrantTokenInput(raw) {
+    if (typeof raw !== 'string') return null;
+    const trimmed = raw.trim();
+    if (!trimmed || trimmed.length > 1024 || /[\r\n\0]/.test(trimmed)) return null;
+    if (GRANT_TOKEN_RE.test(trimmed)) return trimmed;
+
+    if (/^https?:\/\//i.test(trimmed)) {
+      let parsed;
+      try {
+        parsed = new URL(trimmed);
+      } catch {
+        return null;
+      }
+      const host = parsed.hostname.toLowerCase();
+      const allowedHost =
+        (parsed.protocol === 'https:' && ALLOWED_API_HOSTS.has(host)) ||
+        ((parsed.protocol === 'http:' || parsed.protocol === 'https:') && LOCAL_HOSTS.has(host));
+      if (!allowedHost) return null;
+      const hashPart = parsed.hash ? parsed.hash.slice(1) : '';
+      if (!hashPart) return null;
+      const hashParams = new URLSearchParams(hashPart);
+      const fromHash = (hashParams.get('grant') || '').trim();
+      return GRANT_TOKEN_RE.test(fromHash) ? fromHash : null;
+    }
+
+    const fragment = trimmed.startsWith('#') ? trimmed.slice(1) : trimmed;
+    if (fragment.includes('grant=')) {
+      const params = new URLSearchParams(fragment);
+      const candidate = (params.get('grant') || '').trim();
+      return GRANT_TOKEN_RE.test(candidate) ? candidate : null;
+    }
+    return null;
+  }
+
+  function isValidStripeCheckoutUrl(rawUrl) {
+    if (typeof rawUrl !== 'string' || !rawUrl.trim()) return false;
+    let parsed;
+    try {
+      parsed = new URL(rawUrl.trim());
+    } catch {
+      return false;
+    }
+    return (
+      parsed.protocol === 'https:' &&
+      parsed.hostname.toLowerCase() === 'checkout.stripe.com' &&
+      !parsed.username &&
+      !parsed.password
+    );
+  }
+
+  function generateIdempotencyKey(cryptoObj) {
+    const provider = cryptoObj || (typeof globalObj === 'object' && globalObj ? globalObj.crypto : null);
+    if (provider && typeof provider.getRandomValues === 'function') {
+      const bytes = new Uint8Array(16);
+      provider.getRandomValues(bytes);
+      const hex = Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
+      return `sfm_chk_${hex}`;
+    }
+    const fallback = `${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 12)}`.replace(
+      /[^a-zA-Z0-9_-]/g,
+      ''
+    );
+    return `sfm_chk_${fallback}`;
+  }
+
+  function describeCheckoutError(status, data, options = {}) {
+    const supportEmail = options.supportEmail || DEFAULT_SUPPORT_EMAIL;
+    const code = data && typeof data.error === 'string' ? data.error : '';
+
+    if (
+      status === 503 ||
+      code === 'CHECKOUT_STAGED_NO_LIVE_STRIPE' ||
+      code === 'PRICING_NOT_APPROVED' ||
+      code === 'STRIPE_NOT_CONFIGURED' ||
+      code === 'LIVE_STRIPE_KEY_BLOCKED_IN_STAGED_MODE' ||
+      code === 'TEST_STRIPE_KEY_IN_LIVE_MODE'
+    ) {
+      return {
+        message: `Direct checkout is staged locally while final launch gates complete. Enjoy all five free samples above or email ${supportEmail}.`,
+        isError: false,
+        showPlayerLink: false,
+      };
+    }
+
+    if (code === 'ALREADY_OWNS_BUNDLE' || status === 409) {
+      return {
+        message:
+          'Good news — this personal listen link already unlocks all five episodes of Birth of Wind. Open the Direct Player to listen now.',
+        isError: false,
+        showPlayerLink: true,
+      };
+    }
+
+    if (code === 'UPGRADE_GRANT_REQUIRED' || code === 'INVALID_GRANT_TOKEN' || code === 'INVALID_GRANT' || status === 401) {
+      return {
+        message:
+          'We could not verify that Episode 1 listen link or grant token. Paste your full personal listen link or request a fresh link via Lost Listen Link Recovery.',
+        isError: true,
+        showPlayerLink: false,
+      };
+    }
+
+    if (code === 'UPGRADE_REQUIRES_EP1') {
+      return {
+        message:
+          'This listen link does not include Episode 1. The Episode 1 → Complete Bundle upgrade credit applies to active Episode 1 purchases.',
+        isError: true,
+        showPlayerLink: false,
+      };
+    }
+
+    if (code === 'UPGRADE_SKU_DISABLED') {
+      return {
+        message: `The Episode 1 → Complete Bundle upgrade credit is not currently active. Choose the Complete Bundle or individual episodes, or write to ${supportEmail}.`,
+        isError: true,
+        showPlayerLink: false,
+      };
+    }
+
+    if (code === 'ENTITLEMENT_REVOKED') {
+      return {
+        message: `This Episode 1 listen link is no longer active (refunded or revoked) and cannot be upgraded. Contact ${supportEmail} if you believe this is an error.`,
+        isError: true,
+        showPlayerLink: false,
+      };
+    }
+
+    if (code === 'ORIGIN_NOT_ALLOWED') {
+      return {
+        message: 'Checkout must be started directly from stephenfmontagnabooks.com.',
+        isError: true,
+        showPlayerLink: false,
+      };
+    }
+
+    if (code === 'INVALID_EMAIL') {
+      return {
+        message: 'Enter a valid email address or leave the optional email field blank.',
+        isError: true,
+        showPlayerLink: false,
+      };
+    }
+
+    if (
+      code === 'REDUNDANT_BUNDLE_CART' ||
+      code === 'INVALID_UPGRADE_CART' ||
+      code === 'UNKNOWN_SKU' ||
+      code === 'DUPLICATE_SKU' ||
+      code === 'INVALID_SKU_COUNT'
+    ) {
+      return {
+        message: 'Your selection could not be validated. Please reselect an edition option and try again.',
+        isError: true,
+        showPlayerLink: false,
+      };
+    }
+
+    if (status === 429 || code === 'RATE_LIMITED') {
+      return {
+        message: 'Too many checkout attempts from this connection. Please wait a minute and try again.',
+        isError: true,
+        showPlayerLink: false,
+      };
+    }
+
+    if (
+      status === 502 ||
+      code === 'STRIPE_UPSTREAM_ERROR' ||
+      code === 'STRIPE_INVALID_RESPONSE' ||
+      code === 'STRIPE_INVALID_SESSION_URL'
+    ) {
+      return {
+        message: `Stripe Checkout is temporarily unavailable. Please try again in a moment or write to ${supportEmail}.`,
+        isError: true,
+        showPlayerLink: false,
+      };
+    }
+
+    return {
+      message: `Checkout could not be started right now (${code || status || 'network error'}). Please try again or email ${supportEmail}.`,
+      isError: true,
+      showPlayerLink: false,
+    };
   }
 
   function resolveCheckoutApiBase(rawBase, { pageHostname = '' } = {}) {
@@ -886,6 +1100,31 @@
       return intent;
     }
 
+    function openRecover() {
+      stopPolling();
+      renderView(
+        describeCheckoutStatus(null, {
+          recoverOnly: true,
+          playerUrl: defaultPlayerUrl,
+          supportEmail: defaultSupportEmail,
+        })
+      );
+      if (typeof root.scrollIntoView === 'function') {
+        try {
+          root.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        } catch {
+          // Ignore scroll errors in older browsers.
+        }
+      }
+      if (els.resendEmail && typeof els.resendEmail.focus === 'function') {
+        try {
+          els.resendEmail.focus();
+        } catch {
+          // Ignore focus errors.
+        }
+      }
+    }
+
     function dispose() {
       controllerState.disposed = true;
       stopPolling();
@@ -900,22 +1139,901 @@
       start,
       pollOnce,
       handleResendSubmit,
+      openRecover,
       dismiss,
+      dispose,
+    };
+  }
+
+  function selectAll(node, selector) {
+    if (!node || typeof node.querySelectorAll !== 'function') return [];
+    return Array.from(node.querySelectorAll(selector));
+  }
+
+  function createDirectCheckoutSelectorController(root, deps = {}) {
+    if (!root) return null;
+    const win = deps.window || (typeof window !== 'undefined' ? window : null);
+    const doc = deps.document || (typeof document !== 'undefined' ? document : null);
+    const fetchFn = deps.fetch || (typeof fetch === 'function' ? fetch.bind(globalObj) : null);
+    const cryptoObj = deps.crypto || (typeof globalObj === 'object' && globalObj ? globalObj.crypto : null);
+    const navigateFn =
+      deps.navigate ||
+      ((targetUrl) => {
+        if (win && win.location && typeof win.location.assign === 'function') {
+          win.location.assign(targetUrl);
+        }
+      });
+    const onOpenRecover = typeof deps.onOpenRecover === 'function' ? deps.onOpenRecover : null;
+
+    const pageHostname = (win && win.location && win.location.hostname) || '';
+    const apiBase = resolveCheckoutApiBase(root.dataset.apiBase || '', { pageHostname });
+    const defaultPlayerUrl = resolveSafePlayerUrl(root.dataset.playerUrl || DEFAULT_PLAYER_URL);
+    const defaultSupportEmail = (root.dataset.supportEmail || DEFAULT_SUPPORT_EMAIL).trim() || DEFAULT_SUPPORT_EMAIL;
+    const bundleSku = (root.dataset.bundleSku || BUNDLE_SKU).trim() || BUNDLE_SKU;
+    const upgradeSku = (root.dataset.upgradeSku || UPGRADE_BUNDLE_SKU).trim() || UPGRADE_BUNDLE_SKU;
+    const totalHours = (root.dataset.totalHours || '29.9 hours').trim();
+    const totalMinutes = Number(root.dataset.totalMinutes) || 1794;
+
+    const els = {
+      statusBadge: root.querySelector('[data-selector-status-badge]'),
+      modeButtons: selectAll(root, '[data-sku-mode]'),
+      upgradeModeBtn: root.querySelector('[data-upgrade-mode-btn]'),
+      panels: selectAll(root, '[data-sku-panel]'),
+      form: root.querySelector('[data-direct-checkout-form]'),
+      episodeCheckboxes: selectAll(root, '[data-sku-checkbox]'),
+      episodeRows: selectAll(root, '[data-sku-ep-row]'),
+      bundleNudge: root.querySelector('[data-bundle-nudge]'),
+      bundleNudgeText: root.querySelector('[data-bundle-nudge-text]'),
+      switchToBundleBtn: root.querySelector('[data-switch-to-bundle]'),
+      upgradeGrantInput: root.querySelector('[data-upgrade-grant-input]'),
+      upgradeGrantToggle: root.querySelector('[data-upgrade-grant-toggle]'),
+      buyerEmailInput: root.querySelector('[data-checkout-buyer-email]'),
+      summaryTitle: root.querySelector('[data-summary-title]'),
+      summaryMeta: root.querySelector('[data-summary-meta]'),
+      summaryTotal: root.querySelector('[data-summary-total]'),
+      summarySub: root.querySelector('[data-summary-sub]'),
+      submitBtn: root.querySelector('[data-checkout-submit]'),
+      playerLink: root.querySelector('[data-selector-player-link]'),
+      statusMsg: root.querySelector('[data-checkout-status]'),
+      savingsBadge: root.querySelector('[data-bundle-savings]'),
+      openRecoverBtns: selectAll(root, '[data-open-recover]'),
+      priceSlots: selectAll(root, '[data-price-for]'),
+      epPickButtons: selectAll(doc, '[data-checkout-pick-sku]'),
+    };
+
+    const episodeMetaById = new Map();
+    const initialEpisodes = new Set();
+    for (const cb of els.episodeCheckboxes) {
+      const sku = (cb.value || '').trim();
+      if (!VALID_EPISODE_SET.has(sku)) continue;
+      episodeMetaById.set(sku, {
+        id: sku,
+        title: (cb.dataset && cb.dataset.skuTitle) || sku,
+        minutes: Number(cb.dataset && cb.dataset.skuMinutes) || 0,
+      });
+      if (cb.checked) initialEpisodes.add(sku);
+    }
+    if (initialEpisodes.size === 0 && episodeMetaById.has('bow-ep1')) {
+      initialEpisodes.add('bow-ep1');
+    }
+
+    const controllerState = {
+      mode: 'bundle',
+      selectedEpisodes: initialEpisodes,
+      catalog: null,
+      pricesCents: new Map(),
+      checkoutMode: apiBase ? 'loading' : 'staged_offline',
+      upgradeEnabled: true,
+      inFlight: false,
+      lastCartSignature: null,
+      lastIdempotencyKey: null,
+      queryGrantScrubbed: false,
+      disposed: false,
+    };
+
+    const cleanups = [];
+    function listen(target, type, handler) {
+      if (!target || typeof target.addEventListener !== 'function') return;
+      target.addEventListener(type, handler);
+      cleanups.push(() => {
+        if (typeof target.removeEventListener === 'function') {
+          target.removeEventListener(type, handler);
+        }
+      });
+    }
+
+    function resetIdempotency() {
+      controllerState.lastCartSignature = null;
+      controllerState.lastIdempotencyKey = null;
+    }
+
+    function setStatus(message, tone = 'neutral') {
+      if (!els.statusMsg) return;
+      els.statusMsg.textContent = message;
+      els.statusMsg.classList.toggle('is-error', tone === 'error');
+      els.statusMsg.classList.toggle('is-success', tone === 'success');
+    }
+
+    function setPriceSlot(key, text) {
+      for (const slot of els.priceSlots) {
+        if (slot.dataset && slot.dataset.priceFor === key) {
+          slot.textContent = text;
+        }
+      }
+    }
+
+    function getOrderedSelectedEpisodes() {
+      return VALID_EPISODE_SKUS.filter((sku) => controllerState.selectedEpisodes.has(sku));
+    }
+
+    function computeSelectionSummary() {
+      if (controllerState.mode === 'bundle') {
+        const cents = controllerState.pricesCents.get(bundleSku) ?? null;
+        return {
+          skus: [bundleSku],
+          title: 'Complete 5-Episode Bundle',
+          meta: `All 5 episodes · ${totalHours} unabridged`,
+          totalCents: cents,
+          valid: true,
+        };
+      }
+
+      if (controllerState.mode === 'upgrade') {
+        const cents = controllerState.upgradeEnabled
+          ? controllerState.pricesCents.get(upgradeSku) ?? null
+          : null;
+        return {
+          skus: [upgradeSku],
+          title: 'Ep 1 → Complete 5-Episode Bundle Upgrade',
+          meta: 'Unlocks Episodes 2–5 on your existing Episode 1 listen link & devices',
+          totalCents: cents,
+          valid: controllerState.upgradeEnabled,
+        };
+      }
+
+      const skus = getOrderedSelectedEpisodes();
+      if (skus.length === 0) {
+        return {
+          skus: [],
+          title: 'No episodes selected',
+          meta: 'Choose at least one episode above to continue',
+          totalCents: null,
+          valid: false,
+        };
+      }
+
+      let minutesSum = 0;
+      let centsSum = 0;
+      let allPriced = true;
+      for (const sku of skus) {
+        const meta = episodeMetaById.get(sku);
+        if (meta) minutesSum += meta.minutes;
+        const unit = controllerState.pricesCents.get(sku);
+        if (Number.isInteger(unit) && unit > 0) {
+          centsSum += unit;
+        } else {
+          allPriced = false;
+        }
+      }
+
+      const firstMeta = episodeMetaById.get(skus[0]);
+      const epNumbers = skus.map((sku) => `Ep ${sku.replace('bow-ep', '')}`).join(', ');
+      const title =
+        skus.length === 1
+          ? (firstMeta && firstMeta.title) || skus[0]
+          : `${skus.length} Individual Episodes (${epNumbers})`;
+      const durText = formatDurationMinutes(minutesSum);
+      const meta = durText ? `${skus.length === 1 ? '1 episode' : `${skus.length} episodes`} · ${durText}` : epNumbers;
+
+      return {
+        skus,
+        title,
+        meta,
+        totalCents: allPriced ? centsSum : null,
+        valid: true,
+      };
+    }
+
+    function renderCatalogPrices() {
+      const bundleCents = controllerState.pricesCents.get(bundleSku) ?? null;
+      const bundleText = formatUsdCents(bundleCents);
+      setPriceSlot(bundleSku, bundleText || 'Confirmed at launch');
+
+      let epMin = null;
+      let epMax = null;
+      let epSumAll = 0;
+      let allEpsPriced = true;
+      for (const sku of VALID_EPISODE_SKUS) {
+        const cents = controllerState.pricesCents.get(sku) ?? null;
+        const txt = formatUsdCents(cents);
+        setPriceSlot(sku, txt || 'Confirmed at launch');
+        if (Number.isInteger(cents) && cents > 0) {
+          epSumAll += cents;
+          epMin = epMin === null ? cents : Math.min(epMin, cents);
+          epMax = epMax === null ? cents : Math.max(epMax, cents);
+        } else {
+          allEpsPriced = false;
+        }
+      }
+
+      if (epMin !== null && epMax !== null) {
+        setPriceSlot(
+          'episodes-from',
+          epMin === epMax ? `${formatUsdCents(epMin)} / episode` : `From ${formatUsdCents(epMin)} / ep`
+        );
+      } else {
+        setPriceSlot('episodes-from', 'Confirmed at launch');
+      }
+
+      const upgradeCents = controllerState.pricesCents.get(upgradeSku) ?? null;
+      if (!controllerState.upgradeEnabled) {
+        setPriceSlot(upgradeSku, 'Unavailable');
+      } else {
+        const upgText = formatUsdCents(upgradeCents);
+        setPriceSlot(upgradeSku, upgText ? `${upgText} upgrade` : 'Confirmed at launch');
+      }
+
+      if (els.savingsBadge) {
+        if (allEpsPriced && Number.isInteger(bundleCents) && epSumAll > bundleCents) {
+          const saved = formatUsdCents(epSumAll - bundleCents);
+          els.savingsBadge.textContent = `Save ${saved}`;
+          els.savingsBadge.hidden = false;
+        } else {
+          els.savingsBadge.textContent = '';
+          els.savingsBadge.hidden = true;
+        }
+      }
+    }
+
+    function syncUi() {
+      root.dataset.checkoutMode = controllerState.checkoutMode;
+      root.dataset.selectedMode = controllerState.mode;
+
+      if (els.statusBadge) {
+        if (controllerState.checkoutMode === 'live') {
+          els.statusBadge.textContent = 'DIRECT STREAMING · LIVE';
+        } else if (controllerState.checkoutMode === 'test') {
+          els.statusBadge.textContent = 'STRIPE TEST MODE · STAGED';
+        } else if (controllerState.checkoutMode === 'loading') {
+          els.statusBadge.textContent = 'CHECKING AVAILABILITY…';
+        } else if (controllerState.checkoutMode === 'disabled') {
+          els.statusBadge.textContent = 'STAGED · CHECKOUT HELD';
+        } else if (controllerState.checkoutMode === 'error') {
+          els.statusBadge.textContent = 'CATALOG TEMPORARILY UNAVAILABLE';
+        } else {
+          els.statusBadge.textContent = 'STAGED · LAUNCHING SOON';
+        }
+      }
+
+      for (const btn of els.modeButtons) {
+        const btnMode = btn.dataset ? btn.dataset.skuMode : '';
+        btn.setAttribute('aria-pressed', String(btnMode === controllerState.mode));
+        if (btnMode === 'upgrade') {
+          btn.disabled = !controllerState.upgradeEnabled;
+        }
+      }
+
+      for (const panel of els.panels) {
+        const panelMode = panel.dataset ? panel.dataset.skuPanel : '';
+        panel.hidden = panelMode !== controllerState.mode;
+      }
+
+      for (const cb of els.episodeCheckboxes) {
+        const sku = (cb.value || '').trim();
+        const isChecked = controllerState.selectedEpisodes.has(sku);
+        cb.checked = isChecked;
+      }
+
+      for (const row of els.episodeRows) {
+        const sku = row.dataset ? row.dataset.skuEpRow : '';
+        row.classList.toggle('is-selected', controllerState.selectedEpisodes.has(sku));
+      }
+
+      for (const pickBtn of els.epPickButtons) {
+        const sku = pickBtn.dataset ? pickBtn.dataset.checkoutPickSku : '';
+        const isPicked = controllerState.mode === 'episodes' && controllerState.selectedEpisodes.has(sku);
+        const epNum = sku.replace('bow-ep', '');
+        pickBtn.setAttribute('aria-pressed', String(isPicked));
+        pickBtn.textContent = isPicked ? `Episode ${epNum} Selected ✓` : `Select Episode ${epNum}`;
+      }
+
+      const summary = computeSelectionSummary();
+
+      if (els.bundleNudge && els.bundleNudgeText) {
+        const bundleCents = controllerState.pricesCents.get(bundleSku) ?? null;
+        const showPricedNudge =
+          controllerState.mode === 'episodes' &&
+          summary.skus.length >= 2 &&
+          Number.isInteger(bundleCents) &&
+          Number.isInteger(summary.totalCents) &&
+          summary.totalCents >= bundleCents;
+        const showOfflineNudge =
+          controllerState.mode === 'episodes' && !Number.isInteger(bundleCents) && summary.skus.length >= 4;
+
+        if (showPricedNudge) {
+          const bundleFmt = formatUsdCents(bundleCents);
+          const selFmt = formatUsdCents(summary.totalCents);
+          if (summary.skus.length === VALID_EPISODE_SKUS.length && summary.totalCents > bundleCents) {
+            els.bundleNudgeText.textContent = `All 5 episodes individually total ${selFmt} — switch to the Complete 5-Episode Bundle for ${bundleFmt} and save ${formatUsdCents(
+              summary.totalCents - bundleCents
+            )}.`;
+          } else {
+            els.bundleNudgeText.textContent = `${summary.skus.length} individual episodes total ${selFmt} — get all 5 episodes in the Complete Bundle for ${bundleFmt} instead.`;
+          }
+          els.bundleNudge.hidden = false;
+        } else if (showOfflineNudge) {
+          els.bundleNudgeText.textContent = `Selecting ${summary.skus.length} episodes? Switch to the Complete 5-Episode Bundle to unlock all 5 installments together.`;
+          els.bundleNudge.hidden = false;
+        } else {
+          els.bundleNudge.hidden = true;
+        }
+      }
+
+      if (els.summaryTitle) els.summaryTitle.textContent = summary.title;
+      if (els.summaryMeta) els.summaryMeta.textContent = summary.meta;
+      if (els.summaryTotal) {
+        if (controllerState.mode === 'upgrade' && !controllerState.upgradeEnabled) {
+          els.summaryTotal.textContent = 'Unavailable';
+        } else if (summary.skus.length === 0) {
+          els.summaryTotal.textContent = '—';
+        } else {
+          const fmt = formatUsdCents(summary.totalCents);
+          els.summaryTotal.textContent = fmt ? `${fmt} USD` : 'Confirmed at launch';
+        }
+      }
+      if (els.summarySub) {
+        if (controllerState.checkoutMode === 'test') {
+          els.summarySub.textContent = 'Stripe Test Mode — verified server-side, zero real charges';
+        } else if (controllerState.checkoutMode === 'live') {
+          els.summarySub.textContent = 'Server-verified total · Applicable tax calculated by Stripe Checkout';
+        } else {
+          els.summarySub.textContent = 'Final price & applicable tax confirmed by Stripe Checkout at launch';
+        }
+      }
+
+      if (els.submitBtn) {
+        const checkoutActive = controllerState.checkoutMode === 'live' || controllerState.checkoutMode === 'test';
+        const canSubmit = checkoutActive && summary.valid && !controllerState.inFlight;
+        els.submitBtn.disabled = !canSubmit;
+
+        if (controllerState.inFlight) {
+          els.submitBtn.textContent = 'Opening Stripe Checkout…';
+        } else if (controllerState.checkoutMode === 'loading') {
+          els.submitBtn.textContent = 'Loading Direct Editions…';
+        } else if (controllerState.checkoutMode === 'error') {
+          els.submitBtn.textContent = 'Direct Checkout Temporarily Unavailable';
+        } else if (!checkoutActive) {
+          els.submitBtn.textContent = 'Direct Checkout Launching Soon';
+        } else if (controllerState.mode === 'episodes' && summary.skus.length === 0) {
+          els.submitBtn.textContent = 'Select at Least One Episode';
+        } else if (controllerState.mode === 'upgrade' && !controllerState.upgradeEnabled) {
+          els.submitBtn.textContent = 'Upgrade Credit Unavailable';
+        } else {
+          const prefix =
+            controllerState.checkoutMode === 'test'
+              ? 'Continue to Stripe Test Checkout'
+              : 'Continue to Stripe Checkout';
+          const fmt = formatUsdCents(summary.totalCents);
+          els.submitBtn.textContent = fmt ? `${prefix} — ${fmt}` : prefix;
+        }
+      }
+    }
+
+    function setMode(nextMode) {
+      if (nextMode !== 'bundle' && nextMode !== 'episodes' && nextMode !== 'upgrade') return;
+      if (nextMode === 'upgrade' && !controllerState.upgradeEnabled) {
+        setStatus(
+          `The Episode 1 → Complete Bundle upgrade credit is not currently enabled. Choose the Complete Bundle or individual episodes, or email ${defaultSupportEmail}.`,
+          'error'
+        );
+        return;
+      }
+      controllerState.mode = nextMode;
+      resetIdempotency();
+      if (els.playerLink) els.playerLink.hidden = true;
+      syncUi();
+    }
+
+    function toggleEpisode(sku, forceChecked) {
+      if (!VALID_EPISODE_SET.has(sku)) return;
+      const shouldSelect = forceChecked === undefined ? !controllerState.selectedEpisodes.has(sku) : Boolean(forceChecked);
+      if (shouldSelect) controllerState.selectedEpisodes.add(sku);
+      else controllerState.selectedEpisodes.delete(sku);
+      resetIdempotency();
+      if (els.playerLink) els.playerLink.hidden = true;
+      syncUi();
+    }
+
+    function scrubGrantFromUrl({ scrubQuery = false, scrubHash = false } = {}) {
+      if (!win || !win.history || typeof win.history.replaceState !== 'function' || !win.location) return;
+      try {
+        const parsed = new URL(win.location.href);
+        let changed = false;
+        if (scrubQuery && parsed.searchParams.has('grant')) {
+          parsed.searchParams.delete('grant');
+          changed = true;
+        }
+        let nextHash = parsed.hash || '';
+        if (scrubHash && nextHash && nextHash.includes('grant=')) {
+          const hashParams = new URLSearchParams(nextHash.slice(1));
+          hashParams.delete('grant');
+          const rem = hashParams.toString();
+          nextHash = rem ? `#${rem}` : '#direct-checkout';
+          changed = true;
+        }
+        if (changed) {
+          win.history.replaceState(null, '', parsed.pathname + (parsed.search ? parsed.search : '') + nextHash);
+        }
+      } catch {
+        // Ignore history API errors.
+      }
+    }
+
+    function consumeInitialUrlIntent() {
+      if (!win || !win.location) return;
+      const params = new URLSearchParams(win.location.search || '');
+      const rawHash = win.location.hash || '';
+
+      // Defense in depth: never trust a grant token passed in URL query string; scrub immediately.
+      if (params.has('grant')) {
+        controllerState.queryGrantScrubbed = true;
+        scrubGrantFromUrl({ scrubQuery: true });
+      }
+
+      if (rawHash && rawHash.includes('grant=')) {
+        const hashParams = new URLSearchParams(rawHash.slice(1));
+        const token = extractGrantTokenInput(hashParams.get('grant') || '');
+        scrubGrantFromUrl({ scrubHash: true });
+        if (token && els.upgradeGrantInput) {
+          els.upgradeGrantInput.value = token;
+          controllerState.mode = 'upgrade';
+          return;
+        }
+      }
+
+      const upgradeParam = (params.get('upgrade') || '').trim().toLowerCase();
+      if (upgradeParam === '1' || upgradeParam === 'true' || rawHash.toLowerCase() === '#upgrade') {
+        controllerState.mode = 'upgrade';
+        return;
+      }
+
+      const skuParam = (params.get('sku') || '').trim();
+      if (skuParam === bundleSku) {
+        controllerState.mode = 'bundle';
+      } else if (skuParam === upgradeSku) {
+        controllerState.mode = 'upgrade';
+      } else if (VALID_EPISODE_SET.has(skuParam)) {
+        controllerState.mode = 'episodes';
+        controllerState.selectedEpisodes = new Set([skuParam]);
+      }
+    }
+
+    async function loadCatalog() {
+      if (!apiBase || !fetchFn) {
+        controllerState.checkoutMode = 'staged_offline';
+        renderCatalogPrices();
+        syncUi();
+        return { ok: true, stagedOffline: true, checkoutMode: 'staged_offline' };
+      }
+
+      controllerState.checkoutMode = 'loading';
+      syncUi();
+
+      try {
+        const res = await fetchFn(`${apiBase}/api/catalog`, {
+          method: 'GET',
+          headers: { Accept: 'application/json' },
+          cache: 'no-store',
+          credentials: 'omit',
+        });
+        let data = null;
+        try {
+          data = await res.json();
+        } catch {
+          data = null;
+        }
+
+        if (!res.ok || !data || !Array.isArray(data.episodes)) {
+          controllerState.checkoutMode = 'error';
+          renderCatalogPrices();
+          syncUi();
+          setStatus(
+            `Could not load live audiobook catalog pricing right now. Enjoy the free episode samples above or email ${defaultSupportEmail}.`,
+            'error'
+          );
+          return { ok: false, status: res.status, reason: 'catalog_unavailable' };
+        }
+
+        controllerState.catalog = data;
+        controllerState.pricesCents.clear();
+
+        if (data.bundle && Number.isInteger(data.bundle.priceCents) && data.bundle.priceCents > 0) {
+          controllerState.pricesCents.set(bundleSku, data.bundle.priceCents);
+        }
+        for (const ep of data.episodes) {
+          if (ep && VALID_EPISODE_SET.has(ep.id) && Number.isInteger(ep.priceCents) && ep.priceCents > 0) {
+            controllerState.pricesCents.set(ep.id, ep.priceCents);
+          }
+        }
+
+        const upgradeObj = data.upgradeBundle || null;
+        controllerState.upgradeEnabled = Boolean(upgradeObj && upgradeObj.enabled);
+        if (
+          controllerState.upgradeEnabled &&
+          upgradeObj &&
+          Number.isInteger(upgradeObj.priceCents) &&
+          upgradeObj.priceCents > 0
+        ) {
+          controllerState.pricesCents.set(upgradeSku, upgradeObj.priceCents);
+        }
+
+        const pricingApproved =
+          typeof data.pricingStatus === 'string' && data.pricingStatus.startsWith('APPROVED_');
+
+        if (!pricingApproved) {
+          controllerState.checkoutMode = 'disabled';
+        } else if (
+          data.checkoutMode === 'live' ||
+          (typeof data.checkoutMode === 'undefined' && data.livePaymentsEnabled === true)
+        ) {
+          controllerState.checkoutMode = 'live';
+        } else if (data.checkoutMode === 'test') {
+          controllerState.checkoutMode = 'test';
+        } else {
+          controllerState.checkoutMode = 'disabled';
+        }
+
+        if (!controllerState.upgradeEnabled && controllerState.mode === 'upgrade') {
+          controllerState.mode = 'bundle';
+        }
+
+        renderCatalogPrices();
+        syncUi();
+
+        if (controllerState.queryGrantScrubbed) {
+          setStatus(
+            'For security, grant tokens in URL query parameters are ignored and removed. Paste your Episode 1 listen link or token directly into the upgrade field.',
+            'error'
+          );
+        } else if (controllerState.checkoutMode === 'live') {
+          setStatus(
+            'Select your edition above and continue to Stripe Checkout. Your personal encrypted listen link is emailed right after payment.',
+            'neutral'
+          );
+        } else if (controllerState.checkoutMode === 'test') {
+          setStatus(
+            'Stripe Test Mode is active for local staging verification — no real charges will be processed.',
+            'neutral'
+          );
+        } else {
+          setStatus(
+            `Direct checkout is currently staged on the server pending final launch gates. Enjoy all five free episode samples above or write to ${defaultSupportEmail}.`,
+            'neutral'
+          );
+        }
+
+        return { ok: true, checkoutMode: controllerState.checkoutMode, data };
+      } catch {
+        controllerState.checkoutMode = 'error';
+        renderCatalogPrices();
+        syncUi();
+        setStatus(
+          `Could not reach the direct audiobook service right now. Please try again later or write to ${defaultSupportEmail}.`,
+          'error'
+        );
+        return { ok: false, reason: 'network_error' };
+      }
+    }
+
+    async function handleCheckoutSubmit(event) {
+      if (event && typeof event.preventDefault === 'function') {
+        event.preventDefault();
+      }
+      if (els.playerLink) els.playerLink.hidden = true;
+
+      if (controllerState.inFlight) {
+        return { ok: false, reason: 'in_flight' };
+      }
+
+      if (!apiBase || !fetchFn) {
+        setStatus(
+          `Direct streaming checkout is staged locally while final launch gates complete. Listen to all five free episode samples above or email ${defaultSupportEmail}.`,
+          'neutral'
+        );
+        return { ok: false, staged: true, reason: 'staged_offline' };
+      }
+
+      if (controllerState.checkoutMode !== 'live' && controllerState.checkoutMode !== 'test') {
+        setStatus(
+          `Direct checkout is currently held on the server pending final launch gates. Enjoy all five free samples above or email ${defaultSupportEmail}.`,
+          'neutral'
+        );
+        return { ok: false, staged: true, reason: 'checkout_disabled' };
+      }
+
+      const summary = computeSelectionSummary();
+      if (!summary.valid || summary.skus.length === 0) {
+        if (controllerState.mode === 'upgrade' && !controllerState.upgradeEnabled) {
+          setStatus('The Episode 1 → Complete Bundle upgrade credit is not currently enabled.', 'error');
+          return { ok: false, reason: 'upgrade_disabled' };
+        }
+        setStatus('Select at least one episode before continuing to checkout.', 'error');
+        return { ok: false, reason: 'empty_selection' };
+      }
+
+      let grantToken = null;
+      if (controllerState.mode === 'upgrade') {
+        const rawGrant = els.upgradeGrantInput ? els.upgradeGrantInput.value : '';
+        grantToken = extractGrantTokenInput(rawGrant);
+        if (!grantToken) {
+          setStatus(
+            'Paste your Episode 1 personal listen link (https://audio.stephenfmontagnabooks.com/#grant=...) or grant token (starts with ent_...) to apply the upgrade credit.',
+            'error'
+          );
+          if (els.upgradeGrantInput && typeof els.upgradeGrantInput.focus === 'function') {
+            els.upgradeGrantInput.focus();
+          }
+          return { ok: false, reason: 'missing_upgrade_grant' };
+        }
+      }
+
+      let customerEmail = '';
+      if (els.buyerEmailInput && typeof els.buyerEmailInput.value === 'string') {
+        customerEmail = els.buyerEmailInput.value.trim();
+        if (customerEmail && !isValidEmail(customerEmail)) {
+          setStatus('Enter a valid delivery email address, or leave the optional email field blank.', 'error');
+          if (typeof els.buyerEmailInput.focus === 'function') {
+            els.buyerEmailInput.focus();
+          }
+          return { ok: false, reason: 'invalid_email' };
+        }
+      }
+
+      const cartSignature = JSON.stringify({
+        mode: controllerState.mode,
+        skus: summary.skus,
+        email: customerEmail.toLowerCase(),
+        hasGrant: Boolean(grantToken),
+      });
+      if (controllerState.lastCartSignature !== cartSignature || !controllerState.lastIdempotencyKey) {
+        controllerState.lastCartSignature = cartSignature;
+        controllerState.lastIdempotencyKey = generateIdempotencyKey(cryptoObj);
+      }
+
+      // Strictly minimal payload: zero client price, currency, Stripe Price ID, or redirect URL fields.
+      const payload = {
+        skus: summary.skus,
+        idempotencyKey: controllerState.lastIdempotencyKey,
+      };
+      if (customerEmail) {
+        payload.customerEmail = customerEmail.toLowerCase();
+      }
+
+      const headers = {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+      };
+      if (grantToken) {
+        headers.Authorization = `Bearer ${grantToken}`;
+      }
+
+      controllerState.inFlight = true;
+      syncUi();
+      setStatus('Creating your secure Stripe Checkout session…', 'neutral');
+
+      try {
+        const res = await fetchFn(`${apiBase}/api/checkout`, {
+          method: 'POST',
+          headers,
+          cache: 'no-store',
+          credentials: 'omit',
+          body: JSON.stringify(payload),
+        });
+
+        let data = null;
+        try {
+          data = await res.json();
+        } catch {
+          data = null;
+        }
+
+        if (!res.ok) {
+          if (res.status >= 400 && res.status < 500) {
+            resetIdempotency();
+          }
+          const errView = describeCheckoutError(res.status, data, {
+            supportEmail: defaultSupportEmail,
+            playerUrl: defaultPlayerUrl,
+          });
+          setStatus(errView.message, errView.isError ? 'error' : 'neutral');
+          if (errView.showPlayerLink && els.playerLink) {
+            els.playerLink.setAttribute('href', defaultPlayerUrl);
+            els.playerLink.hidden = false;
+          }
+          return {
+            ok: false,
+            status: res.status,
+            error: data && typeof data.error === 'string' ? data.error : null,
+            data,
+          };
+        }
+
+        if (
+          !data ||
+          data.ok !== true ||
+          !isValidCheckoutSessionId(data.sessionId) ||
+          !isValidStripeCheckoutUrl(data.checkoutUrl)
+        ) {
+          resetIdempotency();
+          setStatus(
+            `Checkout returned an unexpected redirect destination and was blocked for your security. Please contact ${defaultSupportEmail}.`,
+            'error'
+          );
+          return { ok: false, reason: 'invalid_checkout_url' };
+        }
+
+        resetIdempotency();
+        if (els.upgradeGrantInput) {
+          els.upgradeGrantInput.value = '';
+          els.upgradeGrantInput.type = 'password';
+        }
+        if (els.upgradeGrantToggle) {
+          els.upgradeGrantToggle.setAttribute('aria-pressed', 'false');
+          els.upgradeGrantToggle.textContent = 'Show';
+        }
+        setStatus('Redirecting securely to Stripe Checkout…', 'success');
+        navigateFn(data.checkoutUrl);
+
+        return {
+          ok: true,
+          mode: data.mode || controllerState.checkoutMode,
+          sessionId: data.sessionId,
+          checkoutUrl: data.checkoutUrl,
+          totalCents: data.totalCents ?? null,
+          skus: summary.skus,
+        };
+      } catch {
+        setStatus(
+          `Could not reach the checkout service right now. Please try again in a moment or write to ${defaultSupportEmail}.`,
+          'error'
+        );
+        return { ok: false, reason: 'network_error' };
+      } finally {
+        controllerState.inFlight = false;
+        syncUi();
+      }
+    }
+
+    for (const btn of els.modeButtons) {
+      listen(btn, 'click', () => {
+        const nextMode = btn.dataset ? btn.dataset.skuMode : '';
+        setMode(nextMode);
+      });
+    }
+
+    for (const cb of els.episodeCheckboxes) {
+      listen(cb, 'change', () => {
+        const sku = (cb.value || '').trim();
+        toggleEpisode(sku, Boolean(cb.checked));
+      });
+    }
+
+    for (const pickBtn of els.epPickButtons) {
+      listen(pickBtn, 'click', () => {
+        const sku = pickBtn.dataset ? pickBtn.dataset.checkoutPickSku : '';
+        if (!VALID_EPISODE_SET.has(sku)) return;
+        if (controllerState.mode !== 'episodes') {
+          controllerState.mode = 'episodes';
+          controllerState.selectedEpisodes = new Set([sku]);
+          resetIdempotency();
+          syncUi();
+        } else {
+          toggleEpisode(sku);
+        }
+      });
+    }
+
+    if (els.switchToBundleBtn) {
+      listen(els.switchToBundleBtn, 'click', () => setMode('bundle'));
+    }
+
+    if (els.upgradeGrantInput) {
+      listen(els.upgradeGrantInput, 'input', resetIdempotency);
+    }
+
+    if (els.buyerEmailInput) {
+      listen(els.buyerEmailInput, 'input', resetIdempotency);
+    }
+
+    if (els.upgradeGrantToggle && els.upgradeGrantInput) {
+      listen(els.upgradeGrantToggle, 'click', () => {
+        const reveal = els.upgradeGrantInput.type === 'password';
+        els.upgradeGrantInput.type = reveal ? 'text' : 'password';
+        els.upgradeGrantToggle.setAttribute('aria-pressed', String(reveal));
+        els.upgradeGrantToggle.textContent = reveal ? 'Hide' : 'Show';
+        els.upgradeGrantToggle.setAttribute('aria-label', reveal ? 'Hide grant token' : 'Show grant token');
+      });
+    }
+
+    for (const recoverBtn of els.openRecoverBtns) {
+      listen(recoverBtn, 'click', () => {
+        if (onOpenRecover) {
+          onOpenRecover();
+        } else if (
+          typeof globalObj === 'object' &&
+          globalObj &&
+          globalObj.MontagnaAudiobookCheckout &&
+          globalObj.MontagnaAudiobookCheckout.activeController &&
+          typeof globalObj.MontagnaAudiobookCheckout.activeController.openRecover === 'function'
+        ) {
+          globalObj.MontagnaAudiobookCheckout.activeController.openRecover();
+        }
+      });
+    }
+
+    if (els.form) {
+      listen(els.form, 'submit', handleCheckoutSubmit);
+    }
+
+    async function start() {
+      consumeInitialUrlIntent();
+      renderCatalogPrices();
+      syncUi();
+      const result = await loadCatalog();
+      if (controllerState.queryGrantScrubbed && !apiBase) {
+        setStatus(
+          'For security, grant tokens in URL query parameters are ignored and removed. Direct checkout is staged locally while final launch gates complete.',
+          'error'
+        );
+      }
+      return result;
+    }
+
+    function dispose() {
+      controllerState.disposed = true;
+      for (const cleanup of cleanups) cleanup();
+      cleanups.length = 0;
+      if (els.upgradeGrantInput) {
+        els.upgradeGrantInput.value = '';
+        els.upgradeGrantInput.type = 'password';
+      }
+    }
+
+    return {
+      apiBase,
+      state: controllerState,
+      start,
+      loadCatalog,
+      setMode,
+      toggleEpisode,
+      computeSelectionSummary,
+      handleCheckoutSubmit,
       dispose,
     };
   }
 
   const exportsObj = {
     SESSION_ID_RE,
+    GRANT_TOKEN_RE,
+    BUNDLE_SKU,
+    UPGRADE_BUNDLE_SKU,
+    VALID_EPISODE_SKUS,
     MAX_POLL_ATTEMPTS,
     STORAGE_KEY,
     isValidCheckoutSessionId,
     isValidEmail,
+    formatUsdCents,
+    formatDurationMinutes,
+    extractGrantTokenInput,
+    isValidStripeCheckoutUrl,
+    generateIdempotencyKey,
+    describeCheckoutError,
     resolveCheckoutApiBase,
     resolveSafePlayerUrl,
     parseCheckoutReturnIntent,
     describeCheckoutStatus,
     createCheckoutHandoffController,
+    createDirectCheckoutSelectorController,
   };
 
   if (typeof globalObj === 'object' && globalObj !== null) {
@@ -924,13 +2042,30 @@
 
   if (typeof document !== 'undefined') {
     const boot = () => {
-      const root = document.querySelector('[data-audiobook-checkout]');
-      if (!root) return;
-      const controller = createCheckoutHandoffController(root);
-      if (controller) {
-        controller.start();
-        if (typeof globalObj === 'object' && globalObj !== null) {
-          globalObj.MontagnaAudiobookCheckout.activeController = controller;
+      const handoffRoot = document.querySelector('[data-audiobook-checkout]');
+      let handoffController = null;
+      if (handoffRoot) {
+        handoffController = createCheckoutHandoffController(handoffRoot);
+        if (handoffController) {
+          handoffController.start();
+          if (typeof globalObj === 'object' && globalObj !== null) {
+            globalObj.MontagnaAudiobookCheckout.activeController = handoffController;
+          }
+        }
+      }
+
+      const selectorRoot = document.querySelector('[data-audiobook-sku-selector]');
+      if (selectorRoot) {
+        const selectorController = createDirectCheckoutSelectorController(selectorRoot, {
+          onOpenRecover: () => {
+            if (handoffController) handoffController.openRecover();
+          },
+        });
+        if (selectorController) {
+          selectorController.start();
+          if (typeof globalObj === 'object' && globalObj !== null) {
+            globalObj.MontagnaAudiobookCheckout.activeSelectorController = selectorController;
+          }
         }
       }
     };

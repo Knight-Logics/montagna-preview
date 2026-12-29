@@ -59,6 +59,7 @@ The Trump’s Brass Escalator [book page](https://stephenfmontagnabooks.com/book
 - [Official book trailer for Trump’s Brass Escalator on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=X4CmRo8bFU4)
 - [Editorial review of Trump’s Brass Escalator — Patricia L. Harmon, Senior Reviewer, BlueInk Review](https://stephenfmontagnabooks.com/reviews/trump-s-brass-escalator/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-16-8; Hardback ISBN-13 978-1-970301-17-5
+- [Bookseller listing: Trump's Brass Escalator (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=7O4DCnb54TOctURkLiIdE2ZBjL8wEWbGK18gE3WuR9h)
 
 ## Cite this page
 

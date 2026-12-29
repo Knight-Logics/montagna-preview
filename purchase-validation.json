@@ -747,26 +747,6 @@
     "url": "https://shop.ingramspark.com/b/084?params=oL1I9wJ1JychdigKkVtsEJXIlndxKbgtiGxv6BvLwF6",
     "expectedBooks": [
       {
-        "title": "Trump’s Brass Escalator",
-        "slug": "trump-s-brass-escalator",
-        "sourceLinkIndex": 0
-      },
-      {
-        "title": "Sandstorm",
-        "slug": "sandstorm",
-        "sourceLinkIndex": 0
-      },
-      {
-        "title": "Massive Vinegar Joe Platform",
-        "slug": "massive-vinegar-joe-platform",
-        "sourceLinkIndex": 0
-      },
-      {
-        "title": "The Scorpion Sting",
-        "slug": "the-scorpion-sting",
-        "sourceLinkIndex": 0
-      },
-      {
         "title": "Daughter of the Scorpion",
         "slug": "daughter-of-the-scorpion",
         "sourceLinkIndex": 0
@@ -779,42 +759,6 @@
     "actualTitle": "Daughter Of The Scorpion: Designer Biological Weapon of Mass Destruction",
     "htmlBytes": 7964,
     "matches": [
-      {
-        "title": "Trump’s Brass Escalator",
-        "slug": "trump-s-brass-escalator",
-        "sourceLinkIndex": 0,
-        "exactNormalizedTitleMatch": false,
-        "titleWithSubtitleMatch": false,
-        "titleMatch": false,
-        "matchStatus": "mismatch"
-      },
-      {
-        "title": "Sandstorm",
-        "slug": "sandstorm",
-        "sourceLinkIndex": 0,
-        "exactNormalizedTitleMatch": false,
-        "titleWithSubtitleMatch": false,
-        "titleMatch": false,
-        "matchStatus": "mismatch"
-      },
-      {
-        "title": "Massive Vinegar Joe Platform",
-        "slug": "massive-vinegar-joe-platform",
-        "sourceLinkIndex": 0,
-        "exactNormalizedTitleMatch": false,
-        "titleWithSubtitleMatch": false,
-        "titleMatch": false,
-        "matchStatus": "mismatch"
-      },
-      {
-        "title": "The Scorpion Sting",
-        "slug": "the-scorpion-sting",
-        "sourceLinkIndex": 0,
-        "exactNormalizedTitleMatch": false,
-        "titleWithSubtitleMatch": false,
-        "titleMatch": false,
-        "matchStatus": "mismatch"
-      },
       {
         "title": "Daughter of the Scorpion",
         "slug": "daughter-of-the-scorpion",
@@ -834,26 +778,6 @@
     "url": "https://shop.ingramspark.com/b/084?params=gmH1MbIAXedl1pjXdN1ASXWCkBkGGl13GMwgqIuKb41",
     "expectedBooks": [
       {
-        "title": "Trump’s Brass Escalator",
-        "slug": "trump-s-brass-escalator",
-        "sourceLinkIndex": 1
-      },
-      {
-        "title": "Sandstorm",
-        "slug": "sandstorm",
-        "sourceLinkIndex": 1
-      },
-      {
-        "title": "Massive Vinegar Joe Platform",
-        "slug": "massive-vinegar-joe-platform",
-        "sourceLinkIndex": 1
-      },
-      {
-        "title": "The Scorpion Sting",
-        "slug": "the-scorpion-sting",
-        "sourceLinkIndex": 1
-      },
-      {
         "title": "Daughter of the Scorpion",
         "slug": "daughter-of-the-scorpion",
         "sourceLinkIndex": 1
@@ -866,42 +790,6 @@
     "actualTitle": "Daughter Of The Scorpion: Designer Biological Weapon of Mass Destruction",
     "htmlBytes": 7966,
     "matches": [
-      {
-        "title": "Trump’s Brass Escalator",
-        "slug": "trump-s-brass-escalator",
-        "sourceLinkIndex": 1,
-        "exactNormalizedTitleMatch": false,
-        "titleWithSubtitleMatch": false,
-        "titleMatch": false,
-        "matchStatus": "mismatch"
-      },
-      {
-        "title": "Sandstorm",
-        "slug": "sandstorm",
-        "sourceLinkIndex": 1,
-        "exactNormalizedTitleMatch": false,
-        "titleWithSubtitleMatch": false,
-        "titleMatch": false,
-        "matchStatus": "mismatch"
-      },
-      {
-        "title": "Massive Vinegar Joe Platform",
-        "slug": "massive-vinegar-joe-platform",
-        "sourceLinkIndex": 1,
-        "exactNormalizedTitleMatch": false,
-        "titleWithSubtitleMatch": false,
-        "titleMatch": false,
-        "matchStatus": "mismatch"
-      },
-      {
-        "title": "The Scorpion Sting",
-        "slug": "the-scorpion-sting",
-        "sourceLinkIndex": 1,
-        "exactNormalizedTitleMatch": false,
-        "titleWithSubtitleMatch": false,
-        "titleMatch": false,
-        "matchStatus": "mismatch"
-      },
       {
         "title": "Daughter of the Scorpion",
         "slug": "daughter-of-the-scorpion",
@@ -1171,19 +1059,20 @@
       {
         "title": "Massive Vinegar Joe Platform",
         "slug": "massive-vinegar-joe-platform",
-        "sourceLinkIndex": 2
+        "sourceLinkIndex": 0
       }
     ],
-    "observedAtUTC": "2026-11-07T18:40:00+00:00",
+    "observedAtUTC": "2026-12-29T19:13:18.398502+00:00",
     "httpStatus": 200,
     "finalURL": "https://shop.ingramspark.com/b/084?params=qXkxD5XWxI6h96YDYuH4crYol1CG7HiyY3rPVPmwsfM",
     "pageTitle": "Buy Massive Vinegar Joe Platform",
     "actualTitle": "Massive Vinegar Joe Platform",
+    "htmlBytes": 7679,
     "matches": [
       {
         "title": "Massive Vinegar Joe Platform",
         "slug": "massive-vinegar-joe-platform",
-        "sourceLinkIndex": 2,
+        "sourceLinkIndex": 0,
         "exactNormalizedTitleMatch": true,
         "titleWithSubtitleMatch": true,
         "titleMatch": true,
@@ -1193,6 +1082,231 @@
     "isbn": "978-1-970301-12-0",
     "format": "paperback",
     "price": "$30.95",
-    "source": "IngramSpark Share & Sell email for VINEGAR JOE PB (2025-12-08), opened in Chrome 2026-11-07 (Claude)"
+    "validationLevel": "HTTP 200 and live IngramSpark Share & Sell title match verified against research/edition-prices.json",
+    "evidenceFile": "purchase-pages\\466c8ce94bf5.html"
+  },
+  "https://shop.ingramspark.com/b/084?params=7O4DCnb54TOctURkLiIdE2ZBjL8wEWbGK18gE3WuR9h": {
+    "url": "https://shop.ingramspark.com/b/084?params=7O4DCnb54TOctURkLiIdE2ZBjL8wEWbGK18gE3WuR9h",
+    "expectedBooks": [
+      {
+        "title": "Trump’s Brass Escalator",
+        "slug": "trump-s-brass-escalator",
+        "sourceLinkIndex": 0
+      }
+    ],
+    "observedAtUTC": "2026-12-29T19:13:16.092981+00:00",
+    "httpStatus": 200,
+    "finalURL": "https://shop.ingramspark.com/b/084?params=7O4DCnb54TOctURkLiIdE2ZBjL8wEWbGK18gE3WuR9h",
+    "pageTitle": "Buy Trump's Brass Escalator",
+    "actualTitle": "Trump's Brass Escalator",
+    "htmlBytes": 7933,
+    "matches": [
+      {
+        "title": "Trump’s Brass Escalator",
+        "slug": "trump-s-brass-escalator",
+        "sourceLinkIndex": 0,
+        "exactNormalizedTitleMatch": true,
+        "titleWithSubtitleMatch": true,
+        "titleMatch": true,
+        "matchStatus": "exact_title"
+      }
+    ],
+    "isbn": "978-1-970301-16-8",
+    "format": "paperback",
+    "price": "$25.95",
+    "validationLevel": "HTTP 200 and live IngramSpark Share & Sell title match verified against research/edition-prices.json",
+    "evidenceFile": "purchase-pages\\e5c22cf424ad.html"
+  },
+  "https://shop.ingramspark.com/b/084?params=X91Q0R9wmToFeHWZOz4RHLV5UxifJGhfMSqE8GDP8Fz": {
+    "url": "https://shop.ingramspark.com/b/084?params=X91Q0R9wmToFeHWZOz4RHLV5UxifJGhfMSqE8GDP8Fz",
+    "expectedBooks": [
+      {
+        "title": "Trump’s Brass Escalator",
+        "slug": "trump-s-brass-escalator",
+        "sourceLinkIndex": 1
+      }
+    ],
+    "observedAtUTC": "2026-12-29T19:13:16.727263+00:00",
+    "httpStatus": 200,
+    "finalURL": "https://shop.ingramspark.com/b/084?params=X91Q0R9wmToFeHWZOz4RHLV5UxifJGhfMSqE8GDP8Fz",
+    "pageTitle": "Buy Trump's Brass Escalator",
+    "actualTitle": "Trump's Brass Escalator",
+    "htmlBytes": 7935,
+    "matches": [
+      {
+        "title": "Trump’s Brass Escalator",
+        "slug": "trump-s-brass-escalator",
+        "sourceLinkIndex": 1,
+        "exactNormalizedTitleMatch": true,
+        "titleWithSubtitleMatch": true,
+        "titleMatch": true,
+        "matchStatus": "exact_title"
+      }
+    ],
+    "isbn": "978-1-970301-17-5",
+    "format": "hardback",
+    "price": "$35.95",
+    "validationLevel": "HTTP 200 and live IngramSpark Share & Sell title match verified against research/edition-prices.json",
+    "evidenceFile": "purchase-pages\\9ea0d9c80651.html"
+  },
+  "https://shop.ingramspark.com/b/084?params=wKavW9RobuqWOxc8UJveFz7NcOOWAcLes4nXARtjJKq": {
+    "url": "https://shop.ingramspark.com/b/084?params=wKavW9RobuqWOxc8UJveFz7NcOOWAcLes4nXARtjJKq",
+    "expectedBooks": [
+      {
+        "title": "Sandstorm",
+        "slug": "sandstorm",
+        "sourceLinkIndex": 0
+      }
+    ],
+    "observedAtUTC": "2026-12-29T19:13:17.209790+00:00",
+    "httpStatus": 200,
+    "finalURL": "https://shop.ingramspark.com/b/084?params=wKavW9RobuqWOxc8UJveFz7NcOOWAcLes4nXARtjJKq",
+    "pageTitle": "Buy SANDSTORM",
+    "actualTitle": "SANDSTORM",
+    "htmlBytes": 7554,
+    "matches": [
+      {
+        "title": "Sandstorm",
+        "slug": "sandstorm",
+        "sourceLinkIndex": 0,
+        "exactNormalizedTitleMatch": true,
+        "titleWithSubtitleMatch": true,
+        "titleMatch": true,
+        "matchStatus": "exact_title"
+      }
+    ],
+    "isbn": "978-1-970301-14-4",
+    "format": "paperback",
+    "price": "$25.95",
+    "validationLevel": "HTTP 200 and live IngramSpark Share & Sell title match verified against research/edition-prices.json",
+    "evidenceFile": "purchase-pages\\b2a843a28e4e.html"
+  },
+  "https://shop.ingramspark.com/b/084?params=iX6N3q88gK2w2lFslR9T2XmviEa08guNtxGaky2l75C": {
+    "url": "https://shop.ingramspark.com/b/084?params=iX6N3q88gK2w2lFslR9T2XmviEa08guNtxGaky2l75C",
+    "expectedBooks": [
+      {
+        "title": "Sandstorm",
+        "slug": "sandstorm",
+        "sourceLinkIndex": 1
+      }
+    ],
+    "observedAtUTC": "2026-12-29T19:13:17.803614+00:00",
+    "httpStatus": 200,
+    "finalURL": "https://shop.ingramspark.com/b/084?params=iX6N3q88gK2w2lFslR9T2XmviEa08guNtxGaky2l75C",
+    "pageTitle": "Buy SANDSTORM",
+    "actualTitle": "SANDSTORM",
+    "htmlBytes": 7549,
+    "matches": [
+      {
+        "title": "Sandstorm",
+        "slug": "sandstorm",
+        "sourceLinkIndex": 1,
+        "exactNormalizedTitleMatch": true,
+        "titleWithSubtitleMatch": true,
+        "titleMatch": true,
+        "matchStatus": "exact_title"
+      }
+    ],
+    "isbn": "978-1-970301-15-1",
+    "format": "hardback",
+    "price": "$35.95",
+    "validationLevel": "HTTP 200 and live IngramSpark Share & Sell title match verified against research/edition-prices.json",
+    "evidenceFile": "purchase-pages\\a5145ff6ef93.html"
+  },
+  "https://shop.ingramspark.com/b/084?params=DXGYST8QV3HpgCyJx7Q0ZE7qQymZu8aJN31JdwYDQKc": {
+    "url": "https://shop.ingramspark.com/b/084?params=DXGYST8QV3HpgCyJx7Q0ZE7qQymZu8aJN31JdwYDQKc",
+    "expectedBooks": [
+      {
+        "title": "Massive Vinegar Joe Platform",
+        "slug": "massive-vinegar-joe-platform",
+        "sourceLinkIndex": 1
+      }
+    ],
+    "observedAtUTC": "2026-12-29T19:13:18.962490+00:00",
+    "httpStatus": 200,
+    "finalURL": "https://shop.ingramspark.com/b/084?params=DXGYST8QV3HpgCyJx7Q0ZE7qQymZu8aJN31JdwYDQKc",
+    "pageTitle": "Buy Massive Vinegar Joe Platform",
+    "actualTitle": "Massive Vinegar Joe Platform",
+    "htmlBytes": 7679,
+    "matches": [
+      {
+        "title": "Massive Vinegar Joe Platform",
+        "slug": "massive-vinegar-joe-platform",
+        "sourceLinkIndex": 1,
+        "exactNormalizedTitleMatch": true,
+        "titleWithSubtitleMatch": true,
+        "titleMatch": true,
+        "matchStatus": "exact_title"
+      }
+    ],
+    "isbn": "978-1-970301-13-7",
+    "format": "hardback",
+    "price": "$40.95",
+    "validationLevel": "HTTP 200 and live IngramSpark Share & Sell title match verified against research/edition-prices.json",
+    "evidenceFile": "purchase-pages\\5dab32b73cac.html"
+  },
+  "https://shop.ingramspark.com/b/084?params=SBWUUTbs39tL3Vo3AI1o4Y0AJ0twYpEiG3Qh4UT7nI0": {
+    "url": "https://shop.ingramspark.com/b/084?params=SBWUUTbs39tL3Vo3AI1o4Y0AJ0twYpEiG3Qh4UT7nI0",
+    "expectedBooks": [
+      {
+        "title": "The Scorpion Sting",
+        "slug": "the-scorpion-sting",
+        "sourceLinkIndex": 0
+      }
+    ],
+    "observedAtUTC": "2026-12-29T19:13:19.442594+00:00",
+    "httpStatus": 200,
+    "finalURL": "https://shop.ingramspark.com/b/084?params=SBWUUTbs39tL3Vo3AI1o4Y0AJ0twYpEiG3Qh4UT7nI0",
+    "pageTitle": "Buy The Scorpion Sting",
+    "actualTitle": "The Scorpion Sting",
+    "htmlBytes": 7726,
+    "matches": [
+      {
+        "title": "The Scorpion Sting",
+        "slug": "the-scorpion-sting",
+        "sourceLinkIndex": 0,
+        "exactNormalizedTitleMatch": true,
+        "titleWithSubtitleMatch": true,
+        "titleMatch": true,
+        "matchStatus": "exact_title"
+      }
+    ],
+    "isbn": "978-1-970301-06-9",
+    "format": "paperback",
+    "price": "$25.95",
+    "validationLevel": "HTTP 200 and live IngramSpark Share & Sell title match verified against research/edition-prices.json",
+    "evidenceFile": "purchase-pages\\43128772e470.html"
+  },
+  "https://shop.ingramspark.com/b/084?params=AQUlislXbVqWFGzX0bfxKPaAqfBHG7myDn9BEi4hHZ0": {
+    "url": "https://shop.ingramspark.com/b/084?params=AQUlislXbVqWFGzX0bfxKPaAqfBHG7myDn9BEi4hHZ0",
+    "expectedBooks": [
+      {
+        "title": "The Scorpion Sting",
+        "slug": "the-scorpion-sting",
+        "sourceLinkIndex": 1
+      }
+    ],
+    "observedAtUTC": "2026-12-29T19:13:19.904236+00:00",
+    "httpStatus": 200,
+    "finalURL": "https://shop.ingramspark.com/b/084?params=AQUlislXbVqWFGzX0bfxKPaAqfBHG7myDn9BEi4hHZ0",
+    "pageTitle": "Buy The Scorpion Sting",
+    "actualTitle": "The Scorpion Sting",
+    "htmlBytes": 7732,
+    "matches": [
+      {
+        "title": "The Scorpion Sting",
+        "slug": "the-scorpion-sting",
+        "sourceLinkIndex": 1,
+        "exactNormalizedTitleMatch": true,
+        "titleWithSubtitleMatch": true,
+        "titleMatch": true,
+        "matchStatus": "exact_title"
+      }
+    ],
+    "isbn": "978-1-970301-07-6",
+    "format": "hardback",
+    "price": "$35.95",
+    "validationLevel": "HTTP 200 and live IngramSpark Share & Sell title match verified against research/edition-prices.json",
+    "evidenceFile": "purchase-pages\\d38cd39d77ea.html"
   }
 }

@@ -67,6 +67,7 @@ The [book page](https://stephenfmontagnabooks.com/books/the-scorpion-sting/) has
 - [Official book trailer for The Scorpion Sting on YouTube (@StephenFMontagna)](https://www.youtube.com/watch?v=XgwzDz-Adsg)
 - [Editorial review of The Scorpion Sting — Daniel P. Whitaker, Resident Reviewer, Author’s Choice LLC](https://stephenfmontagnabooks.com/reviews/the-scorpion-sting/)
 - Edition records from the author’s IngramSpark listings: Paperback ISBN-13 978-1-970301-06-9; Hardback ISBN-13 978-1-970301-07-6
+- [Bookseller listing: The Scorpion Sting (shop.ingramspark.com)](https://shop.ingramspark.com/b/084?params=SBWUUTbs39tL3Vo3AI1o4Y0AJ0twYpEiG3Qh4UT7nI0)
 
 ## Cite this page
 
