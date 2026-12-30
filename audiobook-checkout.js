@@ -946,6 +946,14 @@
           data = {};
         }
 
+        try {
+          if (globalObj && globalObj.turnstile && typeof globalObj.turnstile.reset === 'function') {
+            globalObj.turnstile.reset();
+          }
+        } catch {
+          // Ignore if Turnstile widget is not yet initialized.
+        }
+
         if (res.status === 202 && data.accepted) {
           setResendFeedback(
             data.message ||
@@ -982,6 +990,13 @@
         setResendFeedback(`Recovery request could not be completed (${data.error || res.status}).`, true);
         return { ok: false, status: res.status, data };
       } catch {
+        try {
+          if (globalObj && globalObj.turnstile && typeof globalObj.turnstile.reset === 'function') {
+            globalObj.turnstile.reset();
+          }
+        } catch {
+          // Ignore if Turnstile widget is not yet initialized.
+        }
         setResendFeedback(
           `Could not reach the recovery service right now. Please try again or email ${defaultSupportEmail}.`,
           true

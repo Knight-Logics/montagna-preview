@@ -22,7 +22,7 @@ All five episodes together run 29 hours and 54 minutes (29.9 hours), covering th
 
 ### Where will the full Birth of Wind audiobook episodes be available?
 
-The full five-episode release is being prepared for direct encrypted browser streaming on stephenfmontagnabooks.com as well as wide non-exclusive audiobook storefronts including Google Play Books and Kobo. Free preview clips for all five episodes play directly on this page today.
+The full five-episode Birth of Wind audio edition is live now for direct encrypted browser streaming on stephenfmontagnabooks.com ($4.99/episode, $18.99 complete bundle, or $14.00 Episode 1 upgrade), with wide non-exclusive storefronts including Google Play Books and Kobo preparing for release.
 
 ### Does the audiobook use AI narration?
 
