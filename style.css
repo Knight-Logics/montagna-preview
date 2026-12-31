@@ -486,6 +486,9 @@ a.buy-format.buy-audio:hover em{background:#edcf95;color:#091a1b}
 .audiobook-handoff-resend summary::-webkit-details-marker{display:none}
 .audiobook-handoff-resend summary::before{content:'＋ ';color:#997540}
 .audiobook-handoff-resend[open] summary::before{content:'－ '}
+.audiobook-resend-help{margin:10px 0 4px;font-size:13px;line-height:1.58;color:#1d332f;max-width:680px;overflow-wrap:break-word}
+.audiobook-resend-help strong{color:#0c2424}
+.audiobook-resend-help a{color:#0c2424;text-decoration:underline;font-weight:600}
 .audiobook-resend-form{margin-top:12px;display:grid;gap:8px;max-width:560px}
 .audiobook-resend-form label{font:600 11px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#3d4d46}
 .audiobook-resend-row{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
@@ -562,9 +565,13 @@ a.buy-format.buy-audio:hover em{background:#edcf95;color:#091a1b}
 .audiobook-bundle-nudge{margin-top:14px;padding:14px 16px;background:#0c2424;color:#f7f4ec;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
 .audiobook-bundle-nudge p{color:#ebe6da;margin:0;font-size:14px;line-height:1.5;max-width:620px}
 .audiobook-upgrade-field{margin-top:14px;display:grid;gap:8px;max-width:720px}
-.audiobook-upgrade-field label,.audiobook-email-field label{font:600 11px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#3d4d46}
+.audiobook-upgrade-field label,.audiobook-email-field label{font:600 11px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#243530}
+.audiobook-required-tag{font-weight:500;color:#6d5630;letter-spacing:.06em}
 .audiobook-upgrade-input-row{display:flex;gap:10px;align-items:stretch}
-.audiobook-upgrade-input-row input,.audiobook-email-field input{flex:1 1 260px;min-height:44px;padding:10px 12px;border:1px solid #bfb399;background:#fffdf7;color:#0c2424;font:400 15px/1.3 var(--sans)}
+.audiobook-upgrade-input-row input,.audiobook-email-field input{flex:1 1 260px;min-height:44px;padding:10px 12px;border:1px solid #bfb399;background:#fffdf7;color:#0c2424;font:400 15px/1.3 var(--sans);box-sizing:border-box;width:100%;min-width:0}
+.audiobook-email-field input:focus-visible{outline:2px solid #0c2424;outline-offset:1px;border-color:#0c2424}
+.audiobook-email-field input.is-match{border-color:#1f6a4f;background:#f3faf6}
+.audiobook-email-field input.is-mismatch,.audiobook-email-field input[aria-invalid="true"]{border-color:#9e312b;background:#fdf4f3}
 .audiobook-grant-toggle{min-height:44px;min-width:72px;padding:0 14px;border:1px solid #bfb399;background:#fffdf7;color:#0c2424;font:600 12px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
 .audiobook-grant-toggle:hover,.audiobook-grant-toggle:focus-visible{background:#0c2424;color:#f7f4ec;border-color:#0c2424}
 .audiobook-field-hint{font-size:13px;line-height:1.55;color:#4c5952;margin:2px 0 0}
@@ -578,7 +585,15 @@ a.buy-format.buy-audio:hover em{background:#edcf95;color:#091a1b}
 .audiobook-summary-copy strong{font-family:var(--serif);font-size:24px;font-weight:400;color:#0c2424}
 .audiobook-summary-meta,.audiobook-summary-sub{font-size:13px;color:#3d4d46}
 .audiobook-summary-total{font-family:var(--serif);font-size:28px;font-weight:400;color:#0c2424}
-.audiobook-email-field{display:grid;gap:6px;max-width:540px}
+.audiobook-email-group{display:grid;gap:8px}
+.audiobook-email-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;align-items:start}
+.audiobook-email-field{display:grid;gap:6px;min-width:0;max-width:540px}
+.audiobook-email-grid .audiobook-email-field{max-width:none}
+.audiobook-email-match-hint{margin:0;font-size:13px;line-height:1.5;color:#2e3f3a}
+.audiobook-email-match-hint.is-match{color:#124c38;font-weight:600}
+.audiobook-email-match-hint.is-mismatch{color:#8c231e;font-weight:600}
+.audiobook-checkout-callout{padding:16px 18px;background:#f3ecdc;border:1px solid #c9b488;border-left:4px solid #0c2424;color:#122b2a;font-size:14px;line-height:1.62;overflow-wrap:break-word}
+.audiobook-checkout-callout strong{color:#0c2424;font-weight:600}
 .audiobook-checkout-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
 .audiobook-checkout-actions .button[disabled]{opacity:.68;cursor:not-allowed}
 .audiobook-recover-trigger{min-height:44px;display:inline-flex;align-items:center;font-size:13px}
@@ -594,6 +609,8 @@ a.buy-format.buy-audio:hover em{background:#edcf95;color:#091a1b}
 }
 @media(max-width:760px){
  .audiobook-upgrade-input-row{flex-direction:column}
+ .audiobook-email-grid{grid-template-columns:1fr;gap:12px}
+ .audiobook-checkout-callout{padding:14px 15px;font-size:13.5px}
  .audiobook-sku-ep-item label{flex-direction:column;align-items:flex-start}
  .audiobook-checkout-actions .button{width:100%;justify-content:center}
 }

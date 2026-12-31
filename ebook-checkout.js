@@ -154,21 +154,27 @@
         if (data.state === 'fulfilled') {
           clearPoll();
           try { sessionStorage.removeItem(STORAGE_KEY); } catch {}
+          handoffEl.dataset.tone = 'success';
           if (hBadge) hBadge.textContent = 'ORDER CONFIRMED · EBOOKS UNLOCKED';
           if (hTitle) hTitle.textContent = 'Your personal eBook library link is on the way!';
           if (hLead) {
             hLead.textContent = data.emailSent
-              ? 'We just emailed your personal library link from audio@stephenfmontagnabooks.com. Click the link in your email to download your watermarked EPUB file(s) for Kindle, Apple Books, or Kobo.'
-              : 'Your order is confirmed! Your personal download link email is being dispatched — check your inbox (and spam folder) shortly.';
+              ? 'We just emailed your personal library link from audio@stephenfmontagnabooks.com. Check your Inbox and Junk/Spam folder, then click the link in your email to download your watermarked EPUB file(s) for Kindle, Apple Books, or Kobo.'
+              : 'Your order is confirmed! Your personal download link email from audio@stephenfmontagnabooks.com is being dispatched — check your Inbox and Junk/Spam folder shortly.';
           }
           renderStatusBooks(data.ebooks);
-          if (hDetail) hDetail.textContent = 'Remember: to read on Kindle, upload your downloaded .epub file via Send to Kindle or email it to your @kindle.com address.';
+          if (hDetail) {
+            hDetail.textContent = `Don’t see your email from audio@stephenfmontagnabooks.com within 2 minutes? Use the Turnstile Resend recovery form right below, or email ${supportEmail} if you entered an incorrect email address. To read on Kindle, upload your downloaded .epub file via Send to Kindle or email it to your @kindle.com address.`;
+          }
           if (hLibLink) {
             hLibLink.href = data.ebookLibraryUrl || libraryUrl;
             hLibLink.hidden = false;
           }
           if (hRetryBtn) hRetryBtn.hidden = true;
-          if (hResendBox) hResendBox.hidden = false;
+          if (hResendBox) {
+            hResendBox.hidden = false;
+            hResendBox.open = true;
+          }
           return;
         }
         if (data.state === 'revoked') {
@@ -303,9 +309,150 @@
     const summaryMeta = selectorEl.querySelector('[data-ebook-summary-meta]');
     const summaryTotal = selectorEl.querySelector('[data-ebook-summary-total]');
     const buyerEmailInp = selectorEl.querySelector('#ebook-buyer-email');
+    const buyerEmailConfirmInp = selectorEl.querySelector('#ebook-buyer-email-confirm, [data-ebook-buyer-email-confirm]');
+    const emailMatchHint = selectorEl.querySelector('[data-ebook-email-match-hint]');
     const submitBtn = selectorEl.querySelector('#ebook-checkout-submit');
     const statusMsg = selectorEl.querySelector('#ebook-checkout-status');
     const checkoutForm = selectorEl.querySelector('#direct-ebook-form');
+
+    function setCheckoutStatus(message, isError = false) {
+      if (!statusMsg) return;
+      statusMsg.textContent = message;
+      statusMsg.classList.toggle('is-error', Boolean(isError));
+    }
+
+    function setInputState(inputEl, { match = false, mismatch = false } = {}) {
+      if (!inputEl) return;
+      inputEl.classList.toggle('is-match', Boolean(match));
+      inputEl.classList.toggle('is-mismatch', Boolean(mismatch));
+      inputEl.setAttribute('aria-invalid', mismatch ? 'true' : 'false');
+    }
+
+    function setEmailMatchHint(message, state = 'neutral') {
+      if (!emailMatchHint) return;
+      emailMatchHint.textContent = message;
+      emailMatchHint.classList.toggle('is-match', state === 'match');
+      emailMatchHint.classList.toggle('is-mismatch', state === 'mismatch');
+    }
+
+    function updateEmailMatchHint({ showEmptyErrors = false } = {}) {
+      if (!buyerEmailConfirmInp) return;
+      const rawEmail = buyerEmailInp ? buyerEmailInp.value.trim() : '';
+      const rawConfirm = buyerEmailConfirmInp.value.trim();
+
+      if (!rawEmail && !rawConfirm) {
+        if (showEmptyErrors) {
+          setInputState(buyerEmailInp, { mismatch: true });
+          setInputState(buyerEmailConfirmInp, { mismatch: false });
+          setEmailMatchHint('Please enter your delivery email address in both boxes before continuing.', 'mismatch');
+        } else {
+          setInputState(buyerEmailInp, {});
+          setInputState(buyerEmailConfirmInp, {});
+          setEmailMatchHint(
+            'Enter your email twice so we pre-fill Stripe Checkout and send your personal EPUB download link to the right inbox.',
+            'neutral'
+          );
+        }
+        return;
+      }
+
+      if (!rawEmail && rawConfirm) {
+        setInputState(buyerEmailInp, { mismatch: true });
+        setInputState(buyerEmailConfirmInp, { mismatch: true });
+        setEmailMatchHint('Emails do not match — please check spelling', 'mismatch');
+        return;
+      }
+
+      if (!isValidEmail(rawEmail)) {
+        setInputState(buyerEmailInp, { mismatch: Boolean(rawConfirm || showEmptyErrors) });
+        setInputState(buyerEmailConfirmInp, { mismatch: Boolean(rawConfirm) });
+        setEmailMatchHint(
+          rawConfirm || showEmptyErrors
+            ? 'Please enter a valid email address (for example, name@example.com).'
+            : 'Keep typing a valid delivery email address (for example, name@example.com).',
+          rawConfirm || showEmptyErrors ? 'mismatch' : 'neutral'
+        );
+        return;
+      }
+
+      if (!rawConfirm) {
+        setInputState(buyerEmailInp, {});
+        setInputState(buyerEmailConfirmInp, { mismatch: showEmptyErrors });
+        setEmailMatchHint(
+          showEmptyErrors
+            ? 'Please re-enter your email in Confirm Delivery Email to prevent typos.'
+            : 'Now re-enter the same email in Confirm Delivery Email to verify spelling.',
+          showEmptyErrors ? 'mismatch' : 'neutral'
+        );
+        return;
+      }
+
+      if (rawEmail.toLowerCase() === rawConfirm.toLowerCase()) {
+        setInputState(buyerEmailInp, { match: true });
+        setInputState(buyerEmailConfirmInp, { match: true });
+        setEmailMatchHint('✓ Emails match — your personal link will be sent here', 'match');
+      } else {
+        setInputState(buyerEmailInp, {});
+        setInputState(buyerEmailConfirmInp, { mismatch: true });
+        setEmailMatchHint('Emails do not match — please check spelling', 'mismatch');
+      }
+    }
+
+    function evaluateEmailInputs() {
+      const rawEmail = buyerEmailInp ? buyerEmailInp.value.trim() : '';
+
+      // Backward compatibility if confirm input is absent
+      if (!buyerEmailConfirmInp) {
+        if (rawEmail && !isValidEmail(rawEmail)) {
+          return {
+            ok: false,
+            focusTarget: buyerEmailInp,
+            message: 'Please enter a valid email address or leave the email field blank.',
+          };
+        }
+        return { ok: true, email: rawEmail ? rawEmail.toLowerCase() : '' };
+      }
+
+      const rawConfirm = buyerEmailConfirmInp.value.trim();
+      if (!rawEmail) {
+        return {
+          ok: false,
+          focusTarget: buyerEmailInp,
+          message: 'Please enter your delivery email address so we know where to send your personal EPUB download link.',
+        };
+      }
+      if (!isValidEmail(rawEmail)) {
+        return {
+          ok: false,
+          focusTarget: buyerEmailInp,
+          message: 'Please enter a valid delivery email address (for example, name@example.com).',
+        };
+      }
+      if (!rawConfirm) {
+        return {
+          ok: false,
+          focusTarget: buyerEmailConfirmInp,
+          message: 'Please re-enter your email in the Confirm Delivery Email box to prevent typos.',
+        };
+      }
+      if (rawEmail.toLowerCase() !== rawConfirm.toLowerCase()) {
+        return {
+          ok: false,
+          focusTarget: buyerEmailConfirmInp,
+          message: 'Emails do not match — please check spelling in both email boxes before continuing.',
+        };
+      }
+      return { ok: true, email: rawEmail.toLowerCase() };
+    }
+
+    if (buyerEmailInp) {
+      buyerEmailInp.addEventListener('input', () => updateEmailMatchHint());
+      buyerEmailInp.addEventListener('blur', () => updateEmailMatchHint());
+    }
+    if (buyerEmailConfirmInp) {
+      buyerEmailConfirmInp.addEventListener('input', () => updateEmailMatchHint());
+      buyerEmailConfirmInp.addEventListener('blur', () => updateEmailMatchHint());
+    }
 
     let catalog = null;
     let activeMode = 'vault';
@@ -460,23 +607,28 @@
         else skus = selectedIndividualSkus();
 
         if (skus.length === 0) {
-          if (statusMsg) statusMsg.textContent = 'Select at least one eBook to continue.';
+          setCheckoutStatus('Select at least one eBook to continue.', true);
+          return;
+        }
+
+        const emailCheck = evaluateEmailInputs();
+        if (!emailCheck.ok) {
+          updateEmailMatchHint({ showEmptyErrors: true });
+          setCheckoutStatus(emailCheck.message, true);
+          if (emailCheck.focusTarget && typeof emailCheck.focusTarget.focus === 'function') {
+            emailCheck.focusTarget.focus();
+          }
           return;
         }
 
         const payload = { skus, idempotencyKey: generateIdemKey() };
-        const rawEmail = buyerEmailInp ? buyerEmailInp.value.trim() : '';
-        if (rawEmail) {
-          if (!isValidEmail(rawEmail)) {
-            if (statusMsg) statusMsg.textContent = 'Please enter a valid email address or leave the email field blank.';
-            return;
-          }
-          payload.customerEmail = rawEmail;
+        if (emailCheck.email) {
+          payload.customerEmail = emailCheck.email;
         }
 
         submitting = true;
         updateSummary();
-        if (statusMsg) statusMsg.textContent = 'Creating secure Stripe Checkout session…';
+        setCheckoutStatus('Creating secure Stripe Checkout session…', false);
         try {
           const res = await fetch(`${apiBase}/api/checkout`, {
             method: 'POST',
@@ -489,14 +641,14 @@
           if (!res.ok || !data.ok || !isValidStripeUrl(data.checkoutUrl)) {
             submitting = false;
             updateSummary();
-            if (statusMsg) statusMsg.textContent = `Checkout could not be started (${data.error || res.status}). Please try again or email ${supportEmail}.`;
+            setCheckoutStatus(`Checkout could not be started (${data.error || res.status}). Please try again or email ${supportEmail}.`, true);
             return;
           }
           globalObj.location.assign(data.checkoutUrl);
         } catch {
           submitting = false;
           updateSummary();
-          if (statusMsg) statusMsg.textContent = `Network error reaching checkout service. Please try again or email ${supportEmail}.`;
+          setCheckoutStatus(`Network error reaching checkout service. Please try again or email ${supportEmail}.`, true);
         }
       });
     }

@@ -206,7 +206,7 @@
 
     if (code === 'INVALID_EMAIL') {
       return {
-        message: 'Enter a valid email address or leave the optional email field blank.',
+        message: 'Please enter a valid delivery email address and confirm it matches.',
         isError: true,
         showPlayerLink: false,
       };
@@ -491,12 +491,12 @@
             ? 'Your Complete 5-Episode Bundle is unlocked.'
             : 'Your Birth of Wind audiobook is ready.',
           lead: upgraded
-            ? `All five episodes are now unlocked on your existing personal listen link and authorized devices, and we emailed a confirmation to the address used at checkout.`
-            : `We emailed your personal encrypted listen link to the email address used at checkout. Open that link from your inbox to stream in your browser on up to ${maxDevices} personal devices.`,
-          detail: `No raw MP3 downloads are provided. Check your spam or promotions folder if the message takes a minute to arrive, or request a fresh link below.`,
+            ? `All five episodes are now unlocked on your existing personal listen link and authorized devices, and we emailed a confirmation from audio@stephenfmontagnabooks.com to the address used at checkout.`
+            : `We emailed your personal encrypted listen link from audio@stephenfmontagnabooks.com to the email address used at checkout. Check your Inbox and Junk/Spam folder, then open that link to stream in your browser on up to ${maxDevices} personal devices.`,
+          detail: `No raw MP3 downloads are provided. Don’t see the email from audio@stephenfmontagnabooks.com within 2 minutes? Use the Turnstile Resend recovery form right below, or email ${supportEmail} if you entered an incorrect email address.`,
           episodes,
           showResend: true,
-          openResend: false,
+          openResend: true,
           showPlayerLink: true,
           showRetryCheck: false,
           playerUrl,
@@ -511,10 +511,10 @@
           title: pollExhausted
             ? 'Payment confirmed — email delivery is taking a moment.'
             : 'Payment confirmed — sending your personal listen link…',
-          lead: 'Your episodes are unlocked and our mail system is finalizing delivery of your personal encrypted listen link.',
+          lead: 'Your episodes are unlocked and our mail system is finalizing delivery of your personal encrypted listen link from audio@stephenfmontagnabooks.com.',
           detail: pollExhausted
-            ? `Click Check Status Again in a moment, check your spam folder, or request a fresh recovery link below. Support: ${supportEmail}.`
-            : `Keep this tab open for a few seconds while delivery completes. Your license covers encrypted browser streaming on up to ${maxDevices} personal devices.`,
+            ? `Click Check Status Again in a moment, check your Inbox & Junk/Spam folder for audio@stephenfmontagnabooks.com, use the Resend recovery form below, or email ${supportEmail} if you entered an incorrect email address.`
+            : `Keep this tab open for a few seconds while delivery completes (check Inbox & Junk/Spam for audio@stephenfmontagnabooks.com). Your license covers encrypted browser streaming on up to ${maxDevices} personal devices.`,
           episodes,
           showResend: true,
           openResend: pollExhausted,
@@ -1203,6 +1203,8 @@
       upgradeGrantInput: root.querySelector('[data-upgrade-grant-input]'),
       upgradeGrantToggle: root.querySelector('[data-upgrade-grant-toggle]'),
       buyerEmailInput: root.querySelector('[data-checkout-buyer-email]'),
+      buyerEmailConfirmInput: root.querySelector('[data-checkout-buyer-email-confirm]'),
+      emailMatchHint: root.querySelector('[data-email-match-hint]'),
       summaryTitle: root.querySelector('[data-summary-title]'),
       summaryMeta: root.querySelector('[data-summary-meta]'),
       summaryTotal: root.querySelector('[data-summary-total]'),
@@ -1260,6 +1262,150 @@
     function resetIdempotency() {
       controllerState.lastCartSignature = null;
       controllerState.lastIdempotencyKey = null;
+    }
+
+    function setInputState(inputEl, { match = false, mismatch = false } = {}) {
+      if (!inputEl) return;
+      if (inputEl.classList && typeof inputEl.classList.toggle === 'function') {
+        inputEl.classList.toggle('is-match', Boolean(match));
+        inputEl.classList.toggle('is-mismatch', Boolean(mismatch));
+      }
+      if (typeof inputEl.setAttribute === 'function') {
+        inputEl.setAttribute('aria-invalid', mismatch ? 'true' : 'false');
+      }
+    }
+
+    function setEmailMatchHint(message, state = 'neutral') {
+      if (!els.emailMatchHint) return;
+      els.emailMatchHint.textContent = message;
+      if (els.emailMatchHint.classList && typeof els.emailMatchHint.classList.toggle === 'function') {
+        els.emailMatchHint.classList.toggle('is-match', state === 'match');
+        els.emailMatchHint.classList.toggle('is-mismatch', state === 'mismatch');
+      }
+    }
+
+    function updateEmailMatchHint({ showEmptyErrors = false } = {}) {
+      if (!els.buyerEmailConfirmInput) return;
+      const rawEmail =
+        els.buyerEmailInput && typeof els.buyerEmailInput.value === 'string' ? els.buyerEmailInput.value.trim() : '';
+      const rawConfirm =
+        typeof els.buyerEmailConfirmInput.value === 'string' ? els.buyerEmailConfirmInput.value.trim() : '';
+
+      if (!rawEmail && !rawConfirm) {
+        if (showEmptyErrors) {
+          setInputState(els.buyerEmailInput, { mismatch: true });
+          setInputState(els.buyerEmailConfirmInput, { mismatch: false });
+          setEmailMatchHint('Please enter your delivery email address in both boxes before continuing.', 'mismatch');
+        } else {
+          setInputState(els.buyerEmailInput, {});
+          setInputState(els.buyerEmailConfirmInput, {});
+          setEmailMatchHint(
+            'Enter your email twice so we pre-fill Stripe Checkout and send your personal listen link to the right inbox.',
+            'neutral'
+          );
+        }
+        return;
+      }
+
+      if (!rawEmail && rawConfirm) {
+        setInputState(els.buyerEmailInput, { mismatch: true });
+        setInputState(els.buyerEmailConfirmInput, { mismatch: true });
+        setEmailMatchHint('Emails do not match — please check spelling', 'mismatch');
+        return;
+      }
+
+      if (!isValidEmail(rawEmail)) {
+        setInputState(els.buyerEmailInput, { mismatch: Boolean(rawConfirm || showEmptyErrors) });
+        setInputState(els.buyerEmailConfirmInput, { mismatch: Boolean(rawConfirm) });
+        setEmailMatchHint(
+          rawConfirm || showEmptyErrors
+            ? 'Please enter a valid email address (for example, name@example.com).'
+            : 'Keep typing a valid delivery email address (for example, name@example.com).',
+          rawConfirm || showEmptyErrors ? 'mismatch' : 'neutral'
+        );
+        return;
+      }
+
+      if (!rawConfirm) {
+        setInputState(els.buyerEmailInput, {});
+        setInputState(els.buyerEmailConfirmInput, { mismatch: showEmptyErrors });
+        setEmailMatchHint(
+          showEmptyErrors
+            ? 'Please re-enter your email in Confirm Delivery Email to prevent typos.'
+            : 'Now re-enter the same email in Confirm Delivery Email to verify spelling.',
+          showEmptyErrors ? 'mismatch' : 'neutral'
+        );
+        return;
+      }
+
+      if (rawEmail.toLowerCase() === rawConfirm.toLowerCase()) {
+        setInputState(els.buyerEmailInput, { match: true });
+        setInputState(els.buyerEmailConfirmInput, { match: true });
+        setEmailMatchHint('✓ Emails match — your personal link will be sent here', 'match');
+      } else {
+        setInputState(els.buyerEmailInput, {});
+        setInputState(els.buyerEmailConfirmInput, { mismatch: true });
+        setEmailMatchHint('Emails do not match — please check spelling', 'mismatch');
+      }
+    }
+
+    function evaluateEmailInputs() {
+      const rawEmail =
+        els.buyerEmailInput && typeof els.buyerEmailInput.value === 'string' ? els.buyerEmailInput.value.trim() : '';
+
+      // Backward compatibility when confirm input is omitted in legacy unit-test DOMs
+      if (!els.buyerEmailConfirmInput) {
+        if (rawEmail && !isValidEmail(rawEmail)) {
+          return {
+            ok: false,
+            reason: 'invalid_email',
+            focusTarget: els.buyerEmailInput,
+            message: 'Enter a valid delivery email address, or leave the optional email field blank.',
+          };
+        }
+        return { ok: true, email: rawEmail ? rawEmail.toLowerCase() : '' };
+      }
+
+      const rawConfirm =
+        typeof els.buyerEmailConfirmInput.value === 'string' ? els.buyerEmailConfirmInput.value.trim() : '';
+
+      if (!rawEmail) {
+        return {
+          ok: false,
+          reason: 'missing_email',
+          focusTarget: els.buyerEmailInput,
+          message: 'Please enter your delivery email address so we know where to send your personal listen link.',
+        };
+      }
+
+      if (!isValidEmail(rawEmail)) {
+        return {
+          ok: false,
+          reason: 'invalid_email',
+          focusTarget: els.buyerEmailInput,
+          message: 'Please enter a valid delivery email address (for example, name@example.com).',
+        };
+      }
+
+      if (!rawConfirm) {
+        return {
+          ok: false,
+          reason: 'missing_email_confirm',
+          focusTarget: els.buyerEmailConfirmInput,
+          message: 'Please re-enter your email in the Confirm Delivery Email box to prevent typos.',
+        };
+      }
+
+      if (rawEmail.toLowerCase() !== rawConfirm.toLowerCase()) {
+        return {
+          ok: false,
+          reason: 'email_mismatch',
+          focusTarget: els.buyerEmailConfirmInput,
+          message: 'Emails do not match — please check spelling in both email boxes before continuing.',
+        };
+      }
+
+      return { ok: true, email: rawEmail.toLowerCase() };
     }
 
     function setStatus(message, tone = 'neutral') {
@@ -1792,17 +1938,16 @@
         }
       }
 
-      let customerEmail = '';
-      if (els.buyerEmailInput && typeof els.buyerEmailInput.value === 'string') {
-        customerEmail = els.buyerEmailInput.value.trim();
-        if (customerEmail && !isValidEmail(customerEmail)) {
-          setStatus('Enter a valid delivery email address, or leave the optional email field blank.', 'error');
-          if (typeof els.buyerEmailInput.focus === 'function') {
-            els.buyerEmailInput.focus();
-          }
-          return { ok: false, reason: 'invalid_email' };
+      const emailCheck = evaluateEmailInputs();
+      if (!emailCheck.ok) {
+        updateEmailMatchHint({ showEmptyErrors: true });
+        setStatus(emailCheck.message, 'error');
+        if (emailCheck.focusTarget && typeof emailCheck.focusTarget.focus === 'function') {
+          emailCheck.focusTarget.focus();
         }
+        return { ok: false, reason: emailCheck.reason };
       }
+      const customerEmail = emailCheck.email;
 
       const cartSignature = JSON.stringify({
         mode: controllerState.mode,
@@ -1957,7 +2102,19 @@
     }
 
     if (els.buyerEmailInput) {
-      listen(els.buyerEmailInput, 'input', resetIdempotency);
+      listen(els.buyerEmailInput, 'input', () => {
+        resetIdempotency();
+        updateEmailMatchHint();
+      });
+      listen(els.buyerEmailInput, 'blur', () => updateEmailMatchHint());
+    }
+
+    if (els.buyerEmailConfirmInput) {
+      listen(els.buyerEmailConfirmInput, 'input', () => {
+        resetIdempotency();
+        updateEmailMatchHint();
+      });
+      listen(els.buyerEmailConfirmInput, 'blur', () => updateEmailMatchHint());
     }
 
     if (els.upgradeGrantToggle && els.upgradeGrantInput) {
