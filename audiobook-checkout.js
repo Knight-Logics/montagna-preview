@@ -2101,10 +2101,20 @@
       listen(els.upgradeGrantInput, 'input', resetIdempotency);
     }
 
+    function clearEmailErrorStatusIfFixed() {
+      if (els.statusMsg && els.statusMsg.classList && els.statusMsg.classList.contains('is-error')) {
+        const chk = evaluateEmailInputs();
+        if (chk.ok) {
+          setStatus('Your email is confirmed — click Continue to Stripe Checkout when ready.', 'neutral');
+        }
+      }
+    }
+
     if (els.buyerEmailInput) {
       listen(els.buyerEmailInput, 'input', () => {
         resetIdempotency();
         updateEmailMatchHint();
+        clearEmailErrorStatusIfFixed();
       });
       listen(els.buyerEmailInput, 'blur', () => updateEmailMatchHint());
     }
@@ -2113,6 +2123,7 @@
       listen(els.buyerEmailConfirmInput, 'input', () => {
         resetIdempotency();
         updateEmailMatchHint();
+        clearEmailErrorStatusIfFixed();
       });
       listen(els.buyerEmailConfirmInput, 'blur', () => updateEmailMatchHint());
     }

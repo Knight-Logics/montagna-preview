@@ -445,12 +445,27 @@
       return { ok: true, email: rawEmail.toLowerCase() };
     }
 
+    function clearEmailErrorStatusIfFixed() {
+      if (statusMsg && statusMsg.classList && statusMsg.classList.contains('is-error')) {
+        const chk = evaluateEmailInputs();
+        if (chk.ok) {
+          setCheckoutStatus('Your email is confirmed — click Continue to Stripe Checkout when ready.', false);
+        }
+      }
+    }
+
     if (buyerEmailInp) {
-      buyerEmailInp.addEventListener('input', () => updateEmailMatchHint());
+      buyerEmailInp.addEventListener('input', () => {
+        updateEmailMatchHint();
+        clearEmailErrorStatusIfFixed();
+      });
       buyerEmailInp.addEventListener('blur', () => updateEmailMatchHint());
     }
     if (buyerEmailConfirmInp) {
-      buyerEmailConfirmInp.addEventListener('input', () => updateEmailMatchHint());
+      buyerEmailConfirmInp.addEventListener('input', () => {
+        updateEmailMatchHint();
+        clearEmailErrorStatusIfFixed();
+      });
       buyerEmailConfirmInp.addEventListener('blur', () => updateEmailMatchHint());
     }
 
